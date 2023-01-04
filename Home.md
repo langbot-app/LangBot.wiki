@@ -20,3 +20,4 @@
 - `pkg.qqbot` QQ机器人相关
   - 处理QQ收到的消息，调用API并进行回复
 - `pkg.utils` 常用功能包
+- `pkg.audit` 审计模块
