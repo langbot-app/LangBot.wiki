@@ -1,0 +1,123 @@
+# WeCom インテリジェントボット
+
+## 一键設定（おすすめ）
+
+LangBot は WeCom ボットのワンクリック作成と BotId/Secret の自動入力に対応しています。手動でのコピペは不要です。
+
+1. LangBot WebUI を開き、**ボット > ボットを作成** に移動
+2. ボット名を入力し、プラットフォーム/アダプターで `企业微信智能机器人` を選択
+3. 表示される **一键创建机器人** エリアで **開始** ボタンをクリック
+
+![一键创建机器人](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_oneclick.png)
+
+4. 企業微信で QR コードをスキャンし、手机端で **一键创建智能机器人** をタップ
+
+![手机端一键作成](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_scan_create.png)
+
+5. 認証成功後、BotId と Secret がフォームに**自動入力**されます
+6. **ボット名を手動で入力** — 企業微信のボット名と一致させる必要があります
+
+![ボット名の入力](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_fill_name.png)
+
+7. **送信** をクリックして完了
+
+> [!WARNING]
+> 企業微信インテリジェントボットは**既存のボットを使用できない**ため、一键設定は新規作成のみ対応しています。既存のボットを使用する場合は、下記の手動設定を参照してください。
+
+---
+
+## 手動設定
+
+### ボットの作成
+
+まず、[WeCom Admin Console](https://work.weixin.qq.com/wework_admin/frame#/)にログインします。
+
+![Homepage](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_1.png)
+
+左側のサイドバーの「セキュリティと管理」をクリックし、次に「管理ツール」の下の「インテリジェントボット」をクリックします。
+
+以下のように：
+
+![Intelligent Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_2.png)
+
+「ボットを作成」をクリックし、「手動作成」を選択して、ページの一番下までスクロールして「API モードで作成」をクリックし、ページに入ります：
+
+![Create via API Mode](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_3.png)
+
+### ロングコネクション設定
+
+#### ロングコネクション API モードの有効化
+WeCom 管理コンソールで、インテリジェントボットの設定ページに移動し、「API モード」を有効にして「ロングコネクション」を選択します：
+
+![ロングコネクションモード](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_9.png)
+
+#### 認証情報の取得
+ロングコネクション API モードを有効にした後、接続を確立するために以下の認証情報を取得する必要があります：
+
+| 認証情報 | 説明 |
+|----------|------|
+| BotID | インテリジェントボットの一意の識別子で、ボットの識別に使用されます |
+| Secret | ロングコネクション専用の秘密鍵で、本人確認に使用されます |
+
+> [!WARNING]
+> 注意：
+> - Secret はロングコネクション専用の秘密鍵であり、コールバック URL モードで使用される Token/EncodingAESKey とは異なります
+> - Secret を安全に保管し、漏洩を避けてください
+> - モード切り替えの影響：API モードは一つの方式のみ使用できます（ロングコネクションまたはコールバック URL）。「コールバック URL」モードに切り替えると、既存のロングコネクションが無効になります。逆に、「コールバック URL」から「ロングコネクション」モードに切り替えると、元のコールバック URL は無効になります
+
+#### ボットの設定
+LangBot メインプログラムを起動し、アダプター「WeCom Intelligent Bot」を選択し、設定項目を入力します。
+ロングコネクションの BotID、Secret、およびボット名を入力し、保存して有効化をクリックします。
+> ボット名は新しく作成したボットの名前と一致している必要があります。一致しない場合、グループチャットで応答しません。
+
+![ロングコネクション設定](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_10.png)
+
+### URL コールバック設定
+
+Token と EncodingAESKey をランダムに生成するためにクリックし、次に上部に基本的なボット情報を入力します。**表示範囲の設定に注意してください**。
+
+![パラメータ取得](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_11.png)
+
+左側のサイドバーの「私の会社」をクリックし、下部の会社 ID を保存します。
+
+#### コールバック URL の設定
+
+LangBot メインプログラムを起動し、アダプター「WeCom Intelligent Bot」を選択し、設定項目を入力します。
+その中で、token は Token、Encoding-AESKey は EncodingAESKey、Bot ID は xxx として入力できます（またはランダムに入力でき、後で変更されます）。入力後、
+「保存」をクリックし、ロボットを「有効化」します。
+
+![WeCom Intelligent Bot Adapter](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_4.png)
+
+LangBot ホームページで、対応するボットを有効にして選択し、設定ページをクリックして入り、Webhook コールバックアドレスをコピーします
+
+> [!NOTE]
+> まず、[HTTP リバースプロキシの設定](ja-workshop-production-proxy-and-ssl)を参照して LangBot コールバックアドレスを設定することをお勧めします。
+
+![Webhook Callback Address](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_8.png)
+
+WeCom ロボット設定ページに戻り、コピーした webhook アドレスを「URL Callback」に入力します。作成が成功すると、詳細ページにジャンプします。「Request URL Failed」というメッセージが表示された場合は、上記の手順が 1 つずつ完了しているかどうかを再度確認してください。
+
+作成成功後の詳細ページ：
+![Creation Successful](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_5.png)
+
+WeCom ロボット詳細ページから「Bot ID」とボット名をコピーし、LangBot 管理ページに戻り、デプロイされたインテリジェントロボットの Bot ID をコピーした ID に変更し、ボット名を入力して、ロボットを再起動します。
+
+### ストリーミングの有効化
+
+ローカルでデプロイされたモデルやストリーミングをサポートしていないモデル向けに、ストリーミングのオン・オフスイッチが追加されました。
+
+![ストリーミングスイッチ](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_12.png)
+
+### 使用開始
+
+WeCom に入り、「➕」をクリックします。以下のように：
+
+![Add Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_6.png)
+
+「会社作成」をクリックし、作成したボットを選択し、チャットインターフェイスに入ります。
+
+同様に、ボットをグループチャットに招待したい場合は、グループチャットでメンバーを追加ボタンをクリックし、そこからボットを追加します。
+
+### 効果の画像
+
+![Effect Image 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_7.png)
