@@ -4,12 +4,12 @@ This GitHub Wiki is automatically synchronized from [langbot-app/langbot-wiki](h
 
 ## 简体中文
 
-[命令](zh-deploy-command)
+[欢迎访问 LangBot 文档](zh-insight-guide)
 
 ## English
 
-[Command](en-deploy-command)
+[Welcome to LangBot Documentation](en-insight-guide)
 
 ## 日本語
 
-[コマンド](ja-deploy-command)
+[LangBotドキュメントへようこそ](ja-insight-guide)

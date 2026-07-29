@@ -1,273 +1,414 @@
 ## LangBot Documentation
 
-### 简体中文
+[Home](Home)
 
-- [命令](zh-deploy-command)
-- [Docker部署](zh-deploy-langbot-docker)
-- [Kubernetes 部署](zh-deploy-langbot-kubernetes)
-- [手动部署](zh-deploy-langbot-manual)
-- [1Panel部署](zh-deploy-langbot-one-click-1panel)
-- [宝塔面板部署](zh-deploy-langbot-one-click-bt)
-- [使用包管理器部署](zh-deploy-langbot-package)
-- [系统环境设置](zh-deploy-settings)
-- [更新 LangBot](zh-deploy-update)
-- [Discord 适配器文档](zh-develop-adapter-discord-README)
-- [Discord 适配器 API 参考](zh-develop-adapter-discord-api_reference)
-- [Discord 适配器架构设计](zh-develop-adapter-discord-design)
-- [Discord 适配器快速入门](zh-develop-adapter-discord-quick_start)
-- [Discord 适配器故障排除](zh-develop-adapter-discord-troubleshooting)
-- [AI 助手开发上下文](zh-develop-agent-context)
-- [组件架构](zh-develop-comp-arch)
-- [开发配置](zh-develop-dev-config)
-- [调试插件运行时、CLI、SDK](zh-develop-plugin-runtime)
-- [社区资源](zh-insight-community)
-- [数据收集政策](zh-insight-data-collection-policy)
-- [特性规格](zh-insight-features)
-- [欢迎访问 LangBot 文档](zh-insight-guide)
-- [各消息平台特性支持性](zh-insight-platform-features)
-- [故障排查](zh-insight-troubleshooting)
-- [系统兼容处理](zh-plugin-compatibility)
-- [插件通用 API](zh-plugin-dev-apis-common)
-- [消息平台实体](zh-plugin-dev-apis-messages)
-- [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
-- [插件技术细节](zh-plugin-dev-apis-tech-details)
-- [完善配置信息](zh-plugin-dev-basic-info)
-- [添加组件](zh-plugin-dev-components-add)
-- [组件：命令](zh-plugin-dev-components-command)
-- [组件：事件监听器](zh-plugin-dev-components-event-listener)
-- [组件：知识引擎](zh-plugin-dev-components-knowledge-engine)
+<details open>
+<summary><strong>简体中文</strong></summary>
+
+<details open>
+<summary>指南</summary>
+
+- **快速开始**
+  - [欢迎访问 LangBot 文档](zh-insight-guide)
+  - [故障排查](zh-insight-troubleshooting)
+  - [特性规格](zh-insight-features)
+  - [社区资源](zh-insight-community)
+  - [数据收集政策](zh-insight-data-collection-policy)
+- **安装部署**
+  - [使用包管理器部署](zh-deploy-langbot-package)
+  - [Docker部署](zh-deploy-langbot-docker)
+  - [Kubernetes 部署](zh-deploy-langbot-kubernetes)
+  - [1Panel部署](zh-deploy-langbot-one-click-1panel)
+  - [宝塔面板部署](zh-deploy-langbot-one-click-bt)
+  - [手动部署](zh-deploy-langbot-manual)
+  - [系统环境设置](zh-deploy-settings)
+  - [更新 LangBot](zh-deploy-update)
+  - [命令](zh-deploy-command)
+- **配置机器人**
+  - [机器人 (Bots)](zh-usage-platforms-readme)
+  - **企业微信**
+    - [企业微信](zh-usage-platforms-wecom-wecom)
+    - [企业微信客服](zh-usage-platforms-wecom-wecomcs)
+    - [企业微信智能机器人](zh-usage-platforms-wecom-wecombot)
+  - **微信**
+    - [个人微信（OpenClaw）](zh-usage-platforms-wechat-weixin)
+    - [个人微信（WeChatPadPro）](zh-usage-platforms-wechat-wechatpad)
+  - **QQ 官方机器人**
+    - [QQ 官方机器人 API（Webhook）](zh-usage-platforms-qq-official_webhook)
+    - [QQ 官方机器人 API（WebSocket）](zh-usage-platforms-qq-official)
+  - **QQ (OneBot v11)**
+    - [NapCat](zh-usage-platforms-qq-aiocqhttp-napcat)
+    - [Lagrange](zh-usage-platforms-qq-aiocqhttp-lagrange)
+    - [LiteLoaderQQNT](zh-usage-platforms-qq-aiocqhttp-llonebot)
+  - [飞书](zh-usage-platforms-lark)
+  - [钉钉](zh-usage-platforms-dingtalk)
+  - [微信公众号](zh-usage-platforms-wxoa)
+  - [KOOK](zh-usage-platforms-kook)
+  - **Satori (QQ 等多平台)**
+    - [Lucky Lilla Desktop](zh-usage-platforms-satori-llonebot)
+  - [Discord](zh-usage-platforms-discord)
+  - [Telegram](zh-usage-platforms-telegram)
+  - [Slack](zh-usage-platforms-slack)
+  - [LINE](zh-usage-platforms-line)
+  - [页面机器人](zh-usage-platforms-webpage)
+  - [HTTP 通用接入](zh-usage-platforms-http-bot)
+- **配置 AI 能力**
+  - [模型 (Models)](zh-usage-models-readme)
+  - [对话流水线 (Pipelines)](zh-usage-pipelines-readme)
+  - **Agent 平台**
+    - [在 LangBot 上使用 Dify](zh-usage-pipelines-dify)
+    - [在 LangBot 上使用 n8n](zh-usage-pipelines-n8n)
+    - [在 LangBot 上使用 Langflow](zh-usage-pipelines-langflow)
+    - [在 LangBot 上使用 TBox（蚂蚁百宝箱）](zh-usage-pipelines-tbox)
+    - [接入 Coze API](zh-usage-pipelines-coze)
+    - [在 LangBot 上使用 WeKnora](zh-usage-pipelines-weknora)
+    - [在 LangBot 上使用 DeerFlow](zh-usage-pipelines-deerflow)
+  - [知识库 (Knowledge Base)](zh-usage-knowledge-readme)
+  - [MCP 服务器](zh-usage-mcp-readme)
+  - **沙箱**
+    - [沙箱 (Sandbox)](zh-usage-sandbox-readme)
+    - [运行时与扩展关系](zh-usage-sandbox-runtime-relationships)
+    - [沙箱配置](zh-usage-sandbox-config)
+  - [技能 (Skills)](zh-usage-skills-readme)
+- **进阶运维**
+  - [配置 HTTP 反向代理或通过网关访问 LangBot](zh-workshop-production-proxy-and-ssl)
+  - [网络配置详解](zh-workshop-network-details)
+  - [MCP 生态详解](zh-workshop-mcp-details)
+  - [各消息平台特性支持性](zh-insight-platform-features)
+  - **第三方模型接入**
+    - [LangBot 接入 New API](zh-workshop-newapi-integration)
+    - [接入来自胜算云的模型](zh-workshop-shengsuanyun-integration)
+    - [接入来自小马算力的模型](zh-workshop-tokenpony-integration)
+    - [接入 PPIO 派欧云 API 的模型](zh-workshop-ppio-integration)
+    - [接入 302.AI 的模型](zh-workshop-302ai-integration)
+- **插件使用**
+  - [LangBot 插件](zh-plugin-plugin-intro)
+  - [系统兼容处理](zh-plugin-compatibility)
+
+</details>
+
+<details>
+<summary>开发者</summary>
+
+- **插件开发**
+  - [插件开发教程](zh-plugin-dev-tutor)
+  - [完善配置信息](zh-plugin-dev-basic-info)
+  - [插件目录规范](zh-plugin-dev-directory-structure)
+  - **组件开发**
+    - [添加组件](zh-plugin-dev-components-add)
+    - [组件：事件监听器](zh-plugin-dev-components-event-listener)
+    - [组件：命令](zh-plugin-dev-components-command)
+    - [组件：工具](zh-plugin-dev-components-tool)
+    - [组件：知识引擎](zh-plugin-dev-components-knowledge-engine)
+    - [组件：解析器](zh-plugin-dev-components-parser)
+    - [组件：页面](zh-plugin-dev-components-page)
+  - [代码规范指南](zh-plugin-dev-style)
+  - [迁移指南](zh-plugin-dev-migration)
+  - **发布插件**
+    - [发布插件到插件市场](zh-plugin-dev-publish-market)
+    - [通过 GitHub 分发插件](zh-plugin-dev-publish-github)
+- **插件 SDK API**
+  - [插件通用 API](zh-plugin-dev-apis-common)
+  - [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
+  - [消息平台实体](zh-plugin-dev-apis-messages)
+  - [插件技术细节](zh-plugin-dev-apis-tech-details)
+- **核心开发**
+  - [AI 助手开发上下文](zh-develop-agent-context)
+  - [开发配置](zh-develop-dev-config)
+  - [调试插件运行时、CLI、SDK](zh-develop-plugin-runtime)
+  - [组件架构](zh-develop-comp-arch)
+  - [实现一个消息平台适配器](zh-workshop-impl-platform-adapter)
+  - **Discord 适配器**
+    - [Discord 适配器文档](zh-develop-adapter-discord-README)
+    - [Discord 适配器快速入门](zh-develop-adapter-discord-quick_start)
+    - [Discord 适配器架构设计](zh-develop-adapter-discord-design)
+    - [Discord 适配器 API 参考](zh-develop-adapter-discord-api_reference)
+    - [Discord 适配器故障排除](zh-develop-adapter-discord-troubleshooting)
+
+</details>
+
+<details>
+<summary>API 参考</summary>
+
+- **Service API**
+  - [Service API 概述](zh-tags-readme)
+  - [Webhooks](zh-tags-webhook)
+
+</details>
+
+<details>
+<summary>Other pages</summary>
+
 - [组件：知识检索器](zh-plugin-dev-components-knowledge-retriever)
-- [组件：页面](zh-plugin-dev-components-page)
-- [组件：解析器](zh-plugin-dev-components-parser)
-- [组件：工具](zh-plugin-dev-components-tool)
-- [插件目录规范](zh-plugin-dev-directory-structure)
-- [迁移指南](zh-plugin-dev-migration)
-- [通过 GitHub 分发插件](zh-plugin-dev-publish-github)
-- [发布插件到插件市场](zh-plugin-dev-publish-market)
-- [代码规范指南](zh-plugin-dev-style)
-- [插件开发教程](zh-plugin-dev-tutor)
-- [LangBot 插件](zh-plugin-plugin-intro)
-- [Service API 概述](zh-tags-readme)
-- [Webhooks](zh-tags-webhook)
 - [咨询方式](zh-tob-contact)
 - [规模使用和商用指南](zh-tob-index)
 - [消息平台稳定性](zh-tob-platform)
 - [AI 内容合规性](zh-tob-provider)
-- [知识库 (Knowledge Base)](zh-usage-knowledge-readme)
-- [MCP 服务器](zh-usage-mcp-readme)
-- [模型 (Models)](zh-usage-models-readme)
-- [接入 Coze API](zh-usage-pipelines-coze)
-- [在 LangBot 上使用 DeerFlow](zh-usage-pipelines-deerflow)
-- [在 LangBot 上使用 Dify](zh-usage-pipelines-dify)
-- [在 LangBot 上使用 Langflow](zh-usage-pipelines-langflow)
-- [在 LangBot 上使用 n8n](zh-usage-pipelines-n8n)
-- [对话流水线 (Pipelines)](zh-usage-pipelines-readme)
-- [在 LangBot 上使用 TBox（蚂蚁百宝箱）](zh-usage-pipelines-tbox)
-- [在 LangBot 上使用 WeKnora](zh-usage-pipelines-weknora)
-- [钉钉](zh-usage-platforms-dingtalk)
-- [Discord](zh-usage-platforms-discord)
-- [HTTP 通用接入](zh-usage-platforms-http-bot)
-- [KOOK](zh-usage-platforms-kook)
-- [飞书](zh-usage-platforms-lark)
-- [LINE](zh-usage-platforms-line)
-- [Lagrange](zh-usage-platforms-qq-aiocqhttp-lagrange)
-- [LiteLoaderQQNT](zh-usage-platforms-qq-aiocqhttp-llonebot)
-- [NapCat](zh-usage-platforms-qq-aiocqhttp-napcat)
-- [QQ 官方机器人 API（WebSocket）](zh-usage-platforms-qq-official)
-- [QQ 官方机器人 API（Webhook）](zh-usage-platforms-qq-official_webhook)
-- [机器人 (Bots)](zh-usage-platforms-readme)
-- [Lucky Lilla Desktop](zh-usage-platforms-satori-llonebot)
-- [Slack](zh-usage-platforms-slack)
-- [Telegram](zh-usage-platforms-telegram)
-- [页面机器人](zh-usage-platforms-webpage)
-- [个人微信（WeChatPadPro）](zh-usage-platforms-wechat-wechatpad)
-- [个人微信（OpenClaw）](zh-usage-platforms-wechat-weixin)
-- [企业微信](zh-usage-platforms-wecom-wecom)
-- [企业微信智能机器人](zh-usage-platforms-wecom-wecombot)
-- [企业微信客服](zh-usage-platforms-wecom-wecomcs)
-- [微信公众号](zh-usage-platforms-wxoa)
-- [沙箱配置](zh-usage-sandbox-config)
-- [沙箱 (Sandbox)](zh-usage-sandbox-readme)
-- [运行时与扩展关系](zh-usage-sandbox-runtime-relationships)
-- [技能 (Skills)](zh-usage-skills-readme)
-- [接入 302.AI 的模型](zh-workshop-302ai-integration)
-- [实现一个消息平台适配器](zh-workshop-impl-platform-adapter)
-- [MCP 生态详解](zh-workshop-mcp-details)
-- [网络配置详解](zh-workshop-network-details)
-- [LangBot 接入 New API](zh-workshop-newapi-integration)
-- [接入 PPIO 派欧云 API 的模型](zh-workshop-ppio-integration)
-- [配置 HTTP 反向代理或通过网关访问 LangBot](zh-workshop-production-proxy-and-ssl)
-- [接入来自胜算云的模型](zh-workshop-shengsuanyun-integration)
-- [接入来自小马算力的模型](zh-workshop-tokenpony-integration)
 
-### English
+</details>
 
-- [Command](en-deploy-command)
-- [Docker Deployment](en-deploy-langbot-docker)
-- [Kubernetes Deployment](en-deploy-langbot-kubernetes)
-- [Manual Deployment](en-deploy-langbot-manual)
-- [1Panel Deployment](en-deploy-langbot-one-click-1panel)
-- [aaPanel Deployment](en-deploy-langbot-one-click-bt)
-- [Deploy with Package Manager](en-deploy-langbot-package)
-- [System Environment Settings](en-deploy-settings)
-- [Update LangBot](en-deploy-update)
-- [AI Assistant Context](en-develop-agent-context)
-- [Component Architecture](en-develop-comp-arch)
-- [Development Configuration](en-develop-dev-config)
-- [Debugging Plugin Runtime, CLI, SDK](en-develop-plugin-runtime)
-- [Community Resources](en-insight-community)
-- [Data Collection Policy](en-insight-data-collection-policy)
-- [Features](en-insight-features)
-- [Welcome to LangBot Documentation](en-insight-guide)
-- [Platform Feature Support](en-insight-platform-features)
-- [Troubleshooting](en-insight-troubleshooting)
-- [System Compatibility](en-plugin-compatibility)
-- [Plugin Common APIs](en-plugin-dev-apis-common)
-- [Message Platform Entities](en-plugin-dev-apis-messages)
-- [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
-- [Plugin Technical Details](en-plugin-dev-apis-tech-details)
-- [Completing Plugin Configuration Information](en-plugin-dev-basic-info)
-- [Adding Components](en-plugin-dev-components-add)
-- [Component: Command](en-plugin-dev-components-command)
-- [Component: Event Listener](en-plugin-dev-components-event-listener)
-- [Component: Knowledge Engine](en-plugin-dev-components-knowledge-engine)
+</details>
+
+<details>
+<summary><strong>English</strong></summary>
+
+<details>
+<summary>Guides</summary>
+
+- **Quick Start**
+  - [Welcome to LangBot Documentation](en-insight-guide)
+  - [Troubleshooting](en-insight-troubleshooting)
+  - [Features](en-insight-features)
+  - [Community Resources](en-insight-community)
+  - [Data Collection Policy](en-insight-data-collection-policy)
+- **Installation**
+  - [Deploy with Package Manager](en-deploy-langbot-package)
+  - [Docker Deployment](en-deploy-langbot-docker)
+  - [Kubernetes Deployment](en-deploy-langbot-kubernetes)
+  - [1Panel Deployment](en-deploy-langbot-one-click-1panel)
+  - [aaPanel Deployment](en-deploy-langbot-one-click-bt)
+  - [Manual Deployment](en-deploy-langbot-manual)
+  - [System Environment Settings](en-deploy-settings)
+  - [Update LangBot](en-deploy-update)
+  - [Command](en-deploy-command)
+- **Configure Bots**
+  - [Bots](en-usage-platforms-readme)
+  - [Discord](en-usage-platforms-discord)
+  - [Telegram](en-usage-platforms-telegram)
+  - [Slack](en-usage-platforms-slack)
+  - [LINE](en-usage-platforms-line)
+  - [Web Page Bot](en-usage-platforms-webpage)
+  - [HTTP Bot](en-usage-platforms-http-bot)
+  - [KOOK](en-usage-platforms-kook)
+  - [Feishu](en-usage-platforms-lark)
+  - [DingTalk](en-usage-platforms-dingtalk)
+  - [WeChat Official Account](en-usage-platforms-wxoa)
+  - **QQ (OneBot v11)**
+    - [NapCat](en-usage-platforms-qq-aiocqhttp-napcat)
+    - [Lagrange](en-usage-platforms-qq-aiocqhttp-lagrange)
+    - [LiteLoaderQQNT](en-usage-platforms-qq-aiocqhttp-llonebot)
+  - **Satori (QQ & Multi-Platform)**
+    - [Lucky Lilla Desktop](en-usage-platforms-satori-llonebot)
+  - **QQ Official Bot**
+    - [QQ Official Bot API (Webhook)](en-usage-platforms-qq-official_webhook)
+  - **WeCom (Enterprise WeChat)**
+    - [WeCom](en-usage-platforms-wecom-wecom)
+    - [WeCom Customer Service](en-usage-platforms-wecom-wecomcs)
+    - [WeCom Intelligent Bot](en-usage-platforms-wecom-wecombot)
+  - **WeChat**
+    - [Personal WeChat (OpenClaw)](en-usage-platforms-wechat-weixin)
+- **AI Configuration**
+  - [Models](en-usage-models-readme)
+  - [Pipelines](en-usage-pipelines-readme)
+  - **Agent Platforms**
+    - [Using Dify with LangBot](en-usage-pipelines-dify)
+    - [Using n8n with LangBot](en-usage-pipelines-n8n)
+    - [Using Langflow with LangBot](en-usage-pipelines-langflow)
+    - [Integrating Coze API](en-usage-pipelines-coze)
+    - [Using WeKnora with LangBot](en-usage-pipelines-weknora)
+    - [Using DeerFlow with LangBot](en-usage-pipelines-deerflow)
+  - [Knowledge Base](en-usage-knowledge-readme)
+  - [MCP Server](en-usage-mcp-readme)
+  - **Sandbox**
+    - [Sandbox](en-usage-sandbox-readme)
+    - [Runtimes and Extensions](en-usage-sandbox-runtime-relationships)
+    - [Sandbox Configuration](en-usage-sandbox-config)
+  - [Skills](en-usage-skills-readme)
+- **Advanced Operations**
+  - [Configure HTTP Reverse Proxy or Access LangBot Through Gateway](en-workshop-production-proxy-and-ssl)
+  - [Network Configuration Details](en-workshop-network-details)
+  - [MCP Ecosystem Details](en-workshop-mcp-details)
+  - [Platform Feature Support](en-insight-platform-features)
+  - **Third-Party Model Providers**
+    - [Integrating LangBot with New API](en-workshop-newapi-integration)
+    - [Integrating Models with PPIO Cloud API](en-workshop-ppio-integration)
+    - [Integrating Models with 302 AI](en-workshop-302ai-integration)
+- **Using Plugins**
+  - [LangBot Plugins](en-plugin-plugin-intro)
+  - [System Compatibility](en-plugin-compatibility)
+
+</details>
+
+<details>
+<summary>Developers</summary>
+
+- **Plugin Development**
+  - [Plugin Development Tutorial](en-plugin-dev-tutor)
+  - [Completing Plugin Configuration Information](en-plugin-dev-basic-info)
+  - [Plugin Directory Structure](en-plugin-dev-directory-structure)
+  - **Component Development**
+    - [Adding Components](en-plugin-dev-components-add)
+    - [Component: Event Listener](en-plugin-dev-components-event-listener)
+    - [Component: Command](en-plugin-dev-components-command)
+    - [Component: Tool](en-plugin-dev-components-tool)
+    - [Component: Knowledge Engine](en-plugin-dev-components-knowledge-engine)
+    - [Component: Parser](en-plugin-dev-components-parser)
+    - [Component: Page](en-plugin-dev-components-page)
+  - [Code Style Guide](en-plugin-dev-style)
+  - [Migration Guide](en-plugin-dev-migration)
+  - **Publish Plugin**
+    - [Publish to Plugin Marketplace](en-plugin-dev-publish-market)
+    - [Distribute Plugins via GitHub](en-plugin-dev-publish-github)
+- **Plugin SDK API**
+  - [Plugin Common APIs](en-plugin-dev-apis-common)
+  - [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
+  - [Message Platform Entities](en-plugin-dev-apis-messages)
+  - [Plugin Technical Details](en-plugin-dev-apis-tech-details)
+- **Core Development**
+  - [AI Assistant Context](en-develop-agent-context)
+  - [Development Configuration](en-develop-dev-config)
+  - [Debugging Plugin Runtime, CLI, SDK](en-develop-plugin-runtime)
+  - [Component Architecture](en-develop-comp-arch)
+  - [Implementing a Message Platform Adapter](en-workshop-impl-platform-adapter)
+
+</details>
+
+<details>
+<summary>API Reference</summary>
+
+- **Service API**
+  - [Service API Overview](en-tags-readme)
+  - [Webhooks](en-tags-webhook)
+
+</details>
+
+<details>
+<summary>Other pages</summary>
+
 - [Component: Knowledge Retriever](en-plugin-dev-components-knowledge-retriever)
-- [Component: Page](en-plugin-dev-components-page)
-- [Component: Parser](en-plugin-dev-components-parser)
-- [Component: Tool](en-plugin-dev-components-tool)
-- [Plugin Directory Structure](en-plugin-dev-directory-structure)
-- [Migration Guide](en-plugin-dev-migration)
-- [Distribute Plugins via GitHub](en-plugin-dev-publish-github)
-- [Publish to Plugin Marketplace](en-plugin-dev-publish-market)
-- [Code Style Guide](en-plugin-dev-style)
-- [Plugin Development Tutorial](en-plugin-dev-tutor)
-- [LangBot Plugins](en-plugin-plugin-intro)
-- [Service API Overview](en-tags-readme)
-- [Webhooks](en-tags-webhook)
-- [Knowledge Base](en-usage-knowledge-readme)
-- [MCP Server](en-usage-mcp-readme)
-- [Models](en-usage-models-readme)
-- [Integrating Coze API](en-usage-pipelines-coze)
-- [Using DeerFlow with LangBot](en-usage-pipelines-deerflow)
-- [Using Dify with LangBot](en-usage-pipelines-dify)
-- [Using Langflow with LangBot](en-usage-pipelines-langflow)
-- [Using n8n with LangBot](en-usage-pipelines-n8n)
-- [Pipelines](en-usage-pipelines-readme)
-- [Using WeKnora with LangBot](en-usage-pipelines-weknora)
-- [DingTalk](en-usage-platforms-dingtalk)
-- [Discord](en-usage-platforms-discord)
-- [HTTP Bot](en-usage-platforms-http-bot)
-- [KOOK](en-usage-platforms-kook)
-- [Feishu](en-usage-platforms-lark)
-- [LINE](en-usage-platforms-line)
-- [Lagrange](en-usage-platforms-qq-aiocqhttp-lagrange)
-- [LiteLoaderQQNT](en-usage-platforms-qq-aiocqhttp-llonebot)
-- [NapCat](en-usage-platforms-qq-aiocqhttp-napcat)
-- [QQ Official Bot API (Webhook)](en-usage-platforms-qq-official_webhook)
-- [Bots](en-usage-platforms-readme)
-- [Lucky Lilla Desktop](en-usage-platforms-satori-llonebot)
-- [Slack](en-usage-platforms-slack)
-- [Telegram](en-usage-platforms-telegram)
-- [Web Page Bot](en-usage-platforms-webpage)
-- [Personal WeChat (OpenClaw)](en-usage-platforms-wechat-weixin)
-- [WeCom](en-usage-platforms-wecom-wecom)
-- [WeCom Intelligent Bot](en-usage-platforms-wecom-wecombot)
-- [WeCom Customer Service](en-usage-platforms-wecom-wecomcs)
-- [WeChat Official Account](en-usage-platforms-wxoa)
-- [Sandbox Configuration](en-usage-sandbox-config)
-- [Sandbox](en-usage-sandbox-readme)
-- [Runtimes and Extensions](en-usage-sandbox-runtime-relationships)
-- [Skills](en-usage-skills-readme)
-- [Integrating Models with 302 AI](en-workshop-302ai-integration)
-- [Implementing a Message Platform Adapter](en-workshop-impl-platform-adapter)
-- [MCP Ecosystem Details](en-workshop-mcp-details)
-- [Network Configuration Details](en-workshop-network-details)
-- [Integrating LangBot with New API](en-workshop-newapi-integration)
-- [Integrating Models with PPIO Cloud API](en-workshop-ppio-integration)
-- [Configure HTTP Reverse Proxy or Access LangBot Through Gateway](en-workshop-production-proxy-and-ssl)
 
-### 日本語
+</details>
 
-- [コマンド](ja-deploy-command)
-- [Dockerデプロイ](ja-deploy-langbot-docker)
-- [Kubernetes デプロイ](ja-deploy-langbot-kubernetes)
-- [手動デプロイ](ja-deploy-langbot-manual)
-- [1Panelデプロイ](ja-deploy-langbot-one-click-1panel)
-- [aaPanelデプロイ](ja-deploy-langbot-one-click-bt)
-- [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
-- [システム環境設定](ja-deploy-settings)
-- [LangBotの更新](ja-deploy-update)
-- [AI アシスタント開発コンテキスト](ja-develop-agent-context)
-- [コンポーネントアーキテクチャ](ja-develop-comp-arch)
-- [開発設定](ja-develop-dev-config)
-- [プラグインランタイム、CLI、SDKのデバッグ](ja-develop-plugin-runtime)
-- [コミュニティリソース](ja-insight-community)
-- [データ収集ポリシー](ja-insight-data-collection-policy)
-- [機能](ja-insight-features)
-- [LangBotドキュメントへようこそ](ja-insight-guide)
-- [各メッセージプラットフォームの機能サポート](ja-insight-platform-features)
-- [トラブルシューティング](ja-insight-troubleshooting)
-- [システム互換性](ja-plugin-compatibility)
-- [プラグイン共通API](ja-plugin-dev-apis-common)
-- [メッセージプラットフォームエンティティ](ja-plugin-dev-apis-messages)
-- [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
-- [プラグイン技術詳細](ja-plugin-dev-apis-tech-details)
-- [プラグイン設定情報の完成](ja-plugin-dev-basic-info)
-- [コンポーネントの追加](ja-plugin-dev-components-add)
-- [コンポーネント: Command](ja-plugin-dev-components-command)
-- [コンポーネント: イベントリスナー](ja-plugin-dev-components-event-listener)
-- [コンポーネント: 知識エンジン](ja-plugin-dev-components-knowledge-engine)
+</details>
+
+<details>
+<summary><strong>日本語</strong></summary>
+
+<details>
+<summary>ガイド</summary>
+
+- **クイックスタート**
+  - [LangBotドキュメントへようこそ](ja-insight-guide)
+  - [トラブルシューティング](ja-insight-troubleshooting)
+  - [機能](ja-insight-features)
+  - [コミュニティリソース](ja-insight-community)
+  - [データ収集ポリシー](ja-insight-data-collection-policy)
+- **インストール**
+  - [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
+  - [Dockerデプロイ](ja-deploy-langbot-docker)
+  - [Kubernetes デプロイ](ja-deploy-langbot-kubernetes)
+  - [1Panelデプロイ](ja-deploy-langbot-one-click-1panel)
+  - [aaPanelデプロイ](ja-deploy-langbot-one-click-bt)
+  - [手動デプロイ](ja-deploy-langbot-manual)
+  - [システム環境設定](ja-deploy-settings)
+  - [LangBotの更新](ja-deploy-update)
+  - [コマンド](ja-deploy-command)
+- **ボットを設定**
+  - [ボット（Bots）](ja-usage-platforms-readme)
+  - [Discord](ja-usage-platforms-discord)
+  - [Telegram](ja-usage-platforms-telegram)
+  - [Slack](ja-usage-platforms-slack)
+  - [LINE](ja-usage-platforms-line)
+  - [ウェブページボット](ja-usage-platforms-webpage)
+  - [HTTP ボット](ja-usage-platforms-http-bot)
+  - [KOOK](ja-usage-platforms-kook)
+  - [Feishu](ja-usage-platforms-lark)
+  - [DingTalk](ja-usage-platforms-dingtalk)
+  - [WeChat Official Account](ja-usage-platforms-wxoa)
+  - **QQ (OneBot v11)**
+    - [NapCat](ja-usage-platforms-qq-aiocqhttp-napcat)
+    - [Lagrange](ja-usage-platforms-qq-aiocqhttp-lagrange)
+    - [LiteLoaderQQNT](ja-usage-platforms-qq-aiocqhttp-llonebot)
+  - **Satori（QQ等マルチプラットフォーム）**
+    - [Lucky Lilla Desktop](ja-usage-platforms-satori-llonebot)
+  - **QQ 公式ボット**
+    - [QQ 公式ボット API（Webhook）](ja-usage-platforms-qq-official_webhook)
+  - **WeCom（企業微信）**
+    - [WeCom](ja-usage-platforms-wecom-wecom)
+    - [企業微信カスタマーサービス](ja-usage-platforms-wecom-wecomcs)
+    - [WeCom インテリジェントボット](ja-usage-platforms-wecom-wecombot)
+  - **WeChat**
+    - [個人 WeChat（OpenClaw）](ja-usage-platforms-wechat-weixin)
+- **AI 設定**
+  - [モデル (Models)](ja-usage-models-readme)
+  - [対話パイプライン (Pipelines)](ja-usage-pipelines-readme)
+  - **Agent プラットフォーム**
+    - [LangBotでのDifyの使用](ja-usage-pipelines-dify)
+    - [LangBotでのn8nの使用](ja-usage-pipelines-n8n)
+    - [LangBotでのLangflowの使用](ja-usage-pipelines-langflow)
+    - [Coze APIの統合](ja-usage-pipelines-coze)
+    - [LangBot で WeKnora を使用する](ja-usage-pipelines-weknora)
+    - [LangBot で DeerFlow を使用する](ja-usage-pipelines-deerflow)
+  - [ナレッジベース](ja-usage-knowledge-readme)
+  - [MCP サーバー](ja-usage-mcp-readme)
+  - **サンドボックス**
+    - [サンドボックス (Sandbox)](ja-usage-sandbox-readme)
+    - [ランタイムと拡張機能の関係](ja-usage-sandbox-runtime-relationships)
+    - [サンドボックス設定](ja-usage-sandbox-config)
+  - [スキル (Skills)](ja-usage-skills-readme)
+- **運用ガイド**
+  - [HTTPリバースプロキシの設定またはゲートウェイ経由でのLangBotへのアクセス](ja-workshop-production-proxy-and-ssl)
+  - [ネットワーク設定の詳細](ja-workshop-network-details)
+  - [MCPエコシステムの詳細](ja-workshop-mcp-details)
+  - [各メッセージプラットフォームの機能サポート](ja-insight-platform-features)
+  - **サードパーティモデル接続**
+    - [LangBotとNew APIの統合](ja-workshop-newapi-integration)
+    - [PPIO Cloud APIとのモデル統合](ja-workshop-ppio-integration)
+    - [302 AIとのモデル統合](ja-workshop-302ai-integration)
+- **プラグインの利用**
+  - [LangBotプラグイン](ja-plugin-plugin-intro)
+  - [システム互換性](ja-plugin-compatibility)
+
+</details>
+
+<details>
+<summary>開発者</summary>
+
+- **プラグイン開発**
+  - [プラグイン開発チュートリアル](ja-plugin-dev-tutor)
+  - [プラグイン設定情報の完成](ja-plugin-dev-basic-info)
+  - [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
+  - **コンポーネント開発**
+    - [コンポーネントの追加](ja-plugin-dev-components-add)
+    - [コンポーネント: イベントリスナー](ja-plugin-dev-components-event-listener)
+    - [コンポーネント: Command](ja-plugin-dev-components-command)
+    - [コンポーネント: Tool](ja-plugin-dev-components-tool)
+    - [コンポーネント: 知識エンジン](ja-plugin-dev-components-knowledge-engine)
+    - [コンポーネント: パーサー](ja-plugin-dev-components-parser)
+    - [コンポーネント：ページ](ja-plugin-dev-components-page)
+  - [コードスタイルガイド](ja-plugin-dev-style)
+  - [移行ガイド](ja-plugin-dev-migration)
+  - **プラグインを配布**
+    - [プラグインマーケットプレイスに公開](ja-plugin-dev-publish-market)
+    - [GitHub経由でプラグインを配布](ja-plugin-dev-publish-github)
+- **プラグイン SDK API**
+  - [プラグイン共通API](ja-plugin-dev-apis-common)
+  - [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
+  - [メッセージプラットフォームエンティティ](ja-plugin-dev-apis-messages)
+  - [プラグイン技術詳細](ja-plugin-dev-apis-tech-details)
+- **コア開発**
+  - [AI アシスタント開発コンテキスト](ja-develop-agent-context)
+  - [開発設定](ja-develop-dev-config)
+  - [プラグインランタイム、CLI、SDKのデバッグ](ja-develop-plugin-runtime)
+  - [コンポーネントアーキテクチャ](ja-develop-comp-arch)
+  - [メッセージプラットフォームアダプターの実装](ja-workshop-impl-platform-adapter)
+
+</details>
+
+<details>
+<summary>API リファレンス</summary>
+
+- **Service API**
+  - [Service API 概要](ja-tags-readme)
+  - [Webhook](ja-tags-webhook)
+
+</details>
+
+<details>
+<summary>Other pages</summary>
+
 - [コンポーネント: ナレッジリトリーバー](ja-plugin-dev-components-knowledge-retriever)
-- [コンポーネント：ページ](ja-plugin-dev-components-page)
-- [コンポーネント: パーサー](ja-plugin-dev-components-parser)
-- [コンポーネント: Tool](ja-plugin-dev-components-tool)
-- [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
-- [移行ガイド](ja-plugin-dev-migration)
-- [GitHub経由でプラグインを配布](ja-plugin-dev-publish-github)
-- [プラグインマーケットプレイスに公開](ja-plugin-dev-publish-market)
-- [コードスタイルガイド](ja-plugin-dev-style)
-- [プラグイン開発チュートリアル](ja-plugin-dev-tutor)
-- [LangBotプラグイン](ja-plugin-plugin-intro)
-- [Service API 概要](ja-tags-readme)
-- [Webhook](ja-tags-webhook)
-- [ナレッジベース](ja-usage-knowledge-readme)
-- [MCP サーバー](ja-usage-mcp-readme)
-- [モデル (Models)](ja-usage-models-readme)
-- [Coze APIの統合](ja-usage-pipelines-coze)
-- [LangBot で DeerFlow を使用する](ja-usage-pipelines-deerflow)
-- [LangBotでのDifyの使用](ja-usage-pipelines-dify)
-- [LangBotでのLangflowの使用](ja-usage-pipelines-langflow)
-- [LangBotでのn8nの使用](ja-usage-pipelines-n8n)
-- [対話パイプライン (Pipelines)](ja-usage-pipelines-readme)
-- [LangBot で WeKnora を使用する](ja-usage-pipelines-weknora)
-- [DingTalk](ja-usage-platforms-dingtalk)
-- [Discord](ja-usage-platforms-discord)
-- [HTTP ボット](ja-usage-platforms-http-bot)
-- [KOOK](ja-usage-platforms-kook)
-- [Feishu](ja-usage-platforms-lark)
-- [LINE](ja-usage-platforms-line)
-- [Lagrange](ja-usage-platforms-qq-aiocqhttp-lagrange)
-- [LiteLoaderQQNT](ja-usage-platforms-qq-aiocqhttp-llonebot)
-- [NapCat](ja-usage-platforms-qq-aiocqhttp-napcat)
-- [QQ 公式ボット API（Webhook）](ja-usage-platforms-qq-official_webhook)
-- [ボット（Bots）](ja-usage-platforms-readme)
-- [Lucky Lilla Desktop](ja-usage-platforms-satori-llonebot)
-- [Slack](ja-usage-platforms-slack)
-- [Telegram](ja-usage-platforms-telegram)
-- [ウェブページボット](ja-usage-platforms-webpage)
-- [個人 WeChat（OpenClaw）](ja-usage-platforms-wechat-weixin)
-- [WeCom](ja-usage-platforms-wecom-wecom)
-- [WeCom インテリジェントボット](ja-usage-platforms-wecom-wecombot)
-- [企業微信カスタマーサービス](ja-usage-platforms-wecom-wecomcs)
-- [WeChat Official Account](ja-usage-platforms-wxoa)
-- [サンドボックス設定](ja-usage-sandbox-config)
-- [サンドボックス (Sandbox)](ja-usage-sandbox-readme)
-- [ランタイムと拡張機能の関係](ja-usage-sandbox-runtime-relationships)
-- [スキル (Skills)](ja-usage-skills-readme)
-- [302 AIとのモデル統合](ja-workshop-302ai-integration)
-- [メッセージプラットフォームアダプターの実装](ja-workshop-impl-platform-adapter)
-- [MCPエコシステムの詳細](ja-workshop-mcp-details)
-- [ネットワーク設定の詳細](ja-workshop-network-details)
-- [LangBotとNew APIの統合](ja-workshop-newapi-integration)
-- [PPIO Cloud APIとのモデル統合](ja-workshop-ppio-integration)
-- [HTTPリバースプロキシの設定またはゲートウェイ経由でのLangBotへのアクセス](ja-workshop-production-proxy-and-ssl)
+
+</details>
+
+</details>
