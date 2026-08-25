@@ -128,6 +128,30 @@
 </details>
 
 <details>
+<summary>文章</summary>
+
+- **浏览**
+  - [LangBot 文章](zh-articles-index)
+- **产品动态**
+  - [LangBot Cloud 新版上线：多用户 Workspace 也来到开源版](zh-articles-langbot-cloud-multi-user-workspaces)
+- **技术解析**
+  - [LangBot v4.10.0：Agent 沙箱与技能——让 Agent 真正像开发者一样工作](zh-articles-langbot-v4100-sandbox-skills)
+  - [LangBot v4.9.0：知识库全面插件化——RAG 引擎、解析器与无边界知识架构](zh-articles-langbot-v490-rag-plugin-architecture)
+  - [深入 LangBot 插件系统：进程隔离、事件驱动与组件化架构](zh-articles-langbot-plugin-system-deep-dive)
+- **教程与集成**
+  - [LangTARS：开源 AI Agent 远程控制电脑 — 支持接入 Dify 和 n8n 工作流](zh-articles-langtars-remote-pc-control-dify-n8n)
+  - [5分钟将 DeepSeek R1 接入微信、企业微信与 Discord (免费教程)](zh-articles-connect-deepseek-to-wechat)
+  - [5 分钟部署你的 AI 机器人到 Discord、Telegram 和微信](zh-articles-deploy-ai-bot-in-5-minutes)
+  - [终于让 Dify Agent 在 Discord、Telegram 和 Slack 上跑起来了](zh-articles-dify-agent-discord-telegram-slack)
+  - [用 Langflow 拖拽式工作流构建多平台 AI 机器人](zh-articles-langflow-drag-and-drop-ai-bot)
+  - [用 n8n 和 LangBot 构建多平台 AI 聊天机器人](zh-articles-n8n-multi-platform-ai-chatbot)
+  - [LangBot 4.6.0 外部知识库教程：集成 Dify 实现 RAG 对话](zh-articles-dify-langbot-rag-knowledge-base)
+- **公告**
+  - [LangBot 博客正式上线](zh-articles-welcome)
+
+</details>
+
+<details>
 <summary>API 参考</summary>
 
 - **Service API**
@@ -264,6 +288,30 @@
 </details>
 
 <details>
+<summary>Articles</summary>
+
+- **Browse**
+  - [LangBot Articles](en-articles-index)
+- **Product Updates**
+  - [The new LangBot Cloud is here — and multi-user Workspaces are now in open source](en-articles-langbot-cloud-multi-user-workspaces)
+- **Engineering**
+  - [LangBot v4.10.0: Agentic Sandbox & Skills — Letting Your Agent Work Like a Developer](en-articles-langbot-v4100-sandbox-skills)
+  - [LangBot v4.9.0: Full RAG Plugin Architecture — Knowledge Without Borders](en-articles-langbot-v490-rag-plugin-architecture)
+  - [Deep Dive into the LangBot Plugin System: Process Isolation, Event-Driven Hooks, and Component Architecture](en-articles-langbot-plugin-system-deep-dive)
+- **Tutorials & Integrations**
+  - [LangTARS: Open-Source AI Agent for Remote PC Control — Works with Dify, n8n & 10+ Messaging Platforms](en-articles-langtars-remote-pc-control-dify-n8n)
+  - [How to Connect DeepSeek R1 to WeChat, Discord & Telegram in 5 Minutes (FREE)](en-articles-connect-deepseek-to-wechat)
+  - [Deploy Your Own AI Bot to Discord, Telegram & WeChat in 5 Minutes](en-articles-deploy-ai-bot-in-5-minutes)
+  - [Finally Got My Dify Agent Working in Discord, Telegram and Slack](en-articles-dify-agent-discord-telegram-slack)
+  - [How I Built a Multi-Platform AI Bot with Langflow's Drag-and-Drop Workflows](en-articles-langflow-drag-and-drop-ai-bot)
+  - [How I Built a Multi-Platform AI Chatbot with n8n and LangBot](en-articles-n8n-multi-platform-ai-chatbot)
+  - [LangBot 4.6.0 External Knowledge Base Tutorial: Integrating Dify with LangBot for RAG-powered Conversations](en-articles-dify-langbot-rag-knowledge-base)
+- **Announcements**
+  - [Introducing the LangBot Blog](en-articles-welcome)
+
+</details>
+
+<details>
 <summary>API Reference</summary>
 
 - **Service API**
@@ -392,6 +440,30 @@
   - [プラグインランタイム、CLI、SDKのデバッグ](ja-develop-plugin-runtime)
   - [コンポーネントアーキテクチャ](ja-develop-comp-arch)
   - [メッセージプラットフォームアダプターの実装](ja-workshop-impl-platform-adapter)
+
+</details>
+
+<details>
+<summary>記事</summary>
+
+- **一覧**
+  - [LangBot 記事](ja-articles-index)
+- **製品アップデート**
+  - [新しい LangBot Cloud が公開—オープンソース版もマルチユーザー Workspace に対応](ja-articles-langbot-cloud-multi-user-workspaces)
+- **エンジニアリング**
+  - [LangBot v4.10.0：Agent Sandbox と Skills](ja-articles-langbot-v4100-sandbox-skills)
+  - [LangBot v4.9.0：完全プラグイン化された RAG アーキテクチャ](ja-articles-langbot-v490-rag-plugin-architecture)
+  - [LangBot プラグインシステム詳解：プロセス分離・イベント駆動・コンポーネント設計](ja-articles-langbot-plugin-system-deep-dive)
+- **チュートリアルと連携**
+  - [LangTARS：Dify・n8n と連携するオープンソース PC 操作 Agent](ja-articles-langtars-remote-pc-control-dify-n8n)
+  - [DeepSeek R1 を WeChat・Discord・Telegram に5分で接続する方法](ja-articles-connect-deepseek-to-wechat)
+  - [AI Bot を Discord・Telegram・WeChat に5分でデプロイ](ja-articles-deploy-ai-bot-in-5-minutes)
+  - [Dify Agent を Discord・Telegram・Slack で動かす](ja-articles-dify-agent-discord-telegram-slack)
+  - [Langflow のドラッグ＆ドロップでマルチプラットフォーム AI Bot を構築](ja-articles-langflow-drag-and-drop-ai-bot)
+  - [n8n と LangBot でマルチプラットフォーム AI Chatbot を構築](ja-articles-n8n-multi-platform-ai-chatbot)
+  - [LangBot 4.6.0 外部ナレッジベース入門：Dify と連携した RAG 会話](ja-articles-dify-langbot-rag-knowledge-base)
+- **お知らせ**
+  - [LangBot Blog のご紹介](ja-articles-welcome)
 
 </details>
 
