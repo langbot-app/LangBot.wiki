@@ -22,9 +22,9 @@ LangBotはRAG（Retrieval-Augmented Generation）をネイティブサポート�
 
 パイプライン設定に移動し、「AI」タブで`Local Agent`をランナーとして選択してから、先ほど作成したナレッジベースを選択します。
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
 
 ### 再順位付けの設定（オプション）
 
@@ -41,7 +41,7 @@ LangBotはRAG（Retrieval-Augmented Generation）をネイティブサポート�
 
 これで`チャットデバッグ`でナレッジベースを使用したり、このパイプラインにリンクされたボットを通じて使用できます:
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
 
 ## カスタムRAGエンジンの開発
 

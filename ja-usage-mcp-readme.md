@@ -33,15 +33,15 @@ LangBot は MCP サーバー由来のツールを利用できます。MCP サー
 
 `プラグイン管理` → `MCP 管理` を開きます：
 
-<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/mcp/mcp02.png" alt="MCP 管理ページ" />
+<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp02.png" alt="MCP 管理ページ" />
 
 右上の `追加` → `MCP サーバーを追加` をクリック。**ローカル（stdio）**または**リモート**モードを選びます。リモートは URL を貼り付けるだけ、ローカルは起動コマンドを入力します。`テスト` で接続を確認、`送信` で保存します：
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/mcp/mcp03.png" alt="MCP サーバー作成" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp03.png" alt="MCP サーバー作成" />
 
 保存後、カードのスイッチをオンにして接続します。カードをクリックすると詳細を確認できます：
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/mcp/mcp05.png" alt="MCP サーバー詳細" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp05.png" alt="MCP サーバー詳細" />
 
 ## パイプラインで有効化
 

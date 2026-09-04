@@ -240,34 +240,34 @@ volumes:
 ## 登录微信
 
 1. 成功启动 WeChatPadPro 后根据你的 serverip:port 访问 WeChatPadPro 的 Swagger  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-30-49.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-30-49.png)
 
 2. 填入 adminKey  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-30-49.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-30-49.png)
 
 3. 获取 token  
 ** try it out `/admin/GanAuthKey1` 接口 body 中的 days 改为 365 即可  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-33-18.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-33-18.png)
 
 等待返回拿到里面的 token 回填入上面的 token  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-36-41.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-36-41.png)
 
 5. 登录微信  
 ** try it out `/login/GetLoginQrCodeNew` 接口即可（和服务器是同市或者同省）  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-37-40.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-37-40.png)
 
 ** 如果是云服务器，需要填入 Proxy  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/login2.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/login2.png)
 
 ** 返回的参数中有登录二维码链接，打开扫码登录即可  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/login3.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/login3.png)
 
 ** 手机登录后看是否有 iPad 在线，如果不在线就使用, 查看扫码状态  
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/ipadlogin.jpg)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/ipadlogin.jpg)
 
 > 没有在线的话是因为什么（这是我已经成功登录，扫码状态过期了）  
 
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-41-05.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/Snipaste_2025-06-09_22-41-05.png)
 
 6. 记录你的 adminkey、token、wx 地址和访问地址（wxid 可以不管）
 
@@ -279,7 +279,7 @@ volumes:
 - `wxid` 填写该登录账号的 wxid  
 - `wechatpad_token` 填写 WeChatPadPro 的 token  
 
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/langbotset.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/wechat/../../../../images/zh/deploy/platforms/wechat/langbotset.png)
 
 ## 详细的 API 接口文档
 

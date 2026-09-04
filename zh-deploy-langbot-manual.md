@@ -7,7 +7,7 @@
 
 1. 前往[Release](https://github.com/langbot-app/LangBot/releases)页面下载最新版本的压缩包（推荐）`langbot-xxx-all.zip`（请勿下载 Source Code，因为其中不包含 WebUI）。解压，在解压目录打开命令行（终端）
 
-![下载Release](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/manual/dl_release.png)
+![下载Release](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/manual/dl_release.png)
 
 2. 安装依赖
 

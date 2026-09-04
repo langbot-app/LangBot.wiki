@@ -2,7 +2,7 @@
 
 知识检索器（Knowledge Retriever）组件允许插件为 LangBot 提供外部知识库检索能力。当用户在 LangBot 中创建外部知识库时，可以选择由插件提供的知识检索器来检索知识。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
 
 ## 添加知识检索器组件
 
@@ -260,6 +260,6 @@ search_mode = self.config.get('search_mode', 'embedding')
 2. 添加外部知识库
 3. 选择您的插件提供的知识检索器并填写配置
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
 
 保存后即可在 LangBot 流水线中选用该知识库。

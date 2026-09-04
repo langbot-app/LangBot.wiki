@@ -10,23 +10,23 @@ LangBot supports one-click DingTalk app creation with automatic credential filli
 2. Enter a bot name, select `DingTalk` as the platform/adapter
 3. In the **One-Click Create App** section that appears, click the **Start** button
 
-![One-Click Create App](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
+![One-Click Create App](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
 
 4. Scan the QR code with the DingTalk app. On your phone, select the organization to create the bot in
 
-![Select Organization](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
+![Select Organization](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
 
 5. Choose to **create a new bot** or **select an existing one**
 
-![Create or Select Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
+![Create or Select Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
 
 6. After authorization, the phone will show "Configuration Successful", and Client ID / Client Secret will be **auto-filled** in the LangBot WebUI
 
-![Config Success](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
+![Config Success](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
 
 7. **Manually fill in the bot name** (must match the DingTalk bot name), and the **Robot Code** (required for image/file features — get it from DingTalk Developer Console > Bot Configuration)
 
-![Fill Name and Code](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_fill_name_and_code.png)
+![Fill Name and Code](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_fill_name_and_code.png)
 
 8. Click **Submit** to complete
 
@@ -42,55 +42,55 @@ LangBot supports one-click DingTalk app creation with automatic credential filli
 ### Create Bot
 
 Enter the [DingTalk Developer Backend](https://open-dev.dingtalk.com/?spm=ding_open_doc.document.0.0.74f445e5MkawbT#/), log in and enter the organization. After successful login, enter the open platform, which looks like this:
-![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
+![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
 
 Click `Application Development` at the top, then click the blue button `Create Application` on the right, fill in the basic information of the bot, and click save.
 
 Enter the bot's backend, for example, if we have a bot named langbot2, its management page looks like this:
-![Bot Page](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
+![Bot Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
 
 ### Configure Bot
 
 Click `Add Application Capability`, `Other Application Capabilities`, `Configure` in `Robot`, click configure and fill in the information, as shown below:
-![Bot Configuration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
+![Bot Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
 
 Click `Publish` at the bottom of the page, after successful publication, click `Version Management and Publishing` at the bottom left of the bot page, as shown:
-![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
+![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
 
 If this is the first time creating a bot, the right side is empty, you need to click `Create New Version`, set information in it, then set `Application Visibility Range`, and click save.
 
 Click `Event Subscription`, change the push method to `Stream Mode Push`.
 
 If card streaming is needed, you must apply for card permissions in the permission management, as shown:
-![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
+![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
 
-![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
+![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
 
 Additionally, for card messages you mainly need to create a card template and record the template ID to fill in the configuration, the process is as follows:
 > The card content template ID can be obtained by logging into the developer backend > [Card Platform](https://open-dev.dingtalk.com/fe/card?spm=ding_open_doc.document.0.0.33cf2281L0fXsV)
 
 Fill in information when creating a new template, as shown:
-![Fill in information for new template](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk8.png)
+![Fill in information for new template](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk8.png)
 
 Select a preset template (just choose the first one and modify the template content later), as shown:
-![Select preset template](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk9.png)
+![Select preset template](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk9.png)
 Click Use
-![Click](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk10.png)
+![Click](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk10.png)
 Create
-![Create](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk11.png)
+![Create](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk11.png)
 
 After clicking Create you'll be redirected to edit the template. As shown, you can freely edit your desired card message:
-![Edit template](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk12.png)
+![Edit template](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk12.png)
 
 For the main content, keep the default 'content' unchanged:
-![Don't modify](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk13.png)
+![Don't modify](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk13.png)
 
 Widescreen configuration parameters, you need to add . in the template variables. See [DingTalk Widescreen Configuration](https://open.dingtalk.com/document/development/configure-widescreen-cards)
-![Widescreen Configuration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk16.png)
+![Widescreen Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk16.png)
 
 After editing and confirming everything is correct, save it and copy the template ID to fill in the configuration file:
-![Save](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk14.png)
-![Copy template ID](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk15.png)
+![Save](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk14.png)
+![Copy template ID](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk15.png)
 
 ### Fill in Configuration Information
 
@@ -101,17 +101,17 @@ Record the above configuration items and fill them in the LangBot bot configurat
 
 Click [Card Platform](https://open-dev.dingtalk.com/fe/card?spm=ding_open_doc.document.0.0.33cf2281L0fXsV), copy the corresponding bound template ID from the template list, and fill it into the card template ID field.
 
-![Connect to LangBot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/connect_to_langbot.png)
+![Connect to LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/connect_to_langbot.png)
 
 Streaming related:
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk17.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk17.png)
 
 **Start LangBot**.
 
 ### Add Bot
 
 This article uses DingTalk Windows desktop version as an example, click `Search` at the top, `Features`, then enter the name of the bot you just created, as shown:
-![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
+![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
 
 Click on the bot to chat with it.
 

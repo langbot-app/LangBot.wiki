@@ -23,11 +23,11 @@ Github にログインしてダウンロードする必要があります。特�
 
 画像に従ってダウンロードします：
 
-![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_1.png)
+![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_1.png)
 
-![Image 2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_2.png)
+![Image 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_2.png)
 
-![Image 3](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_3.png)
+![Image 3](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_3.png)
 
 ### 最終ステップ
 
@@ -45,7 +45,7 @@ Github にログインしてダウンロードする必要があります。特�
 
 Lagrange を LangBot に接続するように設定する必要があります。Lagrange の設定ファイル appsettings.json を編集し、Implementations の接続設定が以下の画像の内容と一致することを確認してください：
 
-![Configure Connection](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/config_lgr.png)
+![Configure Connection](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/config_lgr.png)
 
 Type は `ReverseWebSocket` である必要があります；
 Host は LangBot を実行しているホストの IP です。同じホストにある場合は、`127.0.0.1` と記述できます；
@@ -59,7 +59,7 @@ Bots をクリックし、次に Add をクリックします
 
 `Platform/Adapter Selection` で `OneBot v11` を選択します
 
-![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
+![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
 
 > [!NOTE]
 > 注意：複数の docker コンテナに関連するネットワーク接続の問題がある場合は、[ネットワーク設定の詳細](en-workshop-network-details)を参照してください

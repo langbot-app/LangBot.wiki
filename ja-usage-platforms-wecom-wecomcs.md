@@ -6,7 +6,7 @@
 
 ## 効果のデモンストレーション
 
-![効果のデモンストレーション](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
+![効果のデモンストレーション](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
 
 ## 企業微信カスタマーサービスをデプロイする
 
@@ -14,11 +14,11 @@
 
 [企業微信カスタマーサービス管理画面](https://kf.weixin.qq.com/kf)を開き、ログイン後、「企業情報」をクリックし、「企業ID」を取得します。
 
-![ホーム画面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
+![ホーム画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
 
 企業IDを保存したら、「開発構成」をクリックし、「開始使用」をクリックして、Token と EncodingAESKey をランダムに生成します。この3つの項目を LangBot 設定ページに入力します。Secret は適当に填写如下图所示：
 
-![connect](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
+![connect](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
 
 LangBot 設定ページの提交をクリックして 로봇を有効化し、Webhook コールバックアドレスをコピーし、企業微信カスタマーサービス管理画面の URL に入力します（自分の IP またはドメインに変更することを忘れないでください）。保存をクリックし、成功すれば正常に接続できることを意味します。
 

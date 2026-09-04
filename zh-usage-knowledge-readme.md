@@ -22,9 +22,9 @@ LangBot 原生支持 RAG（Retrieval-Augmented Generation，即检索增强生�
 
 请到流水线配置中，"AI 能力"页，选择`内置 Agent`作为运行器，并在下方选择您刚刚创建的知识库。
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
 
 ### 配置重排序（可选）
 
@@ -41,7 +41,7 @@ LangBot 原生支持 RAG（Retrieval-Augmented Generation，即检索增强生�
 
 现在即可在`对话调试`或流水线所绑定的机器人上使用知识库进行对话：
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
 
 ## 开发自定义 RAG 引擎
 

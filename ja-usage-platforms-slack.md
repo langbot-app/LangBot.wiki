@@ -4,7 +4,7 @@
 
 [Slack App Platform](https://api.slack.com/apps)にアクセスします。
 
-![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
 
 右上の「Create New App」をクリックし、「from a manifest」を選択し、ボットをデプロイするワークスペースを選択し、next を選択して、ボットを作成します。
 
@@ -12,9 +12,9 @@
 
 左側の「OAuth & Permissions」に入り、「Scopes」までスクロールダウンし、次のボット権限を追加します：
 
-![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
 
 上記の権限を追加した後、「Install to your workspace」をクリックし、`xoxb-xxxxx` で始まるトークンを記録します。<br>
 
@@ -28,11 +28,11 @@
 
 左側の「Event Subscriptions」に入り、スイッチをオンにし、「Subscribe to bot events」をクリックし、
 次の権限を追加します：
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
 
 上記のすべての操作を完了した後、LangBot Webui 設定ページを開き、新しいボットを追加します
 
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ## ボットの起動
 
@@ -47,4 +47,4 @@ LangBot ホームページで Slack ボットを有効にして開き、ボッ�
 
 ## 効果のデモンストレーション
 
-![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)

@@ -10,22 +10,22 @@ LangBotは現在、ランナーとしてLangflowの使用をサポートして�
 
 デフォルトテンプレートのSimple Agentの例:
 
-![create_flow](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/langflow/create_flow.png)
+![create_flow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/langflow/create_flow.png)
 
 必要に応じてワークフローを変更できます:
 
-![edit_flow](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/langflow/edit_flow.png)
+![edit_flow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/langflow/edit_flow.png)
 
 ## LangBotの設定
 
 LangBot WebUIページを開き、新しいパイプラインを追加するか、既存のパイプラインのAI機能設定ページに切り替え、ランナーとして`Langflow API`を選択します。
 
-![set_langflow_runner](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/langflow/set_langflow_runner.png)
+![set_langflow_runner](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/langflow/set_langflow_runner.png)
 
 プロンプトに従って他の設定を入力します。`Base URL`(実際のネットワーク状況に応じて入力)、`API Key`、`Flow ID`などが含まれます。API KeyはLangflowの設定から取得できます:
 
-![get_api_key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/langflow/get_api_key.png)
+![get_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/langflow/get_api_key.png)
 
 Flow IDは、編集ページの右上にある`共有` -> `APIアクセス`ボタンをクリックし、サンプルコードから取得できます:
 
-![get_flow_id](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/langflow/get_flow_id.png)
+![get_flow_id](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/langflow/get_flow_id.png)

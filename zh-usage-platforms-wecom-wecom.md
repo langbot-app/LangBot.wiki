@@ -12,21 +12,21 @@
 
 打开[企业微信管理后台](https://work.weixin.qq.com/)，点击`我的企业`，记录下最下面的`企业ID`。
 
-![Corp ID](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/03-corp-id.png)
+![Corp ID](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/03-corp-id.png)
 
 ## 创建机器人
 
 点击` 应用管理 `,` 自建 `,` 创建应用`
 
-![App Management](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/01-wecom-apps.png)
+![App Management](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/01-wecom-apps.png)
 
 填写机器人基本信息：
 
-![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/02-create-app.png)
+![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/02-create-app.png)
 
 查看并记录机器人密钥（Secret）：
 
-![Bot Secret](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/04-bot-secret.png)
+![Bot Secret](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/04-bot-secret.png)
 
 从企业微信客户端根据提示获取。
 
@@ -41,27 +41,27 @@
 
 点击`查看secret`，记录下来，这是 contacts_secret（通讯录同步 secret）。
 
-![Contact Sync Secret](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/08-contact-secret.png)
+![Contact Sync Secret](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/08-contact-secret.png)
 
 ## 在 LangBot 新建机器人
 
 在 LangBot 机器人页面，点击`创建机器人`，填入名称，选择`企业微信`，此步骤只需要填入 企业ID 和 机器人密钥，以及通讯录同步 secret。
 
-![Create WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/05-fill-in-corpid-secret.png)
+![Create WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/05-fill-in-corpid-secret.png)
 
 点击提交，跳转到机器人编辑页面，点击启用；此时即可看到 Webhook 回调地址，复制下来：
 
-![Webhook Callback Address](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/06-webhook-callback-address.png)
+![Webhook Callback Address](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/06-webhook-callback-address.png)
 
 ## 设置回调地址
 
 回到企业微信的机器人管理页面，点击`接收消息`，`设置API接收`，将 LangBot 的 Webhook 回调地址填入`URL`中：
 
-![Set API Receiver](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/07-set-api-receiver.png)
+![Set API Receiver](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/07-set-api-receiver.png)
 
 点击 Token 和 EncodingAESKey 的`随机获取`，并记录下来，**保持此页开启**。返回到 LangBot 的企微机器人配置页面，将 Token 和 EncodingAESKey 填入，点击保存。
 
-![Save WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/09-save-wecom-bot.png)
+![Save WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/09-save-wecom-bot.png)
 
 再回到**刚刚填写 Webhook 回调地址的页面**，点击保存即可配置完成；如果出现**请求URL失败**，请再三检查你的配置项填写是否正确。
 
@@ -69,7 +69,7 @@
 
 回到该应用到管理页，在下方找到`企业可信 IP`，添加部署 LangBot 的服务器IP。
 
-![Corp Trusted IP](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/10-corp-trusted-ip.png)
+![Corp Trusted IP](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/10-corp-trusted-ip.png)
 
 点击保存即可。
 

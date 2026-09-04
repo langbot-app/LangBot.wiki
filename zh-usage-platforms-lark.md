@@ -8,7 +8,7 @@
 - **Lark (open.larksuite.com)**：适用于海外 Lark 用户
 - **自定义 (custom)**：适用于使用私有化部署的用户
 
-![选择平台域名](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_platform_domain.png)
+![选择平台域名](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_platform_domain.png)
 
 > [!WARNING]
 > 如果选择海外版 Lark，请确保使用 `open.larksuite.com` 域名，否则可能导致连接失败。私有化部署用户请根据实际部署地址选择自定义并填写对应域名。
@@ -21,24 +21,24 @@ LangBot 支持一键创建飞书应用并自动填写凭证，无需手动复制
 2. 填写机器人名称，平台/适配器选择 `飞书`
 3. 在下方出现的**一键创建应用**区域，点击右侧的 **开始** 按钮
 
-![一键创建飞书应用](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_oneclick_qrcode.png)
+![一键创建飞书应用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_oneclick_qrcode.png)
 
 4. 使用飞书扫描弹出的二维码，手机端会进入飞书开放平台的创建智能体应用页面
 5. 可以选择**已有应用**或**立即创建**新应用：
 
-![手机端选择](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_select_or_create_bot.png)
+![手机端选择](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_select_or_create_bot.png)
 
 如果选择已有应用，会展示应用列表供你选择：
 
-![选择已有应用](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_select_existing.png)
+![选择已有应用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_select_existing.png)
 
 6. 授权成功后，手机端会显示「配置成功」，同时 LangBot WebUI 中的应用ID、应用密钥等凭证会**自动填入**
 
-![配置成功](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_config_success.png)
+![配置成功](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_config_success.png)
 
 7. **手动填写机器人名称**，名称必须与飞书机器人名称一致，否则机器人将无法在群内正常接收消息
 
-![手动填写机器人名称](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_fill_bot_name.png)
+![手动填写机器人名称](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_fill_bot_name.png)
 
 8. 点击**提交**，完成创建
 
@@ -50,20 +50,20 @@ LangBot 支持一键创建飞书应用并自动填写凭证，无需手动复制
 
 前往[飞书开放平台](https://open.feishu.cn/app)，登录后，创建企业自建应用/商店应用 [(区别介绍)](https://open.feishu.cn/document/platform-overveiw/overview)。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_01.png)
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_02.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_02.png)
 
 为应用添加机器人能力：
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_03.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_03.png)
 
 在权限管理中添加图中所示权限：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_04.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_04.png)
 
 如需卡片流式权限则多添加如下图的创建与更新卡片：
 
-![img_1.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/lark/lark_14.png)
+![img_1.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/lark/lark_14.png)
 
 > [!WARNING]
 > 默认卡片模板如需更换，需要自己去平台适配器的代码中修改卡片模板
@@ -72,16 +72,16 @@ LangBot 支持一键创建飞书应用并自动填写凭证，无需手动复制
 
 在`凭证与基础信息`页找到`app_id`和`app_secret`。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_05.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_05.png)
 
 打开LangBot 的 Webui 配置页面，创建一个新的机器人
 
 将相关信息填入表单
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/connect_to_langbot.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/connect_to_langbot.png)
 
 流式相关：
-![流式相关](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/lark/connect_to_langbot01.png)
+![流式相关](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/lark/connect_to_langbot01.png)
 
 填写完成后启动 LangBot，若成功配置，日志中会出现`[01-29 23:42:56.796] manager.py (68) - [INFO] : 初始化平台适配器 1: lark`的字样，保持 LangBot 运行。
 
@@ -99,24 +99,24 @@ LangBot 支持一键创建飞书应用并自动填写凭证，无需手动复制
 
 前往`事件与回调`页，配置订阅方式为`长连接`：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_07.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_07.png)
 
 并添加事件：`接收消息`
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_08.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_08.png)
 
 设置`回调配置`，选择使用长连接的回调(如果是webhook则使用webhook)
 
-![设置回调配置](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_16.png)
+![设置回调配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_16.png)
 
 添加回调`卡片回传交互`
 
-![添加回调](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_17.png)
+![添加回调](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_17.png)
 
 > [!WARNING]
 > Webhook 模式配置方式：
 >
-> ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_13.png)
+> ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_13.png)
 >
 > 请先启动 LangBot，在此处填写从 LangBot 获取的 Webhook 地址
 
@@ -124,17 +124,17 @@ LangBot 支持一键创建飞书应用并自动填写凭证，无需手动复制
 
 点击顶部`创建版本`，填写版本号等信息，点击下方`保存`。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_09.png)
 
 在飞书群中添加机器人，即可使用：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_10.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_10.png)
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_11.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_11.png)
 
 私聊也可以直接使用
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/lark/lark_12.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_12.png)
 
 ## 常见问题
 - 商店应用机器人创建/保存后无法立刻响应聊天消息，由于[app_ticket事件](https://open.feishu.cn/document/server-docs/application-v6/event/app_ticket-events)延迟机制，需要等待2分钟左右才可以正常使用。

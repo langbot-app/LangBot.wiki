@@ -6,14 +6,14 @@ LangBot 支持接入 TBox 上编排好的智能体，用作流水线 Runner。
 
 在 TBox 上搭建好智能体后，请到[`开放平台`](https://www.tbox.cn/open/authorized-management)创建 API Key：
 
-![TBox API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/tbox/create_api_key.png)
+![TBox API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/tbox/create_api_key.png)
 
 并在 TBox 的智能体编排页面找到该应用的 AppID：
 
-![TBox AppID](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/tbox/find_appid.png)
+![TBox AppID](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/tbox/find_appid.png)
 
 接着回到 LangBot 流水线设置中，切到`AI 能力`配置页面，选择`蚂蚁百宝箱平台 API` 作为运行器：
 
-![TBox API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/tbox/tbox_runner.png)
+![TBox API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/tbox/tbox_runner.png)
 
 现在即可使用 TBox 上的智能体了。

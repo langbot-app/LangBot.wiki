@@ -4,7 +4,7 @@
 
 发布于 2026-03-10 · 作者：LangBot Team
 
-![LangBot v4.9.0 RAG Plugin Architecture](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/rag-plugin.png)
+![LangBot v4.9.0 RAG Plugin Architecture](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/rag-plugin.png)
 
 LangBot v4.9.0 代号 **"Knowledge Without Borders"**（知识无边界），这个命名精准地概括了本次版本的核心变化：**知识库能力从内置实现全面重构为插件化架构**。
 
@@ -44,7 +44,7 @@ v4.9.0 的解决方案很直接：**把 RAG 能力从 LangBot 核心中抽出来
 
 换句话说，一个 KnowledgeEngine 插件可以完全控制知识库的索引和检索策略，而不仅仅是做检索。
 
-![插件市场中的知识引擎插件](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/b9a33a8551a7-8dd37939-4f10-4046-bd84-cce798005cd4.png)
+![插件市场中的知识引擎插件](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b9a33a8551a7-8dd37939-4f10-4046-bd84-cce798005cd4.png)
 
 ### 3. 新增 Parser 组件
 
@@ -52,7 +52,7 @@ v4.9.0 的解决方案很直接：**把 RAG 能力从 LangBot 核心中抽出来
 
 **Parser 和 KnowledgeEngine 的关系：**
 
-![数据流：Parser → KnowledgeEngine](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/rag-plugin/data-flow.png)
+![数据流：Parser → KnowledgeEngine](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/rag-plugin/data-flow.png)
 
 如果 RAG 引擎自身声明了 `DOC_PARSING` 能力，也可以跳过外部 Parser，自行处理文档解析。
 
@@ -82,7 +82,7 @@ lbp comp KnowledgeEngine
 
 按提示输入引擎名称和描述，SDK 会自动生成目录结构：
 
-![插件目录结构](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/rag-plugin/dir-structure.png)
+![插件目录结构](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/rag-plugin/dir-structure.png)
 
 ### 定义配置 Schema
 

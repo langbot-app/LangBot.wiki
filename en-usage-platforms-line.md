@@ -14,29 +14,29 @@ This article explains how to connect LangBot with the LINE platform to implement
 > [Developer Console](https://developers.line.biz/console)
 
 1. In the developer console, create a new Provider (if you don't have one)
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line01.png)
 2. Under the Provider, click "Create"
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line02.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line02.png)
 3. Enter a name and click Create
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line03.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line03.png)
 
 4. After being redirected, select Create a Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line04.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line04.png)
 * Continue by clicking Create a Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line05.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line05.png)
 * After being redirected, fill in the basic information
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line06.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line06.png)
    - Channel Name
    - Channel Description
    - Category
    - Subcategory
    - Email Address
 5. After filling in all information, click "Continue" to create
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line07.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line07.png)
 6. Check the information you entered, and if there are no issues, click Submit
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line08.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line08.png)
 7. Successfully created, proceed to use
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
 
 ### Get Configuration Information
 
@@ -45,48 +45,48 @@ After creation, you will obtain the following important information, please reco
 1. Channel Secret
 > [Page after clicking use](https://manager.line.biz/account)
 * Select Settings
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
 * Click Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line11.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line11.png)
 * Enable Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line12.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line12.png)
 * Select the Provider you just created and click Agree
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line13.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line13.png)
 * For privacy terms, simply click OK
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line14.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line14.png)
 * Click OK to complete creation
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line15.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line15.png)
 * Copy it
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line16.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line16.png)
 
 2. Channel Access Token (need to click the "Issue" button to generate)
 * Click console or directly visit [Console](https://developers.line.biz/console/)
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
 * Select the Provider you created and click Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
 * Click Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
 * Scroll to the bottom, click Issue
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line20.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line20.png)
 * Click the icon to copy
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line21.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line21.png)
 
 ## Connecting to LangBot
 
 Next, open the LangBot configuration page:
 
 1. Click "Bots", then click "Add"
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line26.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line26.png)
 2. Select "LINE" in "Platform/Adapter Selection"
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line27.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line27.png)
 
 3. Fill in the configuration information:
    - Channel Secret: The Channel secret you obtained earlier
    - Channel Access Token: The Channel access token you obtained earlier
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line28.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line28.png)
 
 4. Click "Save" to complete the configuration
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line29.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line29.png)
 
 ## Configure Webhook
 
@@ -97,24 +97,24 @@ Next, open the LangBot configuration page:
 > **Don't want to set up a public server and domain?** [LangBot Cloud](https://space.langbot.app/cloud) includes built-in domain and HTTPS — get started right away.
 
 * Get the Webhook callback URL from the LangBot configuration page
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line30.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line30.png)
 
 * Click console or directly visit [Console](https://developers.line.biz/console/)
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
 * Select the Provider you created and click Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
 * Click Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
 * Click Edit to fill in the connection
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line22.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line22.png)
 * Enter the connection (must be an HTTPS connection, which means you need an SSL certificate), click Update
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line23.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line23.png)
 
 * Select Use Webhook
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line24.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line24.png)
 
 5. Click the "Verify" button to test if the connection is successful
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/line/line25.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line25.png)
 
 ## Feature Configuration
 

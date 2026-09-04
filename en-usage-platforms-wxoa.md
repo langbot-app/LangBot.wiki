@@ -20,7 +20,7 @@ For more complex functionality, please contact the **LangBot team** for customiz
 
 Enter the [WeChat Official Account Platform](https://mp.weixin.qq.com/), if you already have an official account, scan the QR code to log in and enter the console.
 If you haven't registered an official account before, click Register Now, select `Official Account`, fill in the information in sequence, and enter the console. The console looks like this:
-![Console Page](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/wxoa1.png)
+![Console Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa1.png)
 
 ## Set Callback Address
 
@@ -30,7 +30,7 @@ If you haven't registered an official account before, click Register Now, select
 ### Get Configuration Items 
 
 Click `Settings and Development`, `Development Interface Management`, and you'll see a page like this:
-![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/wxoa2.png)
+![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa2.png)
 
 Record the `Developer ID (AppID)`, `Developer Password (AppSecret)`, and add the server where LangBot is deployed to the `IP Whitelist`.
 
@@ -44,7 +44,7 @@ Click Set Server Configuration, enter `Token`, `EncodingAESKey`, and change the 
 
 At this point, open the LangBot Webui page, create a new bot, and fill in the four configuration items obtained (AppID, AppSecret, token, EncodingAESKey)
 
-![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
+![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
 
 In the configuration items, the `Mode` option is the selected integration mode, where the default is `drop`. `drop` is the traditional message exchange mode, and `passive` is the "send any text to get reply" mode.
 

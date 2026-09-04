@@ -4,7 +4,7 @@
 
 公開日：2026-08-25 · 著者：LangBot Team
 
-![LangBot マルチユーザー Workspace ダッシュボード](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
+![LangBot マルチユーザー Workspace ダッシュボード](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
 
 新しい [LangBot Cloud](https://cloud.langbot.app) を公開しました。今回まず整理したのは、複数人で LangBot を使うときに、誰がどのリソースへアクセスできるかという実務的な問題です。
 
@@ -18,7 +18,7 @@ LangBot は、複数のメッセージングアプリで AI Bot を構築・運�
 
 チームは複数のチャットサービス上の AI アシスタントを1か所で管理し、用途に応じてクラウドモデル、ローカルモデル、既存の Agent ワークフローを使い分けられます。
 
-![新しい LangBot Cloud のログイン画面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/cloud-login.png)
+![新しい LangBot Cloud のログイン画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-login.png)
 
 ## Cloud：自分の Workspace から始める
 
@@ -32,7 +32,7 @@ Bot、Pipeline、モデル、ナレッジベース、拡張機能は、現在選
 
 Owner、またはメンバー管理権限を持つロールは、一度だけ使える招待を発行できます。招待された人は自分のアカウントで参加し、割り当てられたロールで Workspace を利用します。
 
-![Workspace 名を匿名化した LangBot Cloud の招待画面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
+![Workspace 名を匿名化した LangBot Cloud の招待画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
 
 1つの管理者パスワードを共有するより、長期運用に適した形です。利用者ごとに独立した本人性があり、担当に合わせて権限を分けられます。
 

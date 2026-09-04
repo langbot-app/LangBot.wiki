@@ -9,7 +9,7 @@ LangBot 目前支持 WeKnora 的 `知识库问答（chat）` 和 `Agent 智能�
 
 请根据 [WeKnora 官方文档](https://github.com/Tencent/WeKnora) 部署 WeKnora 服务并完成知识库的创建与文档上传。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
 
 部署完成后，访问 WeKnora 的 WebUI（默认 `http://localhost:80`），在 `设置` -> `API 密钥` 页面，点击`生成 API Key`并复制保存。
 
@@ -20,7 +20,7 @@ LangBot 目前支持 WeKnora 的 `知识库问答（chat）` 和 `Agent 智能�
 
 点击后可以获取到基础的Url与key信息
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
 
 > [!NOTE]
 > **部署提示**
@@ -29,11 +29,11 @@ LangBot 目前支持 WeKnora 的 `知识库问答（chat）` 和 `Agent 智能�
 
 ## 获取 Weknora Agent 信息
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
 
 在 '智能体' 页面，点击要选择的 Agent，进入其详情页，在 `Agent 配置` 中可以查看到 `Agent ID`（形如 `builtin-smart-reasoning`），在 `工具列表` 中可以查看到该 Agent 可调用的工具名称（如 `web-search`、`file-search` 等）。在配置 LangBot 时需要用到这些信息。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
 
 此时你已经准备好了接入 WeKnora API 的必要信息，接下来请按照下文步骤在 LangBot 上完成配置。
 
@@ -41,7 +41,7 @@ LangBot 目前支持 WeKnora 的 `知识库问答（chat）` 和 `Agent 智能�
 
 打开 LangBot WebUI 页面，添加一个新的流水线或在已有流水线中切换到 `AI 能力` 配置页面。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
 
 1. 在 `运行器` 中选择 `WeKnora API`。
 2. 在运行器的配置项中，填写：

@@ -134,9 +134,9 @@ READMEドキュメントで相対パスを使用してassets/ディレクトリ�
 ```markdown
 # MyPlugin
 
-![例](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/ja/plugin/dev/assets/example.png)
+![例](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/ja/plugin/dev/assets/example.png)
 
-![スクリーンショット](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/ja/plugin/dev/assets/screenshot1.png)
+![スクリーンショット](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/ja/plugin/dev/assets/screenshot1.png)
 ```
 
 **注意:** プラグインをLangBot Spaceにアップロードすると、リソースファイルが自動的に処理およびホストされ、ユーザーがREADMEを表示したときに画像が正しく表示されます。

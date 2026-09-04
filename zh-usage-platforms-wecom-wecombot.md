@@ -8,16 +8,16 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 2. 填写机器人名称，平台/适配器选择 `企业微信智能机器人`
 3. 在下方出现的**一键创建机器人**区域，点击右侧的 **开始** 按钮
 
-![一键创建机器人](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_oneclick.png)
+![一键创建机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_oneclick.png)
 
 4. 使用企业微信扫描弹出的二维码，手机端会提示「请先创建智能机器人」，点击 **一键创建智能机器人**
 
-![手机端一键创建](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_scan_create.png)
+![手机端一键创建](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_scan_create.png)
 
 5. 授权成功后，BotId 和 Secret 会**自动填入**配置表单
 6. **手动填写机器人名称**，名称需与企业微信中创建的机器人名称一致
 
-![手动填写机器人名称](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_fill_name.png)
+![手动填写机器人名称](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_fill_name.png)
 
 7. 点击**提交**，完成创建
 
@@ -32,23 +32,23 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 
 首先登录[企业微信管理后台](https://work.weixin.qq.com/wework_admin/frame#/)。
 
-![主页](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_1.png)
+![主页](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_1.png)
 
 点击左边栏的`安全与管理`，点击`管理工具`里面的`智能机器人`。
 
 如图:
 
-![智能机器人](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_2.png)
+![智能机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_2.png)
 
 点击`创建机器人`并选择`手动创建`，拉至页面最底部，点击`API模式创建`，进入页面：
 
-![API模式创建](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_3.png)
+![API模式创建](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_3.png)
 
 ### 长连接配置说明
 #### 开启长连接 API 模式
 在企业微信管理后台，进入智能机器人的配置页面，开启「API 模式」并选择「长连接」方式：
 
-![长连接方式创建](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_9.png)
+![长连接方式创建](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_9.png)
 
 #### 获取凭证
 开启长连接 API 模式后，需要获取以下凭证用于建立连接：
@@ -69,13 +69,13 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 将长连接中的botid和secret以及机器人名称填入，点击保存并使用
 > 其中机器人名称要与新建的机器人名称一样，不然群聊会不回复
 
-![长连接配置](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_10.png)
+![长连接配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_10.png)
 
 ### 使用url回调配置说明
 
 点击随机获取 Token 和 EncodingAESKey，然后填写上方的机器人基本信息，**注意设置可见范围**。
 
-![参数获取](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_11.png)
+![参数获取](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_11.png)
 
 点击左边栏的`我的企业`，保存最下方的企业ID。
 
@@ -85,19 +85,19 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 其中，令牌为 Token，消息加解密密钥为 EncodingAESKey，机器人ID填写入xxx（或者随便填写，后续会改），填写之后点击
 `保存`，并`启用`机器人。
 
-![企业微信智能机器人适配器](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_4.png)
+![企业微信智能机器人适配器](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_4.png)
 
 在 LangBot 主页中，启用并选择对应的机器人，点击进入配置页面，复制其中的 Webhook 回调地址
 
 > [!NOTE]
 > 推荐您先参照[配置 HTTP 反向代理](zh-workshop-production-proxy-and-ssl)来配置 LangBot 回调地址。
 
-![Webhook 回调地址](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_8.png)
+![Webhook 回调地址](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_8.png)
 
 返回企业微信机器人配置页面将复制的webhook地址填写到`URL回调`中。若创建成功，则会跳转至详情页面，若出现`请求URL失败`字样，请再三检查上述操作是否一一完成。
 
 创建成功之后的详情页：
-![创建成功](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_5.png)
+![创建成功](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_5.png)
 
 复制企业微信机器人详情页的`Bot ID`和机器人的名称，回到LangBot管理页面，将部署的智能机器人的机器人Id改为复制的ID，并填入机器人名称，重新启动机器人。
 
@@ -105,13 +105,13 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 
 针对部分本地搭建或者不支持流式的模型新增流式开关
 
-![流式开关](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_12.png)
+![流式开关](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_12.png)
 
 ### 开始使用
 
 进入企业微信，点击 `➕`,如图：
 
-![添加机器人](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_6.png)
+![添加机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_6.png)
 
 点击`企业创建的`,选择创建的机器人，进入聊天界面。
 
@@ -119,4 +119,4 @@ LangBot 支持一键创建企业微信智能机器人并自动填写 BotId 和 S
 
 ### 效果图
 
-![效果图1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecombot/wecombot_7.png)
+![效果图1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecombot/wecombot_7.png)

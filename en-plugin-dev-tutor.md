@@ -4,7 +4,7 @@
 
 In version 4.0, we introduced a high-security, high-flexibility production-grade plugin system and provided developers with rich APIs and easy-to-use supporting tools.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
 
 Plugin Runtime is used to manage plugin lifecycles and coordinate interactions between LangBot and plugins. It has two operating modes: `stdio` and `websocket`. When LangBot is started directly by users (not running in a container), it uses `stdio` mode, which is common for personal users or lightweight environments. When LangBot runs in a container, it uses `websocket` mode, designed specifically for production environments.
 
@@ -81,7 +81,7 @@ Follow the prompts to enter `Author`, `Description`, and other information.
 
 > [!NOTE]
 > You can also use the `lbp init HelloPlugin` command to initialize the plugin in the subdirectory `HelloPlugin`.
-> <img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/create_plugin.png" />
+> <img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/create_plugin.png" />
 
 This operation will generate the initial files for the plugin. You can now open the `HelloPlugin` directory in your favorite editor and start writing plugin code.
 
@@ -124,11 +124,11 @@ Start plugin debugging, and you will see the plugin output:
 lbp run
 ```
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/launch_debug_plugin.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/launch_debug_plugin.png" />
 
 And you can see this plugin has been loaded in LangBot's WebUI.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/debug_plugin_loaded.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/debug_plugin_loaded.png" />
 
 ## What's Next
 

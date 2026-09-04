@@ -4,7 +4,7 @@
 
 Go to the [Slack App Platform](https://api.slack.com/apps).
 
-![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
 
 Click `Create New App` in the top right corner, select `from a manifest`, select the workspace where you want to deploy the bot, select next, and choose to create the bot.
 
@@ -12,9 +12,9 @@ Enter the `Basic Information` option on the left, record the `signing_secret`.
 
 Enter `OAuth & Permissions` on the left, scroll down to `Scopes`, add the following bot permissions:
 
-![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
 
 After adding the above permissions, click `Install to your workspace`, record the token starting with `xoxb-xxxxx`.<br>
 
@@ -28,11 +28,11 @@ Enter the `App Home` tab on the left, scroll to the bottom where you'll find `Me
 
 Enter `Event Subscriptions` on the left, turn on the switch, click `Subscribe to bot events`,
 add the following permissions:
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
 
 After completing all the above operations, open the LangBot Webui configuration page, add a new bot
 
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ## Start Bot
 
@@ -47,4 +47,4 @@ Otherwise, check if the above configuration items are filled in correctly.
 
 ## Effect Demonstration
 
-![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)

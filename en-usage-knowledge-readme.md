@@ -22,9 +22,9 @@ If the selected Knowledge Engine supports document upload (declares `DOC_INGESTI
 
 Go to your pipeline configuration, under the "AI" tab, choose `Local Agent` as the runner, then select the knowledge base you just created.
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_local_agent.png" alt="use_kb" />
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb.png" alt="use_kb" />
 
 ### Configure Reranking (Optional)
 
@@ -41,7 +41,7 @@ After selecting a knowledge base, you can configure a **Rerank Model** below to 
 
 Now you can use the knowledge base in `Chat Debug`, or through the bot linked to this pipeline:
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/knowledge/use_kb_in_chat.png" alt="use_kb_in_chat" />
 
 ## Developing Custom Knowledge Engines
 

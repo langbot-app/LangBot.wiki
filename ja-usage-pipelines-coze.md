@@ -5,19 +5,19 @@
 ## 1. TokenとBot IDの取得
 
 1. Cozeプラットフォームにログインし、開発者コンソールに入ります。
-![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/coze/coze07.png)
+![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze07.png)
 
 2. 「API管理」でトークンを作成してコピーします。
-![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/coze/coze06.png)
+![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze06.png)
 
 > [!NOTE]
 > Coze認証では、coze.cnは「サービスIDと認証情報」を通じた長期認証をサポートしていますが、coze.comはPersonal Access Tokenのみを提供しています。
 
 3. プロジェクト開発セクションから自分のエージェントを選択します(または新しいエージェントを作成します)。取得したIDが`bot_id`です。
-![Coze bot_id](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/coze/coze05.png)
+![Coze bot_id](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze05.png)
 
 * エージェントを公開する際は、必ずAPIオプションを選択してください
-![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/coze/coze04.png)
+![Coze Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze04.png)
 
 以下の2つの情報を安全に保管してください:
 - **token**: Cozeプラットフォームで生成されたトークン
@@ -34,7 +34,7 @@
    - **bot_id**: 対応するBot IDを貼り付けます
    - 使用しているCozeサイトに応じて`API Base URL`を選択してください: coze.cnの場合は`https://api.coze.cn`を入力してください; coze.comの場合は`https://api.coze.com`を入力してください
 
-   ![パイプライン設定](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/coze/coze08.png)
+   ![パイプライン設定](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze08.png)
 
 4. 「保存」をクリックして設定を完了します
 

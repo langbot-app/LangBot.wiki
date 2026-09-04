@@ -6,7 +6,7 @@ Embed a LangBot chat widget into any website with a single script tag.
 
 Open LangBot WebUI, go to **Bots > Create Bot**, enter a bot name, and select `Web Page Bot` as the platform/adapter.
 
-![Create Web Page Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/web_page/webpage_01.png)
+![Create Web Page Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_01.png)
 
 ## Configuration
 
@@ -22,7 +22,7 @@ Open LangBot WebUI, go to **Bots > Create Bot**, enter a bot name, and select `W
 
 After creating and saving the bot, an auto-generated `<script>` tag will appear in the **Embed Code** section of the bot configuration page.
 
-![Embed Code](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/web_page/webpage_02.png)
+![Embed Code](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_02.png)
 
 Copy this code and paste it into your website HTML (typically before `</body>`). A chat bubble will appear at the bottom-right corner of the page, allowing visitors to chat with your bot.
 

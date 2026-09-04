@@ -9,11 +9,11 @@ LangBot provides a set of RESTful APIs for external services to integrate and au
 
 Click the `API Keys` button in the sidebar of the WebUI to create an API Key.
 
-![create_api_key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/api/create_api_key.png)
+![create_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/create_api_key.png)
 
 After creation, copy the API Key and save it.
 
-![copy_api_key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/api/copy_api_key.png)
+![copy_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/copy_api_key.png)
 
 ## Authentication
 

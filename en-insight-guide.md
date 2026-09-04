@@ -2,7 +2,7 @@
 
 LangBot is an **open-source, production-grade**, LLM-native instant messaging bot platform. It connects large language models — OpenAI, Anthropic, Gemini, DeepSeek and more — and Agent platforms like Dify, Coze and n8n to mainstream messaging platforms including Discord, Telegram, Slack, QQ, WeChat, WeCom, Lark and DingTalk. With built-in Agent, RAG knowledge base, MCP, Skills and a code sandbox, plus an out-of-the-box web management panel, you can get your AI bot online in minutes — no hand-written config files required.
 
-![LangBot web management dashboard: real-time monitoring of message volume, model calls, success rate, active sessions and traffic trends](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/dashboard-overview.png)
+![LangBot web management dashboard: real-time monitoring of message volume, model calls, success rate, active sessions and traffic trends](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/dashboard-overview.png)
 
 ## What You Can Build
 

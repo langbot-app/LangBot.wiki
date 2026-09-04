@@ -2,7 +2,7 @@
 
 The Knowledge Retriever component allows plugins to provide external knowledge base retrieval capabilities for LangBot. When users create an external knowledge base in LangBot, they can choose a knowledge retriever provided by a plugin to retrieve knowledge.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
 
 ## Adding a Knowledge Retriever Component
 
@@ -259,6 +259,6 @@ After creation, execute the command `lbp run` in the plugin directory to start d
 2. Add an external knowledge base
 3. Select the knowledge retriever provided by your plugin and fill in the configuration
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
 
 After saving, you can select this knowledge base in the LangBot pipeline.

@@ -4,7 +4,7 @@
 
 1. [リリース](https://github.com/langbot-app/LangBot/releases)ページにアクセスし、最新バージョンのzipパッケージ(推奨)`langbot-xxx-all.zip`をダウンロードします(Source Codeはダウンロードしないでください。WebUIが含まれていません)。展開して、展開されたディレクトリでコマンドライン(ターミナル)を開きます。
 
-![リリースのダウンロード](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/manual/dl_release.png)
+![リリースのダウンロード](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/manual/dl_release.png)
 
 2. 依存関係のインストール
 

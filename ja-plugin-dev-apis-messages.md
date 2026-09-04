@@ -6,7 +6,7 @@ LangBotは複数のメッセージングプラットフォームをサポート�
 
 メッセージングプラットフォーム上の`メッセージ`は、AI対話に使用されるメッセージとは異なります。メッセージングプラットフォーム上のメッセージは、`メッセージチェーン`の形式で記述されます。QQに表示される各独立したメッセージはメッセージチェーンであり、`テキスト`、`画像`、`@メンション`などのさまざまな`メッセージチェーンコンポーネント`を含むことができます。例えば:
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
+![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
 
 これは、1つのPlainコンポーネント(Hello World)と1つのImageコンポーネント(Usagi)を含むメッセージチェーンです。
 

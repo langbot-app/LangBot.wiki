@@ -4,7 +4,7 @@
 
 发布于 2026-03-23 · 作者：LangBot Team
 
-![LangTARS Logo](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/3fe5bdc18716-icon.svg)
+![LangTARS Logo](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3fe5bdc18716-icon.svg)
 
 **LangBot 原生插件 | 类 OpenClaw 体验 | 一键部署即可使用**
 
@@ -18,7 +18,7 @@
 
 > 💡 **部署 LangBot，即可体验 LangTARS！** 无需额外安装，插件市场一键获取。
 
-![LangTARS 演示](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/70b26e660a60-tars.gif)
+![LangTARS 演示](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/70b26e660a60-tars.gif)
 
 ---
 
@@ -34,8 +34,8 @@
 | `!tars 创建一个会议笔记` | 📝 自动创建笔记文件 |
 | `!tars 查看系统信息` | 💻 获取电脑状态 |
 
-![使用示例](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/6613b3025b8b-usage-example.png)
-![plan模式](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/ff42857251ab-planner-mode.png)
+![使用示例](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/6613b3025b8b-usage-example.png)
+![plan模式](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ff42857251ab-planner-mode.png)
 
 ---
 
@@ -52,7 +52,7 @@ uvx langbot@latest
 
 **无需复杂配置，无需额外部署，LangBot 用户直接体验！**
 
-![安装流程](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/2a3a0d5f4ae9-install-flow.png)
+![安装流程](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/2a3a0d5f4ae9-install-flow.png)
 
 ---
 
@@ -87,7 +87,7 @@ AI 会像人一样思考，自动拆解复杂任务！
 - 📋 **命令白名单** — 可配置允许的命令
 - 👤 **用户访问控制** — 限制特定用户使用
 
-![安全特性](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/a618d3d41416-security.png)
+![安全特性](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/a618d3d41416-security.png)
 
 ---
 

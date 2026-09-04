@@ -20,7 +20,7 @@
 
 进入[微信公众平台](https://mp.weixin.qq.com/)，如果已经有公众号账号，那么直接扫码登录，进入控制台。
 如果之前没有注册过公众号，那么点击立即注册，选择 `公众号`，依次填写信息，进入控制台。控制台是这样的：
-![控制台页面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/wxoa1.png)
+![控制台页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa1.png)
 
 ## 设置回调地址
 
@@ -30,7 +30,7 @@
 ### 获取配置项 
 
 点击`设置与开发`，`开发接口管理`，出现这样的页面：
-![设置开发项](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/wxoa2.png)
+![设置开发项](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa2.png)
 
 记录下来`开发者ID（AppID）`，`开发者密码（AppSecret）`，并将部署 LangBot 的服务器添加入`IP白名单`。
 
@@ -44,7 +44,7 @@
 
 至此，打开 LangBot Webui 页面，创建一个新的机器人，将获取到的四个配置项( AppID , AppSecret , token , EncodingAESKey )填入
 
-![设置开发项](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
+![设置开发项](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
 
 在配置项中，`Mode`选项为选择的接入模式，其中默认为`drop`，`drop` 为传统收发消息模式，`passive` 为发送任意文字获取回复模式。
 

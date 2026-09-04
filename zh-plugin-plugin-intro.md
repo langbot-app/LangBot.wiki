@@ -4,7 +4,7 @@ LangBot 内部由多种组件组成，如大模型工具、命令、消息平台
 
 每个插件被运行在独立的进程中，由 Plugin Runtime 统一管理。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
 
 ## 插件结构
 
@@ -22,17 +22,17 @@ LangBot 内部由多种组件组成，如大模型工具、命令、消息平台
 目前支持上传插件包安装、从插件市场安装以及从 GitHub Release 安装插件。  
 在 LangBot 的插件管理页面，点击右上角即可选择安装方式
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/install_method.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_method.png" />
 
 点击本地安装，选择他人分享的或从 Marketplace 下载的`.lbpkg`文件，即可安装插件。
 
 或点击插件市场 Tab，选择插件后点击安装。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/install_from_marketplace.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_from_marketplace.png" />
 
 安装插件后，您需要到流水线配置中，选择所需要使用的插件。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/pipeline_extensions.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/pipeline_extensions.png" />
 
 ## 插件管理
 
@@ -40,13 +40,13 @@ LangBot 内部由多种组件组成，如大模型工具、命令、消息平台
 
 某些插件可能会要求您填入特定的配置项（请参考插件 README 说明），请点击插件卡片进入插件详情页，按照提示获取并输入。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/plugin_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/plugin_config.png" />
 
 ### 更新插件
 
 仅支持更新从插件市场安装的插件。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/update_plugin.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/update_plugin.png" />
 
 ## 插件市场
 

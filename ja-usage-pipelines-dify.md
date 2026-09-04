@@ -11,7 +11,7 @@ LangBotは現在、3種類のDifyアプリケーションをサポートして�
 
 アプリケーションを公開した後、アプリケーションの`Access API`ページに移動してAPIキーを生成します。
 
-![Dify Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/dify/dify_sv_api_01.png)
+![Dify Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_sv_api_01.png)
 
 LangBotのパイプライン`AI機能`を設定するために、APIサーバーとAPIキーを保存します。
 
@@ -24,13 +24,13 @@ LangBotのパイプライン`AI機能`を設定するために、APIサーバー
 
 LangBot WebUIページを開き、新しいパイプラインを追加するか、既存のパイプラインのAI機能設定ページに切り替えます。
 
-![設定開発項目](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/dify/dify_sv_api_02.png)
+![設定開発項目](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_sv_api_02.png)
 
 > [!NOTE]
 > **### ワークフロー出力キー**
 > Difyワークフローアプリケーションを使用している場合は、出力コンテンツを渡すキーとして`summary`を使用してください。
 >
-> ![Difyワークフローアプリケーション出力キー](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/dify/dify_workflow_output_key.png)
+> ![Difyワークフローアプリケーション出力キー](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_workflow_output_key.png)
 >
 > ## 出力処理
 >

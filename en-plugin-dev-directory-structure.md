@@ -134,9 +134,9 @@ In README documentation, you can use relative paths to reference images in the a
 ```markdown
 # MyPlugin
 
-![Example](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/plugin/dev/assets/example.png)
+![Example](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/plugin/dev/assets/example.png)
 
-![Screenshot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/en/plugin/dev/assets/screenshot1.png)
+![Screenshot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/en/plugin/dev/assets/screenshot1.png)
 ```
 
 **Note:** After uploading plugins to LangBot Space, resource files will be automatically processed and hosted, and images will display correctly when users view the README.

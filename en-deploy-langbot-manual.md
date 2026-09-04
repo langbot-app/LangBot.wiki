@@ -4,7 +4,7 @@
 
 1. Go to the [Release](https://github.com/langbot-app/LangBot/releases) page to download the latest version of the zip package (recommended) `langbot-xxx-all.zip` (do not download Source Code as it does not include WebUI). Extract it and open a command line (terminal) in the extracted directory.
 
-![Download Release](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/manual/dl_release.png)
+![Download Release](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/manual/dl_release.png)
 
 2. Install dependencies
 

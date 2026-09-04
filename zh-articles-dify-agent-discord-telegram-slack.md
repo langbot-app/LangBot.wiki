@@ -4,7 +4,7 @@
 
 发布于 2025-12-11 · 作者：LangBot Team
 
-![终于让 Dify Agent 在 Discord、Telegram 和 Slack 上跑起来了](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/dify-agent.png)
+![终于让 Dify Agent 在 Discord、Telegram 和 Slack 上跑起来了](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/dify-agent.png)
 
 想让你的 Dify Agent 突破浏览器限制，直接在 QQ、微信、Telegram 里对话？LangBot 配合 Dify，十分钟就能搞定。
 
@@ -26,13 +26,13 @@ uvx langbot@latest
 
 访问 `http://127.0.0.1:5300`，注册管理员账号：
 
-![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/c6d52212ba91-02-langbot-dashboard.png)
+![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/c6d52212ba91-02-langbot-dashboard.png)
 
 ## 创建 Dify Agent
 
 登录 [cloud.dify.ai](https://cloud.dify.ai) 创建新应用。选择 **Agent** 类型——与普通聊天应用不同，Agent 可以自主推理并调用工具完成复杂任务。
 
-![Select Agent Type](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/3e5b1d8ec6ec-07-dify-create-app-types.png)
+![Select Agent Type](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3e5b1d8ec6ec-07-dify-create-app-types.png)
 
 ### 配置 Agent
 
@@ -51,19 +51,19 @@ Please always maintain a friendly and professional attitude. If you need to use 
 
 **添加工具** - 从 Dify 的 50+ 内置工具中选择，比如天气查询和网页抓取：
 
-![Add Tools](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/9066d99b172c-11-dify-tools-panel.png)
+![Add Tools](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/9066d99b172c-11-dify-tools-panel.png)
 
 **选择模型** - 支持 GPT、Claude、Gemini、DeepSeek 等主流 LLM。
 
 配置完成效果：
 
-![Configuration Complete](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/be278ca435e8-12-dify-agent-configured.png)
+![Configuration Complete](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/be278ca435e8-12-dify-agent-configured.png)
 
 ### 获取 API Key
 
 点击"发布"，然后进入"访问 API"创建密钥：
 
-![Create API Key](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/471b316018e5-13-dify-api-key-created.png)
+![Create API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/471b316018e5-13-dify-api-key-created.png)
 
 保存好 API key 和服务器地址 `https://api.dify.ai/v1`。
 
@@ -71,22 +71,22 @@ Please always maintain a friendly and professional attitude. If you need to use 
 
 回到 LangBot，进入 Pipelines > ChatPipeline > AI 能力：
 
-![AI Capability Config](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/8f4b3820ed5b-14-langbot-pipeline-ai-capability.png)
+![AI Capability Config](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/8f4b3820ed5b-14-langbot-pipeline-ai-capability.png)
 
 选择 **Dify Service API** 作为 Runner：
 
-![Select Dify Runner](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
+![Select Dify Runner](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
 
 填写配置：
 - **Base URL**: `https://api.dify.ai/v1`
 - **API Key**: 刚才创建的密钥
 - **App Type**: Chat（包括 Chatflow）
 
-![Enter Configuration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/74f71a8bf1dc-17-langbot-dify-api-key-entered.png)
+![Enter Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/74f71a8bf1dc-17-langbot-dify-api-key-entered.png)
 
 保存后点击"调试对话"测试：
 
-![Test Conversation](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/9999c12907eb-20-langbot-chat-test.png)
+![Test Conversation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/9999c12907eb-20-langbot-chat-test.png)
 
 如果 Agent 能正确回复并调用工具，说明集成成功。
 

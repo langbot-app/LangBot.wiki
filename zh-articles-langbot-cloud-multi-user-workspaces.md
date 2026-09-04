@@ -4,7 +4,7 @@
 
 发布于 2026-08-25 · 作者：LangBot Team
 
-![LangBot 多用户 Workspace 控制台](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
+![LangBot 多用户 Workspace 控制台](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
 
 新版 [LangBot Cloud](https://cloud.langbot.app) 已经上线。这次先解决一个很具体的问题：多人一起用 LangBot 时，账户、资源和权限怎么分。
 
@@ -18,7 +18,7 @@ LangBot 是一个开源的多平台 AI 机器人开发与部署平台。你可�
 
 这意味着，同一个团队可以用 LangBot 管理不同聊天平台上的 AI 助手，同时按场景选择云端大模型、本地模型或已有 Agent 工作流。
 
-![新版 LangBot Cloud 登录页](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/cloud-login.png)
+![新版 LangBot Cloud 登录页](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-login.png)
 
 ## Cloud：登录后进入自己的 Workspace
 
@@ -32,7 +32,7 @@ Cloud 仍然负责托管、更新和运行环境。适合不想自己维护服�
 
 Owner 或有成员管理权限的角色可以发出一次性邀请。被邀请人使用自己的账户接受邀请，随后以分配到的角色进入 Workspace。
 
-![LangBot Cloud 成员邀请页（Workspace 名称已脱敏）](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
+![LangBot Cloud 成员邀请页（Workspace 名称已脱敏）](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
 
 这比共享管理员密码更适合长期使用：每个人有独立身份，权限也能按工作需要分开。
 

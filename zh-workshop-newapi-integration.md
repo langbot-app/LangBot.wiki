@@ -35,10 +35,10 @@ docker run --name new-api -d --restart always \
    - 请求 URL：输入`http://服务器IP:3000/v1`
    - API Key：输入 New API 中创建的令牌
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/workshop/newapi-integration/model.png)
+![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model.png)
 
 2. **流水线选择使用刚才配置的模型**
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/workshop/newapi-integration/model2.png)
+![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model2.png)
 
 3. 接下来就可以使用 New API 中的模型了

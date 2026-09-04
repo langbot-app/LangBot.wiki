@@ -2,7 +2,7 @@
 
 ボットは、メッセージングプラットフォームからメッセージイベントを受信し、パイプラインを呼び出してメッセージを処理するために使用されます。
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/arch.png)
 
 | プラットフォーム | ステータス | 備考 | チュートリアル |
 | ------ | ---- | ---- | ---- |

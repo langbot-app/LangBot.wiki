@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![How I Built a Multi-Platform AI Chatbot with n8n and LangBot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/n8n.png)
+![How I Built a Multi-Platform AI Chatbot with n8n and LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/n8n.png)
 
 Connecting n8n's visual workflow automation with LangBot's multi-platform bot framework creates a powerful, code-free way to deploy AI chatbots across QQ, WeChat, Discord, Telegram, Slack, and more. This tutorial shows you how to integrate these tools in minutes.
 
@@ -29,11 +29,11 @@ uvx langbot@latest
 
 On first launch, LangBot initializes automatically. Open `http://127.0.0.1:5300` in your browser.
 
-![LangBot initialization screen](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/70ee40a6d232-01-langbot-initialization.png)
+![LangBot initialization screen](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/70ee40a6d232-01-langbot-initialization.png)
 
 Register your admin account when prompted. You'll land on the dashboard where you can manage bots, models, pipelines, and integrations.
 
-![LangBot dashboard](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/4f1f5c28fbfc-03-langbot-dashboard.png)
+![LangBot dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/4f1f5c28fbfc-03-langbot-dashboard.png)
 
 ## Set Up n8n Workflow Automation
 
@@ -48,13 +48,13 @@ npx n8n
 
 Visit `http://127.0.0.1:5678` and create your owner account.
 
-![n8n initial setup](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/12d0e04600c5-05-n8n-setup.png)
+![n8n initial setup](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/12d0e04600c5-05-n8n-setup.png)
 
 ## Build Your AI Workflow
 
 Create a new workflow in n8n. You'll need two essential nodes:
 
-![n8n workflow editor](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/e36d04ca4a5b-07-n8n-workflow-editor.png)
+![n8n workflow editor](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/e36d04ca4a5b-07-n8n-workflow-editor.png)
 
 ### Add the Webhook Trigger
 
@@ -64,7 +64,7 @@ Click "+" on the canvas and add a **Webhook** node. Configure it:
 - **Response Mode**: Streaming (enables real-time chat responses)
 - **Authentication**: None (adjust for production)
 
-![Webhook node configuration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/03443176ae5c-08-n8n-webhook-node.png)
+![Webhook node configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/03443176ae5c-08-n8n-webhook-node.png)
 
 ### Add the AI Agent
 
@@ -84,7 +84,7 @@ Press Tab, navigate to the "AI" category, and select **AI Agent**.
 
 This expression pulls the user's message from the webhook request body.
 
-![Configured webhook with AI Agent](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/621f3d526678-09-n8n-webhook-configured.png)
+![Configured webhook with AI Agent](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/621f3d526678-09-n8n-webhook-configured.png)
 
 ### Activate and Get Your Webhook URL
 
@@ -98,7 +98,7 @@ http://localhost:5678/webhook/{your-webhook-id}
 
 Back in the LangBot dashboard, navigate to **Pipelines** and click the default "ChatPipeline".
 
-![LangBot pipelines page](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/external/ef2b2f83bd16-04-langbot-pipelines.png)
+![LangBot pipelines page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef2b2f83bd16-04-langbot-pipelines.png)
 
 Switch to the **AI** tab and select "n8n Workflow API" from the Runner dropdown. Configure:
 

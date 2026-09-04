@@ -2,7 +2,7 @@
 
 ## アーキテクチャ
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
 
 バージョン4.0では、高セキュリティで柔軟性の高い本番環境グレードのプラグインシステムを導入し、開発者に豊富なAPIと使いやすいサポートツールを提供しています。
 

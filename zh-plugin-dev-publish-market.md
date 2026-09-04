@@ -6,7 +6,7 @@
 
 LangBot Space 是 LangBot 提供中心化服务平台。请访问[LangBot Space](https://space.langbot.app)，点击右上角使用 GitHub 登录并创建账号。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/login_space.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/login_space.png" />
 
 这将跳转到 GitHub 授权页面，请根据提示完成授权。
 
@@ -47,7 +47,7 @@ Waiting for verification...
 
 请点击`Verification URL`跳转至 LangBot Space，输入`User Code`完成登录。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/space_device_flow.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/space_device_flow.png" />
 
 ```bash
 ==================================================
@@ -76,6 +76,6 @@ Plugin built successfully: dist/tmp/RockChinQ-HelloPlugin-0.1.0.lbpkg
 
 您现在可以在[LangBot 插件市场](https://space.langbot.app/market)查看您的插件提交任务。请等待审核通过后，您可以在插件市场查看您的插件。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/plugin_submission.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_submission.png" />
 
 有任何问题，您可以发送邮件到`hello@langbot.app`或通过[社区](zh-insight-community)联系我们。

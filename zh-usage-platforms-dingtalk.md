@@ -10,23 +10,23 @@ LangBot 支持一键创建钉钉应用并自动填写凭证，无需手动复制
 2. 填写机器人名称，平台/适配器选择 `钉钉`
 3. 在下方出现的**一键创建应用**区域，点击右侧的 **开始** 按钮
 
-![一键创建应用](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
+![一键创建应用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
 
 4. 使用钉钉扫描弹出的二维码，手机端会提示选择加入的组织
 
-![选择组织](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
+![选择组织](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
 
 5. 选择组织后，可以**创建新的**机器人或**选择已有的**机器人
 
-![创建或选择机器人](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
+![创建或选择机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
 
 6. 授权成功后，手机端会显示「配置成功」，同时 LangBot WebUI 中的 Client ID 和 Client Secret 会**自动填入**
 
-![配置成功](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
+![配置成功](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
 
 7. **手动填写机器人名称**（名称需与钉钉中创建的机器人一致），以及**机器人代码**（识图、上传文件等功能必填，需前往钉钉开发者后台 > 机器人配置中获取）
 
-![填写机器人名称和代码](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk_fill_name_and_code.png)
+![填写机器人名称和代码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_fill_name_and_code.png)
 
 8. 点击**提交**，完成创建
 
@@ -42,55 +42,55 @@ LangBot 支持一键创建钉钉应用并自动填写凭证，无需手动复制
 ### 创建机器人
 
 进入 [钉钉开发者后台](https://open-dev.dingtalk.com/?spm=ding_open_doc.document.0.0.74f445e5MkawbT#/)，登录并且进入组织。登录成功后进入开放平台，是这样的：
-![钉钉开放平台](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
+![钉钉开放平台](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
 
 点击上方的 `应用开发`,然后点击右面蓝色的按钮 `创建应用`，填写机器人的基本信息，点击保存。
 
 进入机器人的后台，比如我们有机器人 langbot2 ,那么它的管理页面是这样的：
-![机器人页面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
+![机器人页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
 
 ### 配置机器人
 
 点击 `添加应用能力`，`其他应用能力`，`机器人`中的 `配置`，点击配置并且填写信息之后，如下图：
-![机器人配置](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
+![机器人配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
 
 点击页面下方的`发布`，发布成功之后，点击机器人页面中左侧最下方的`版本管理与发布`，如图：
-![版本管理与发布](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
+![版本管理与发布](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
 
 如果是第一次创建机器人，那么右边是空的，需要点击`创建新版本`，在其中设置信息，然后设置`应用可见范围`，点击保存。
 
 点击`事件订阅`，将其中的推送方式改为`Stream模式推送`。
 
 如果需要卡片流式，则需要在权限管理中申请卡片权限，如图:
-![申请卡片权限前](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
+![申请卡片权限前](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
 
-![申请卡片权限后](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
+![申请卡片权限后](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
 
 另外卡片消息主要创建卡片模板，并记录模板id填入配置信息，流程如下：
 > 卡片内容模板ID，可通过登录开发者后台 > [卡片平台](https://open-dev.dingtalk.com/fe/card?spm=ding_open_doc.document.0.0.33cf2281L0fXsV)获取
 
 新建模板填写信息，如图：
-![新建模板填写信息](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk8.png)
+![新建模板填写信息](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk8.png)
 
 选择预设模板（直接选第一个然后进去后更改模板内容），如图：
-![选择预设模板](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk9.png)
+![选择预设模板](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk9.png)
 点击使用
-![点击](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk10.png)
+![点击](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk10.png)
 创建
-![创建](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk11.png)
+![创建](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk11.png)
 
 点击创建后会跳转到编辑模板。如图，这样你就可以尽情的编辑你想要的卡片消息了：
-![编辑模板](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk12.png)
+![编辑模板](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk12.png)
 
 主内容这里默认content不要改动即可：
-![不改动](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk13.png)
+![不改动](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk13.png)
 
 宽屏配置参数，需要在模板变量中添加.参考[钉钉宽屏配置](https://open.dingtalk.com/document/development/configure-widescreen-cards)
-![宽屏配置](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk16.png)
+![宽屏配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk16.png)
 
 编辑好没问题之后保存即可，并复制模板id用以填写配置文件：
-![保存](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk14.png)
-![复制模板id](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk15.png)
+![保存](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk14.png)
+![复制模板id](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk15.png)
 
 ### 填写配置信息
 
@@ -101,17 +101,17 @@ LangBot 支持一键创建钉钉应用并自动填写凭证，无需手动复制
 
 点击[卡片平台](https://open-dev.dingtalk.com/fe/card?spm=ding_open_doc.document.0.0.33cf2281L0fXsV)模板列表复制绑定的对应的模板id填入卡片模板id
 
-![对接 LangBot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/connect_to_langbot.png)
+![对接 LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/connect_to_langbot.png)
 
 流式相关：
-![img.png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk17.png)
+![img.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/usage/platforms/../../../images/zh/deploy/bots/dingtalk/dingtalk17.png)
 
 **启动 LangBot** 。
 
 ### 添加机器人
 
 本文使用钉钉 windows 桌面版举例，点击上方的`搜索`，`功能`，然后输入刚才机器人创建的名称，如图：
-![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
+![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
 
 点击机器人即可和机器人聊天。
 

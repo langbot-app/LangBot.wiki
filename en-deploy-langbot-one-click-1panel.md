@@ -10,7 +10,7 @@ This article assumes that the server has a public IPv4 address by default. If yo
 
 Visit [1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot) and use the Linux panel installation script provided officially by 1Panel. Select the corresponding script according to your operating system.
 
-![Install 1Panel](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/1p_install_01.png)
+![Install 1Panel](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_install_01.png)
 
 Copy the corresponding script, paste it into the server, and execute it.
 
@@ -22,17 +22,17 @@ Then copy the `External Address` and open it in a browser.
 
 Open the `App Store`, select the `AI` category, and click to install LangBot.
 
-![Install LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
+![Install LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
 
 Check the box for `External Port Access` and click Confirm.
 
-![Install LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
+![Install LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
 
 Wait for a moment, and the installation will be completed.
 
 Click `Containers` on the left side, then select the `Containers` category, and you will see the LangBot container bar.
 
-![View LangBot Container Information](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
+![View LangBot Container Information](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
 
 Copy the public IP address of the server, for example, `http://xxx.xxx.xxx.xxx:5300` (where xxx.xxx.xxx.xxx is the IP address of the server where 1Panel is located, and 5300 is the port number).
 

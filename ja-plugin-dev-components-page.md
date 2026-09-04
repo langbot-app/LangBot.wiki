@@ -8,7 +8,7 @@ Pageコンポーネントを使用すると、プラグインはLangBot WebUIの
 - **データ表示**：ランタイムの統計データ、ログ、チャートなどを表示
 - **インタラクティブツール**：フォーム、エディタなどの対話式インターフェースを提供
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/plugin-page-demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/plugin-page-demo.png" />
 
 ## ページコンポーネントの追加
 

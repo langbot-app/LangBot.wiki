@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/deepseek-wechat.png)
+![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/deepseek-wechat.png)
 
 DeepSeek has taken the AI world by storm. Its R1 reasoning model rivals OpenAI's o1 but is open-source and significantly cheaper.
 

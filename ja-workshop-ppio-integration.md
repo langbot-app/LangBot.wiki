@@ -2,4 +2,4 @@
 
 WebUIページを開き、モデルを追加する際に[PPIO Cloud](https://ppio.cn/user/register?from=ppinfra&invited_by=QJKFYD&utm_source=github_langbot)を選択します。
 
-![model](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/workshop/ppio-integration/model.png)
+![model](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/ppio-integration/model.png)

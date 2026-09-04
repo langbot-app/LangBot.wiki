@@ -138,14 +138,14 @@ LangBot は 1 行のコマンドから Kubernetes クラスターまで、さま
 
 ## ケーススクリーンショット
 
-![LangBot ボット設定ページ：Web 管理画面でウェブページボットをパイプラインに紐付け](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/bot-page.png)
+![LangBot ボット設定ページ：Web 管理画面でウェブページボットをパイプラインに紐付け](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/bot-page.png)
 
-![LangBot モデル設定：OpenAI / Anthropic API 形式に対応した任意の LLM を接続](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/create-model.png)
+![LangBot モデル設定：OpenAI / Anthropic API 形式に対応した任意の LLM を接続](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/create-model.png)
 
-![LangBot パイプライン AI 設定：内蔵エージェントランナーとメインモデルを選択](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/edit-pipeline.png)
+![LangBot パイプライン AI 設定：内蔵エージェントランナーとメインモデルを選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/edit-pipeline.png)
 
-![LangBot 拡張機能マーケットプレイス：数百のコミュニティプラグインと MCP ツールをワンクリックでインストール](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/plugin-market.png)
+![LangBot 拡張機能マーケットプレイス：数百のコミュニティプラグインと MCP ツールをワンクリックでインストール](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/plugin-market.png)
 
-![LangBot 内蔵エージェントがコードサンドボックスを呼び出し、Python をリアルタイム実行して正確に計算](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/agent-sandbox.png)
+![LangBot 内蔵エージェントがコードサンドボックスを呼び出し、Python をリアルタイム実行して正確に計算](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-sandbox.png)
 
-![LangBot スキル駆動エージェント：事前定義したスキルに従って構造化された結果を出力](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/agent-skill.png)
+![LangBot スキル駆動エージェント：事前定義したスキルに従って構造化された結果を出力](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-skill.png)

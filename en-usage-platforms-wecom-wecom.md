@@ -12,21 +12,21 @@ Deploy the WeCom (Enterprise WeChat) bot to integrate with LangBot.
 
 Open the [WeCom Admin Portal](https://work.weixin.qq.com/), click `My Enterprise`, and record the `Corporate ID` at the bottom.
 
-![Corp ID](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/03-corp-id.png)
+![Corp ID](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/03-corp-id.png)
 
 ## Create Bot
 
 Click `App Management`, then `Build Your Own`, and click `Create App`.
 
-![App Management](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/01-wecom-apps.png)
+![App Management](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/01-wecom-apps.png)
 
 Fill in the basic information for the bot:
 
-![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/02-create-app.png)
+![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/02-create-app.png)
 
 View and record the bot's secret:
 
-![Bot Secret](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/04-bot-secret.png)
+![Bot Secret](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/04-bot-secret.png)
 
 Get it from the WeCom client as prompted.
 
@@ -41,27 +41,27 @@ Click `Security and Management`, then `Management Tools`, `Contact Sync`; config
 
 Click `View Secret` and record it - this is the contacts_secret (Contact Sync Secret).
 
-![Contact Sync Secret](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/08-contact-secret.png)
+![Contact Sync Secret](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/08-contact-secret.png)
 
 ## Create Bot on LangBot
 
 On the LangBot bot page, click `Create Bot`, enter a name, select `WeCom`, and fill in the Corporate ID, Bot Secret, and Contact Sync Secret.
 
-![Create WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/05-fill-in-corpid-secret.png)
+![Create WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/05-fill-in-corpid-secret.png)
 
 Click submit to enter the bot edit page, then click enable. At this point you'll see the Webhook callback address—copy it:
 
-![Webhook Callback Address](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/06-webhook-callback-address.png)
+![Webhook Callback Address](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/06-webhook-callback-address.png)
 
 ## Set Callback Address
 
 Return to the WeCom bot admin page, click `Receive Messages`, `Set API Reception`, and paste LangBot's Webhook callback address into the `URL` field:
 
-![Set API Receiver](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/07-set-api-receiver.png)
+![Set API Receiver](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/07-set-api-receiver.png)
 
 Click to randomly generate the Token and EncodingAESKey, and record them. **Keep this page open.** Go back to the LangBot WeCom bot configuration page, enter the Token and EncodingAESKey, and click Save.
 
-![Save WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/09-save-wecom-bot.png)
+![Save WeCom Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/09-save-wecom-bot.png)
 
 Return to the **page where you just filled in the Webhook callback address**, and click Save to complete the configuration. If you see **request URL failed**, please carefully double-check your configuration.
 
@@ -69,7 +69,7 @@ Return to the **page where you just filled in the Webhook callback address**, an
 
 Go back to this application's admin page, find `Enterprise Trusted IP` at the bottom, and add the IP address of your LangBot deployment server.
 
-![Corp Trusted IP](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wecom/wecom/10-corp-trusted-ip.png)
+![Corp Trusted IP](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecom/10-corp-trusted-ip.png)
 
 Click Save.
 

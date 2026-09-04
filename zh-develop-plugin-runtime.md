@@ -22,7 +22,7 @@ uv sync --dev
 
 <img
   width="600"
-  src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/develop/confirm_venv.png"
+  src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/develop/confirm_venv.png"
 />
 
 若未弹出，请手动在右下角设置 Python 解释器路径为该 venv 中的解释器。

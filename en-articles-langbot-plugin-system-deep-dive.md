@@ -4,7 +4,7 @@ This article is synchronized from the LangBot Blog. [Read the canonical version]
 
 Published 2026-02-23 · Author: LangBot Team
 
-![LangBot Plugin System](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/plugin-system.png)
+![LangBot Plugin System](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/plugin-system.png)
 
 Most chatbot frameworks call their "plugin system" a glorified dynamic import of Python modules. LangBot 4.0 takes a harder but more principled approach — **every plugin runs in its own process**, communicating with the host through a structured JSON-RPC-style protocol.
 
@@ -14,7 +14,7 @@ This article dissects the system from source code, end to end.
 
 LangBot's plugin system consists of three cooperating process layers:
 
-![LangBot Plugin System Architecture](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/plugin-system/architecture.png)
+![LangBot Plugin System Architecture](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/plugin-system/architecture.png)
 
 **Each layer has a distinct responsibility:**
 
@@ -317,7 +317,7 @@ class LangBotAPIProxy:
 
 The complete path from main process to plugin:
 
-![Event Dispatch Flow](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/plugin-system/event-dispatch.png)
+![Event Dispatch Flow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/plugin-system/event-dispatch.png)
 
 Key source code:
 

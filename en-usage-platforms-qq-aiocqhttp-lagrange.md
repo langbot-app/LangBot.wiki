@@ -23,11 +23,11 @@ You need to log in to Github to download. If you don't need certain features, yo
 
 Follow the images to download:
 
-![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_1.png)
+![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_1.png)
 
-![Image 2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_2.png)
+![Image 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_2.png)
 
-![Image 3](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_3.png)
+![Image 3](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/dl_lgr_3.png)
 
 ### Final Steps
 
@@ -45,7 +45,7 @@ If you cannot log in, please check if you have correctly filled in the signature
 
 You need to configure Lagrange to connect to LangBot. Please edit Lagrange's configuration file appsettings.json and ensure that the connection configuration in Implementations matches the content in the image below:
 
-![Configure Connection](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/lagrange/config_lgr.png)
+![Configure Connection](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/lagrange/config_lgr.png)
 
 The Type must be `ReverseWebSocket`;  
 Host is the IP of the host running LangBot, if on the same host, you can write `127.0.0.1`;   
@@ -59,7 +59,7 @@ Click on Bots, then click Add
 
 Select `OneBot v11` for `Platform/Adapter Selection`
 
-![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
+![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
 
 > [!NOTE]
 > Note, if you have network connection issues involving multiple docker containers, please refer to [Network Configuration Details](en-workshop-network-details)

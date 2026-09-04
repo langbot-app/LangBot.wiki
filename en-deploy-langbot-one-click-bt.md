@@ -13,7 +13,7 @@ Deploy LangBot with one click using [aaPanel](https://www.bt.cn/new/download.htm
 
 Open [aaPanel](https://www.bt.cn/new/download.html?r=dk_LangBot), use the Linux panel installation script provided by aaPanel official, and select the corresponding script based on your system.
 
-![Install aaPanel](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_install_01.png)
+![Install aaPanel](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_install_01.png)
 
 Copy the corresponding script and paste it into your server to execute.
 
@@ -23,7 +23,7 @@ After waiting for a while, aaPanel installation will be complete.
 
 You'll see a message similar to this, copy the external panel address and open it in your browser.
 
-![aaPanel Access Address](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_install_02.png)
+![aaPanel Access Address](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_install_02.png)
 
 When you first open it, you should see a popup for `Recommended Installation Suite`. You can skip this by closing it.
 
@@ -33,11 +33,11 @@ Then go to `Docker -> App Store`, search for `LangBot` (note the case sensitivit
 
 After a short wait, you'll see a container named `langbot_XXXX` showing as `Running`.
 
-![Create LangBot Container](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_langbot_01.png)
+![Create LangBot Container](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_langbot_01.png)
 
 Click the red circle in the image above to view the running logs.
 
-![View LangBot Container Logs](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_langbot_02.png)
+![View LangBot Container Logs](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_langbot_02.png)
 
 You can see the external and internal access paths for the WebUI configuration page (visual configuration page). Copy the public address, for example `http://xxx.xxx.xxx.xxx:5300` (where xxx.xxx.xxx.xxx is your aaPanel IP, and 5300 is the port number, which may vary as shown in the image).
 

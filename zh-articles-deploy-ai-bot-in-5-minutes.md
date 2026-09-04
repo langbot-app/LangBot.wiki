@@ -4,7 +4,7 @@
 
 发布于 2026-02-17 · 作者：LangBot Team
 
-![LangBot 控制面板](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/covers/deploy-ai-bot.png)
+![LangBot 控制面板](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/deploy-ai-bot.png)
 
 如果你能让 GPT-5、Claude、DeepSeek 和 Gemini 同时在你的 Discord 服务器、Telegram 群组和微信中回答问题呢？
 
@@ -36,7 +36,7 @@ LangBot 用一个统一的平台解决了所有这些问题。
 
 每个平台都有独立的适配器 —— 你只需要在 WebUI 中填入 Bot Token 即可上线。
 
-![LangBot 机器人管理页面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/13-bot-page.png)
+![LangBot 机器人管理页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/13-bot-page.png)
 
 ### 20+ 大模型，零锁定
 
@@ -51,7 +51,7 @@ LangBot 用一个统一的平台解决了所有这些问题。
 
 也可以添加自己的模型供应商 —— OpenAI 兼容接口、Ollama 本地模型，随心选择。
 
-![模型选择](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/08-model-select.png)
+![模型选择](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/08-model-select.png)
 
 ### 内置 Agent 与工具调用
 
@@ -62,7 +62,7 @@ LangBot 的本地 Agent 不仅仅是聊天封装 —— 它是一个完整的智
 - **MCP（模型上下文协议）** —— 连接 100+ 预置工具
 - **知识库（RAG）** —— 内置向量检索
 
-![流水线 AI 配置](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/06-pipeline-ai.png)
+![流水线 AI 配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/06-pipeline-ai.png)
 
 ### 插件市场
 
@@ -74,7 +74,7 @@ LangBot 的本地 Agent 不仅仅是聊天封装 —— 它是一个完整的智
 - **ScheNotify** —— 用自然语言设置定时提醒
 - **Google Search**、**Tavily Search**、**RAGFlow Retriever** 等
 
-![LangBot Space 插件市场](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/14-space-market.png)
+![LangBot Space 插件市场](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/14-space-market.png)
 
 ## 5 分钟部署 —— 真的只要 5 分钟
 
@@ -96,7 +96,7 @@ docker compose up -d
 - 一键安装插件
 - 托管式 API Key 管理
 
-![用 Space 初始化](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/01-init-page.png)
+![用 Space 初始化](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/01-init-page.png)
 
 ### 第 3 步：配置流水线
 
@@ -106,7 +106,7 @@ docker compose up -d
 2. 自定义系统提示词
 3. 可选：关联知识库或启用工具调用
 
-![流水线页面](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/05-pipelines.png)
+![流水线页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/05-pipelines.png)
 
 ### 第 4 步：接入平台
 
@@ -118,17 +118,17 @@ docker compose up -d
 
 使用内置的 **Debug Chat** 在上线前测试流水线：
 
-![调试聊天](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/07-debug-chat.png)
+![调试聊天](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/07-debug-chat.png)
 
 ## 真实对话，真实价值
 
 下面是 LangBot 在 QQ 群中运行的实际效果 —— 用户提出技术问题，即刻获得准确回答：
 
-![群聊演示](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/10-group-chat.png)
+![群聊演示](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/10-group-chat.png)
 
 私聊场景：
 
-![私聊演示](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/articles/source/images/article-mcp/11-private-chat.png)
+![私聊演示](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/11-private-chat.png)
 
 ## 为生产环境打造的架构
 

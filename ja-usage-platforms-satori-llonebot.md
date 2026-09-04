@@ -8,11 +8,11 @@ Satoriプロトコル経由で接続するため、アダプターとして``Sat
 
 LuckyLilliaのインストールチュートリアル: https://luckylillia.com/guide/choice_install
 
-![画像1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/satori/llbot_local_setting.png)
+![画像1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/satori/llbot_local_setting.png)
 
 アドレスフィールドのIPアドレスがLangBotを実行しているホストのアドレスであることを確認してください（同じネットワーク内で実行している場合は```127.0.0.1```を使用）。デフォルトポート``5600``は必要に応じて変更できます。トークンの設定を推奨します。
 >
-> ![画像2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/satori/llbot_open_setting.png)
+> ![画像2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/satori/llbot_open_setting.png)
 >
 > この画像はパブリックネットワーク設定を示しています。IPアドレスがLangBotを実行しているホストのアドレスであることを確認してください。この場合、LangBotの該当ポートを公開する必要があります。
 
@@ -24,16 +24,16 @@ LuckyLilliaのインストールチュートリアル: https://luckylillia.com/g
 
 `プラットフォーム/アダプター`で`Satori`を選択します。
 
-![画像3](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/satori/llone_langbot_build.png)
+![画像3](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/satori/llone_langbot_build.png)
 > デフォルト設定（ローカルネットワーク）を使用する場合、パラメータを変更する必要はありません。
 
 作成後もパラメータを調整できます。
 
-![画像4](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/satori/llone_langbot_setting.png)
+![画像4](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/satori/llone_langbot_setting.png)
 
 このアダプターが有効になっていることを確認してください。
 
-![画像5](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/satori/satori_platform_open.png)
+![画像5](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/satori/satori_platform_open.png)
 
 > [!NOTE]
 > 注意：複数のDockerコンテナ間のネットワーク接続に問題がある場合は、[ネットワーク設定の詳細](ja-workshop-network-details)を参照してください。

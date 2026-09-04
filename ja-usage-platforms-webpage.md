@@ -6,7 +6,7 @@
 
 LangBot WebUI を開き、**ボット > ボットを作成** に移動し、ボット名を入力し、プラットフォーム/アダプターで `ページボット` を選択します。
 
-![ページボットの作成](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/web_page/webpage_01.png)
+![ページボットの作成](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_01.png)
 
 ## 設定項目
 
@@ -22,7 +22,7 @@ LangBot WebUI を開き、**ボット > ボットを作成** に移動し、ボ�
 
 作成・保存後、ボット設定ページの **埋め込みコード** エリアに自動生成された `<script>` タグが表示されます。
 
-![埋め込みコード](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/web_page/webpage_02.png)
+![埋め込みコード](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_02.png)
 
 このコードをコピーしてウェブサイトの HTML に貼り付けます（通常は `</body>` の前）。ページの右下にチャットバブルが表示され、ビジターがボットとチャットできるようになります。
 

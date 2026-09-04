@@ -22,7 +22,7 @@ uv sync --dev
 
 <img
   width="600"
-  src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/develop/confirm_venv.png"
+  src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/develop/confirm_venv.png"
 />
 
 プロンプトが表示されない場合は、右下隅からPythonインタープリターのパスをvenv内のインタープリターに手動で設定してください。

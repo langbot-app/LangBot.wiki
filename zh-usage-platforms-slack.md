@@ -4,7 +4,7 @@
 
 前往 [Slack的App平台](https://api.slack.com/apps)。
 
-![Slack平台](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack平台](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
 
 点击右上角的 `Create New App` ，选择从 `from a manifest` ， 选择要部署机器人的工作区，选择下一步，
 选择创建机器人。
@@ -13,9 +13,9 @@
 
 进入左侧 `OAuth & Permissions` ，往下拉到 `Scopes`，添加如下机器人权限：
 
-![机器人权限1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![机器人权限1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![机器人权限2](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![机器人权限2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
 
 添加上述权限之后，点击 `Install to your workspace`，记录下开头为 `xoxb-xxxxx`的token。<br>
 
@@ -29,11 +29,11 @@
 
 进入左侧 `Event Subscriptions` ，打开开关，点击 `Subscribe to bot events`，
 将如下权限添加进去:
-![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
 
 上述操作都完成之后，打开 LangBot Webui 配置页面，添加一个新的机器人
 
-![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ## 启动机器人
 
@@ -48,4 +48,4 @@ Slack 配置项在填写完成后，**启动 LangBot**。
 
 ## 效果图
 
-![效果图](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![效果图](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)

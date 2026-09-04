@@ -5,7 +5,7 @@
 > 商业合作、定制需求，请加企业微信群
 
 <img
-  src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/wecom_qr.png"
+  src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/wecom_qr.png"
   style={{width: "150px", height: "auto"}}
   alt="企业微信群"
 />

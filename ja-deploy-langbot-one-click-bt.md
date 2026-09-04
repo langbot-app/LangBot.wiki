@@ -14,7 +14,7 @@
 
 [aaPanel](https://www.bt.cn/new/download.html?r=dk_LangBot)を開き、aaPanel公式が提供するLinuxパネルインストールスクリプトを使用し、お使いのシステムに基づいて対応するスクリプトを選択します。
 
-![aaPanelのインストール](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_install_01.png)
+![aaPanelのインストール](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_install_01.png)
 
 対応するスクリプトをコピーしてサーバーに貼り付けて実行します。
 
@@ -24,7 +24,7 @@
 
 このようなメッセージが表示されますので、外部パネルアドレスをコピーしてブラウザで開きます。
 
-![aaPanelアクセスアドレス](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_install_02.png)
+![aaPanelアクセスアドレス](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_install_02.png)
 
 初めて開くと、`推奨インストールスイート`のポップアップが表示されます。閉じてスキップできます。
 
@@ -34,11 +34,11 @@
 
 少し待つと、`langbot_XXXX`という名前のコンテナが`実行中`として表示されます。
 
-![LangBotコンテナの作成](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_langbot_01.png)
+![LangBotコンテナの作成](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_langbot_01.png)
 
 上の画像の赤い円をクリックして実行ログを表示します。
 
-![LangBotコンテナログの表示](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/langbot/one-click/bt_langbot_02.png)
+![LangBotコンテナログの表示](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/bt_langbot_02.png)
 
 WebUI設定ページ(ビジュアル設定ページ)の外部および内部アクセスパスが表示されます。パブリックアドレスをコピーします。例: `http://xxx.xxx.xxx.xxx:5300`(xxx.xxx.xxx.xxxはaaPanelのIP、5300はポート番号で、画像に示されているように異なる場合があります)。
 

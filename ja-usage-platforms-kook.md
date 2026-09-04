@@ -4,59 +4,59 @@
 
 [KOOK Developer Center](https://developer.kookapp.cn/)にアクセスし、ログインしてコンソールにアクセスします。
 
-![KOOK Developer Console](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/01-dashboard.png)
+![KOOK Developer Console](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/01-dashboard.png)
 
 「アプリケーションを作成」をクリックし、アプリケーション情報を入力します。
 
-![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/02-create-app.png)
+![Create Application](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/02-create-app.png)
 
 アプリケーションが作成されたら、アプリケーション詳細ページに入ります。
 
-![Application Created](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/03-app-created.png)
+![Application Created](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/03-app-created.png)
 
 アプリケーション概要ページでアプリケーションの基本情報を表示できます。
 
-![Application Overview](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/04-app-overview.png)
+![Application Overview](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/04-app-overview.png)
 
 ## Bot Token の取得
 
 アプリケーションページで、「Bot」タブをクリックし、Bot Token をコピーして安全に保存します。後で必要になります。
 
-![Get Bot Token](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/05-bot-token.png)
+![Get Bot Token](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/05-bot-token.png)
 
 ## ボット権限の設定
 
 **重要：**「Bot」設定で、「メッセージフィルタリング」オプションを見つけてクリックして設定します。
 
-![Message Filter Settings](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/07-message-filters.png)
+![Message Filter Settings](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/07-message-filters.png)
 
 チャンネルメッセージやプライベートメッセージイベントを含む、すべてのメッセージ関連イベント権限を有効にします。そうしないと、ボットはメッセージを受信できません。
 
-![Enable Permissions](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/08-permissions-enabled.png)
+![Enable Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/08-permissions-enabled.png)
 
 ## ボットの招待
 
 ボット設定ページで、招待リンクを生成してボットをサーバーに招待できます。
 
-![Generate Invitation Link](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/06-invite-link.png)
+![Generate Invitation Link](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/06-invite-link.png)
 
 ## LangBot に接続
 
 LangBot Webui ページを開き、「Bots」ページで新しいボットを作成するためにクリックします。
 
-![LangBot Bot Management](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/09-langbot-bots.png)
+![LangBot Bot Management](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/09-langbot-bots.png)
 
 KOOK プラットフォームを選択し、ボット名と Bot Token を入力します。
 
-![Configure KOOK Bot](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/10-bot-config.png)
+![Configure KOOK Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/10-bot-config.png)
 
 保存後、ボットがリストに表示されます。
 
-![Bot Created](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/11-bot-created.png)
+![Bot Created](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/11-bot-created.png)
 
 有効化ボタンをクリックしてボットを起動します。正常に設定されている場合、ボットのステータスは実行中として表示されます。
 
-![Bot Enabled](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/kook/12-bot-enabled.png)
+![Bot Enabled](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/kook/12-bot-enabled.png)
 
 ## ボットの使用
 

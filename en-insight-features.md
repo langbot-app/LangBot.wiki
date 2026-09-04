@@ -138,14 +138,14 @@ See the [deployment docs](en-deploy-langbot-kubernetes) and [quick start](en-ins
 
 ## Case Screenshots
 
-![LangBot bot configuration page: bind a web page bot to a pipeline in the web dashboard](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/bot-page.png)
+![LangBot bot configuration page: bind a web page bot to a pipeline in the web dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/bot-page.png)
 
-![LangBot model configuration: connect any OpenAI / Anthropic API-compatible LLM such as OpenAI or Anthropic](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/create-model.png)
+![LangBot model configuration: connect any OpenAI / Anthropic API-compatible LLM such as OpenAI or Anthropic](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/create-model.png)
 
-![LangBot pipeline AI configuration: choose the built-in Agent runner and primary model](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/edit-pipeline.png)
+![LangBot pipeline AI configuration: choose the built-in Agent runner and primary model](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/edit-pipeline.png)
 
-![LangBot extension marketplace: one-click install for hundreds of community plugins and MCP tools](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/plugin-market.png)
+![LangBot extension marketplace: one-click install for hundreds of community plugins and MCP tools](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/plugin-market.png)
 
-![LangBot built-in Agent calling the code sandbox: executing Python in real time for exact computation](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/agent-sandbox.png)
+![LangBot built-in Agent calling the code sandbox: executing Python in real time for exact computation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-sandbox.png)
 
-![LangBot Skill-driven Agent: producing structured output following a predefined skill](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/insight/features/agent-skill.png)
+![LangBot Skill-driven Agent: producing structured output following a predefined skill](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-skill.png)

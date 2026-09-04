@@ -2,7 +2,7 @@
 
 ナレッジリトリーバーコンポーネントにより、プラグインはLangBotに外部ナレッジベース検索機能を提供できます。ユーザーがLangBotで外部ナレッジベースを作成する際、プラグインが提供するナレッジリトリーバーを選択してナレッジを検索できます。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_use.png" />
 
 ## ナレッジリトリーバーコンポーネントの追加
 
@@ -259,6 +259,6 @@ search_mode = self.config.get('search_mode', 'embedding')
 2. 外部ナレッジベースを追加
 3. プラグインが提供するナレッジリトリーバーを選択し、設定を入力
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
 
 保存後、LangBotパイプラインでこのナレッジベースを選択できます。

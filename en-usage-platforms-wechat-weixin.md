@@ -15,15 +15,15 @@ LangBot supports one-click scan login for WeChat, automatically filling in crede
 2. Enter a bot name, select `Personal WeChat Bot` as the platform/adapter
 3. In the **Scan Login** section that appears, click the **Start** button
 
-![Select Scan Login](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_scan_login.png)
+![Select Scan Login](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_login.png)
 
 4. Scan the QR code with WeChat. On your phone, you'll see "Connect new OpenClaw to WeChat", tap **Continue**
 
-![Scan and Connect](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
+![Scan and Connect](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
 
 5. After authorization, the token and account ID will be **auto-filled** in the form
 
-![Config Auto Fill](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
+![Config Auto Fill](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
 
 6. Click **Submit** to complete
 
@@ -34,12 +34,12 @@ LangBot supports one-click scan login for WeChat, automatically filling in crede
 
 After scanning successfully, your phone will enter the ClawBot chat page on WeChat.
 
-![WeChat ClawBot Chat Page](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_05.jpg)
+![WeChat ClawBot Chat Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_05.jpg)
 
 At the same time, the LangBot logs will show a successful connection message, and the token and account fields on the configuration page will be automatically updated, indicating a successful login.
 
-![Log Information](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_06.png)
-![Configuration Page](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/wexin/wexin_07.png)
+![Log Information](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_06.png)
+![Configuration Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_07.png)
 
 ## Start Using
 

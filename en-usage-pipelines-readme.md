@@ -4,7 +4,7 @@ The pipeline controls the processing flow after receiving a message, as well as 
 
 LangBot automatically creates a default pipeline when first started. When creating a bot, it is automatically bound to the default pipeline. When creating the first model, it is automatically set as the model for the default pipeline.
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/arch.png)
 
 You can create multiple pipelines for different bots to adapt to different scenarios.
 
@@ -18,13 +18,13 @@ AI capabilities are mainly divided into two parts: selecting the runner and conf
 
 The runner defines how to schedule the large model to process messages. The default is `Built-in Agent`, which is a multi-round Agent strategy implemented by LangBot. Only when this runner is selected will the models and tools configured internally in LangBot be used.
 
-{/* ![edit_pipeline](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/edit_pipeline_ai.png) */}
+{/* ![edit_pipeline](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/edit_pipeline_ai.png) */}
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/edit_pipeline_ai.png" alt="edit_pipeline" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/edit_pipeline_ai.png" alt="edit_pipeline" />
 
 You can also choose to use external Agent platforms such as `Dify`, [`n8n`](https://n8n.io/). In this case, the models, prompts, tools, and other resources used will be provided by the Agent platform.
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/pipelines/more_runner.png" alt="more_runner" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/more_runner.png" alt="more_runner" />
 
 - For detailed steps on connecting to Dify, you can [refer to the tutorial](en-usage-pipelines-dify).
 - For detailed steps on connecting to n8n, you can [refer to the tutorial](en-usage-pipelines-n8n).
@@ -44,7 +44,7 @@ When using external Agent platforms, LangBot explicitly passes the following par
 
 You can [customize any variable through plugins](en-plugin-dev-apis-common#set-request-variables).
 
-![Dify Workflow Start Node Configuration](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/workshop/dify-service-api/dify_workflow_var.png)
+![Dify Workflow Start Node Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/dify-service-api/dify_workflow_var.png)
 
 ## Other Configurations
 

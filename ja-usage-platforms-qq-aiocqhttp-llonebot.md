@@ -8,7 +8,7 @@ OneBot 11 プロトコルを通じて接続します。アダプターとして 
 
 LiteLoaderQQNT のインストールチュートリアル：https://llonebot.github.io/zh-CN/guide/getting-started
 
-![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
+![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
 
 アドレスの IP アドレスが LangBot を実行しているホストのアドレスであることを確認してください（同じネットワークで実行している場合は、127.0.0.1 を使用します）
 
@@ -20,7 +20,7 @@ Bots をクリックし、次に Add をクリックします
 
 `Platform/Adapter Selection` で `OneBot v11` を選択します
 
-![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-wiki/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
+![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
 
 > [!NOTE]
 > 注意：複数の docker コンテナに関連するネットワーク接続の問題がある場合は、[ネットワーク設定の詳細](en-workshop-network-details)を参照してください
