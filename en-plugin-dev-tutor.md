@@ -1,5 +1,8 @@
 # Plugin Development Tutorial
 
+> [!NOTE]
+> To build a plugin for incoming messages, new group members, and other Bot events, complete the basic setup here and continue with the [Event Processor tutorial](en-plugin-dev-components-runner).
+
 ## Architecture Foundation
 
 In version 4.0, we introduced a high-security, high-flexibility production-grade plugin system and provided developers with rich APIs and easy-to-use supporting tools.

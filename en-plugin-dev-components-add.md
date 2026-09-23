@@ -2,6 +2,8 @@
 
 Plugins consist of one or more components that provide different functionalities to LangBot. Currently supported component types include:
 
+- Plugin processor (Runner): handles platform events in plugin code after an instance is created and bound. See the [tutorial](en-plugin-dev-components-runner).
+- Agent runner (Runner): provides execution logic selected in an Agent configuration; it is distinct from a standalone plugin processor.
 - Event Listeners (EventListener): Listen to events during pipeline execution and modify context or pipelines.
 - Commands (Command): Triggered by user command messages starting with `!` (or other configured prefixes).
 - Tools (Tool): Called by LLMs during execution of LangBot's built-in Local Agent.
@@ -67,6 +69,7 @@ Component EventListener generated successfully.
 
 For detailed usage of each component, please refer to:
 
+- [Runner](en-plugin-dev-components-runner)
 - [EventListener](en-plugin-dev-components-event-listener)
 - [Command](en-plugin-dev-components-command)
 - [Tool](en-plugin-dev-components-tool)

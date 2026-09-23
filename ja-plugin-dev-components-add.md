@@ -2,6 +2,8 @@
 
 プラグインは、LangBotにさまざまな機能を提供する1つ以上のコンポーネントで構成されています。現在サポートされているコンポーネントタイプには次のものがあります:
 
+- プラグインプロセッサー（Runner）：インスタンスを作成してイベントに紐付け、プラグインのコードで処理します。[チュートリアル](ja-plugin-dev-components-runner)を参照してください。
+- Agent ランナー（Runner）：Agent の設定で選択する実行コンポーネントです。独立したプラグインプロセッサーとは異なります。
 - イベントリスナー(EventListener): パイプライン実行中のイベントをリッスンし、コンテキストやパイプラインを変更します。
 - コマンド(Command): `!`(または他の設定されたプレフィックス)で始まるユーザーコマンドメッセージによってトリガーされます。
 - ツール(Tool): LangBotの組み込みLocal Agentの実行中にLLMによって呼び出されます。
@@ -67,6 +69,7 @@ Component EventListener generated successfully.
 
 各コンポーネントの詳細な使用方法については、次を参照してください:
 
+- [Runner](ja-plugin-dev-components-runner)
 - [EventListener](ja-plugin-dev-components-event-listener)
 - [Command](ja-plugin-dev-components-command)
 - [Tool](ja-plugin-dev-components-tool)

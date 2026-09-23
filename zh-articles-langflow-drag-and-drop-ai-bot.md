@@ -117,9 +117,9 @@ http://localhost:7860/flow/{flow-id}
 
 ![LangBot Pipeline AI Tab](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3c7d6bc96738-08-langbot-pipeline-ai-tab.png)
 
-配置 **Runner**，选择 **Langflow API**：
+配置**运行器**，选择 **Langflow API**：
 
-![LangBot Runner Dropdown](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
+![LangBot 运行器下拉菜单](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
 
 填写 Langflow 配置：
 

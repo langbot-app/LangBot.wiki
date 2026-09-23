@@ -98,6 +98,7 @@
   - [插件目录规范](zh-plugin-dev-directory-structure)
   - **组件开发**
     - [添加组件](zh-plugin-dev-components-add)
+    - [组件：运行器](zh-plugin-dev-components-runner)
     - [组件：事件监听器](zh-plugin-dev-components-event-listener)
     - [组件：命令](zh-plugin-dev-components-command)
     - [组件：工具](zh-plugin-dev-components-tool)
@@ -110,7 +111,9 @@
     - [发布插件到插件市场](zh-plugin-dev-publish-market)
     - [通过 GitHub 分发插件](zh-plugin-dev-publish-github)
 - **插件 SDK API**
-  - [插件通用 API](zh-plugin-dev-apis-common)
+  - [上下文 API](zh-plugin-dev-apis-agent-run)
+  - [LangBot API](zh-plugin-dev-apis-common)
+  - [平台 API](zh-plugin-dev-apis-platform)
   - [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
   - [消息平台实体](zh-plugin-dev-apis-messages)
   - [插件技术细节](zh-plugin-dev-apis-tech-details)
@@ -266,6 +269,7 @@
   - [Plugin Directory Structure](en-plugin-dev-directory-structure)
   - **Component Development**
     - [Adding Components](en-plugin-dev-components-add)
+    - [Component: Runner](en-plugin-dev-components-runner)
     - [Component: Event Listener](en-plugin-dev-components-event-listener)
     - [Component: Command](en-plugin-dev-components-command)
     - [Component: Tool](en-plugin-dev-components-tool)
@@ -278,7 +282,9 @@
     - [Publish to Plugin Marketplace](en-plugin-dev-publish-market)
     - [Distribute Plugins via GitHub](en-plugin-dev-publish-github)
 - **Plugin SDK API**
-  - [Plugin Common APIs](en-plugin-dev-apis-common)
+  - [Context APIs](en-plugin-dev-apis-agent-run)
+  - [LangBot API](en-plugin-dev-apis-common)
+  - [Platform APIs](en-plugin-dev-apis-platform)
   - [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
   - [Message Platform Entities](en-plugin-dev-apis-messages)
   - [Plugin Technical Details](en-plugin-dev-apis-tech-details)
@@ -424,6 +430,7 @@
   - [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
   - **コンポーネント開発**
     - [コンポーネントの追加](ja-plugin-dev-components-add)
+    - [コンポーネント: Runner](ja-plugin-dev-components-runner)
     - [コンポーネント: イベントリスナー](ja-plugin-dev-components-event-listener)
     - [コンポーネント: Command](ja-plugin-dev-components-command)
     - [コンポーネント: Tool](ja-plugin-dev-components-tool)
@@ -436,7 +443,9 @@
     - [プラグインマーケットプレイスに公開](ja-plugin-dev-publish-market)
     - [GitHub経由でプラグインを配布](ja-plugin-dev-publish-github)
 - **プラグイン SDK API**
-  - [プラグイン共通API](ja-plugin-dev-apis-common)
+  - [コンテキスト API](ja-plugin-dev-apis-agent-run)
+  - [LangBot API](ja-plugin-dev-apis-common)
+  - [プラットフォーム API](ja-plugin-dev-apis-platform)
   - [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
   - [メッセージプラットフォームエンティティ](ja-plugin-dev-apis-messages)
   - [プラグイン技術詳細](ja-plugin-dev-apis-tech-details)

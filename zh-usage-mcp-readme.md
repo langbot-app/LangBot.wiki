@@ -19,7 +19,7 @@ LangBot 支持调用来自 MCP 服务器的工具。添加 MCP 后，启用了�
 > 旧版本曾把远程模式拆成 `http`（Streamable HTTP）和 `sse` 两项；现已合并为单一的 `remote`，传输协议由后端自动探测。数据库里存量的 `http` / `sse` 记录会在升级时自动归一为 `remote`，连接参数（URL、请求头、超时）保持不变。
 
 > [!NOTE]
-> MCP 工具需要流水线使用**内置 Agent**，并选择**已开启工具使用能力**的模型——见[模型](zh-usage-models-readme)。Dify、n8n、Langflow、Coze 等外部 Runner 使用各自平台的工具机制。
+> MCP 工具需要流水线使用**内置 Agent**，并选择**已开启工具使用能力**的模型——见[模型](zh-usage-models-readme)。Dify、n8n、Langflow、Coze 等外部运行器使用各自平台的工具机制。
 
 ## 安装 MCP 服务器
 
