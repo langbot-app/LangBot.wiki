@@ -2,7 +2,7 @@
 
 LangBot is composed of various internal components such as Large Language Model tools, commands, messaging platform adapters, LLM requesters, and more. To meet extensibility and flexibility requirements, we have implemented a production-grade plugin system.
 
-Plugins are managed uniformly by the Plugin Runtime. Most plugins use a dedicated runtime; a reviewed release may be shown as a [Certified Plugin](en-plugin-certified-plugins) and use the Certified Plugin allowance in LangBot Cloud.
+Plugins are managed uniformly by the Plugin Runtime. Most plugins use a dedicated runtime; a release with a valid artifact-bound certificate may qualify for [cross-tenant shared execution](en-plugin-certified-plugins) in LangBot Cloud. Review alone is not certification.
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
 

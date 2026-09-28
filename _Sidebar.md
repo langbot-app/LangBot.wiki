@@ -92,7 +92,6 @@
 <summary>开发者</summary>
 
 - **插件开发**
-  - [认证插件与无状态组件](zh-plugin-certified-plugins)
   - [插件开发教程](zh-plugin-dev-tutor)
   - [完善配置信息](zh-plugin-dev-basic-info)
   - [插件目录规范](zh-plugin-dev-directory-structure)
@@ -106,10 +105,11 @@
     - [组件：解析器](zh-plugin-dev-components-parser)
     - [组件：页面](zh-plugin-dev-components-page)
   - [代码规范指南](zh-plugin-dev-style)
-  - [迁移指南](zh-plugin-dev-migration)
+  - [认证插件与无状态组件](zh-plugin-certified-plugins)
   - **发布插件**
     - [发布插件到插件市场](zh-plugin-dev-publish-market)
     - [通过 GitHub 分发插件](zh-plugin-dev-publish-github)
+  - [迁移指南](zh-plugin-dev-migration)
 - **插件 SDK API**
   - [上下文 API](zh-plugin-dev-apis-agent-run)
   - [LangBot API](zh-plugin-dev-apis-common)
@@ -263,7 +263,6 @@
 <summary>Developers</summary>
 
 - **Plugin Development**
-  - [Certified plugins and stateless components](en-plugin-certified-plugins)
   - [Plugin Development Tutorial](en-plugin-dev-tutor)
   - [Completing Plugin Configuration Information](en-plugin-dev-basic-info)
   - [Plugin Directory Structure](en-plugin-dev-directory-structure)
@@ -277,10 +276,11 @@
     - [Component: Parser](en-plugin-dev-components-parser)
     - [Component: Page](en-plugin-dev-components-page)
   - [Code Style Guide](en-plugin-dev-style)
-  - [Migration Guide](en-plugin-dev-migration)
+  - [Certified plugins and stateless components](en-plugin-certified-plugins)
   - **Publish Plugin**
     - [Publish to Plugin Marketplace](en-plugin-dev-publish-market)
     - [Distribute Plugins via GitHub](en-plugin-dev-publish-github)
+  - [Migration Guide](en-plugin-dev-migration)
 - **Plugin SDK API**
   - [Context APIs](en-plugin-dev-apis-agent-run)
   - [LangBot API](en-plugin-dev-apis-common)
@@ -424,7 +424,6 @@
 <summary>開発者</summary>
 
 - **プラグイン開発**
-  - [認証プラグインとステートレスコンポーネント](ja-plugin-certified-plugins)
   - [プラグイン開発チュートリアル](ja-plugin-dev-tutor)
   - [プラグイン設定情報の完成](ja-plugin-dev-basic-info)
   - [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
@@ -438,10 +437,11 @@
     - [コンポーネント: パーサー](ja-plugin-dev-components-parser)
     - [コンポーネント：ページ](ja-plugin-dev-components-page)
   - [コードスタイルガイド](ja-plugin-dev-style)
-  - [移行ガイド](ja-plugin-dev-migration)
+  - [認証プラグインとステートレスコンポーネント](ja-plugin-certified-plugins)
   - **プラグインを配布**
     - [プラグインマーケットプレイスに公開](ja-plugin-dev-publish-market)
     - [GitHub経由でプラグインを配布](ja-plugin-dev-publish-github)
+  - [移行ガイド](ja-plugin-dev-migration)
 - **プラグイン SDK API**
   - [コンテキスト API](ja-plugin-dev-apis-agent-run)
   - [LangBot API](ja-plugin-dev-apis-common)
