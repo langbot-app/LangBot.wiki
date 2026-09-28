@@ -92,7 +92,7 @@
 <summary>开发者</summary>
 
 - **插件开发**
-  - [认证插件](zh-plugin-certified-plugins)
+  - [认证插件与无状态组件](zh-plugin-certified-plugins)
   - [插件开发教程](zh-plugin-dev-tutor)
   - [完善配置信息](zh-plugin-dev-basic-info)
   - [插件目录规范](zh-plugin-dev-directory-structure)
@@ -263,7 +263,7 @@
 <summary>Developers</summary>
 
 - **Plugin Development**
-  - [Certified Plugins](en-plugin-certified-plugins)
+  - [Certified plugins and stateless components](en-plugin-certified-plugins)
   - [Plugin Development Tutorial](en-plugin-dev-tutor)
   - [Completing Plugin Configuration Information](en-plugin-dev-basic-info)
   - [Plugin Directory Structure](en-plugin-dev-directory-structure)
@@ -424,7 +424,7 @@
 <summary>開発者</summary>
 
 - **プラグイン開発**
-  - [認証プラグイン](ja-plugin-certified-plugins)
+  - [認証プラグインとステートレスコンポーネント](ja-plugin-certified-plugins)
   - [プラグイン開発チュートリアル](ja-plugin-dev-tutor)
   - [プラグイン設定情報の完成](ja-plugin-dev-basic-info)
   - [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
