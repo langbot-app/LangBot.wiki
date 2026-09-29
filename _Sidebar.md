@@ -105,7 +105,7 @@
     - [组件：解析器](zh-plugin-dev-components-parser)
     - [组件：页面](zh-plugin-dev-components-page)
   - [代码规范指南](zh-plugin-dev-style)
-  - [认证插件与无状态组件](zh-plugin-certified-plugins)
+  - [认证插件与共享运行](zh-plugin-certified-plugins)
   - **发布插件**
     - [发布插件到插件市场](zh-plugin-dev-publish-market)
     - [通过 GitHub 分发插件](zh-plugin-dev-publish-github)
@@ -276,7 +276,7 @@
     - [Component: Parser](en-plugin-dev-components-parser)
     - [Component: Page](en-plugin-dev-components-page)
   - [Code Style Guide](en-plugin-dev-style)
-  - [Certified plugins and stateless components](en-plugin-certified-plugins)
+  - [Certified plugins and shared runtime](en-plugin-certified-plugins)
   - **Publish Plugin**
     - [Publish to Plugin Marketplace](en-plugin-dev-publish-market)
     - [Distribute Plugins via GitHub](en-plugin-dev-publish-github)
@@ -437,7 +437,7 @@
     - [コンポーネント: パーサー](ja-plugin-dev-components-parser)
     - [コンポーネント：ページ](ja-plugin-dev-components-page)
   - [コードスタイルガイド](ja-plugin-dev-style)
-  - [認証プラグインとステートレスコンポーネント](ja-plugin-certified-plugins)
+  - [認証プラグインと共有実行](ja-plugin-certified-plugins)
   - **プラグインを配布**
     - [プラグインマーケットプレイスに公開](ja-plugin-dev-publish-market)
     - [GitHub経由でプラグインを配布](ja-plugin-dev-publish-github)
