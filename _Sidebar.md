@@ -89,7 +89,7 @@
   - [企业支持订阅](zh-enterprise-overview)
   - [服务范围与响应说明](zh-enterprise-service-scope)
   - [提交支持工单](zh-enterprise-submit-ticket)
-  - [企业采购与交付](zh-enterprise-procurement)
+  - [采购与开通](zh-enterprise-procurement)
 
 </details>
 
@@ -267,9 +267,9 @@
   - [System Compatibility](en-plugin-compatibility)
 - **Enterprise support**
   - [Enterprise Support](en-enterprise-overview)
-  - [Service scope and response policy](en-enterprise-service-scope)
-  - [Submit a support ticket](en-enterprise-submit-ticket)
-  - [Procurement and delivery](en-enterprise-procurement)
+  - [Service scope and response](en-enterprise-service-scope)
+  - [Submit a ticket](en-enterprise-submit-ticket)
+  - [Procurement and activation](en-enterprise-procurement)
 
 </details>
 
@@ -432,10 +432,10 @@
   - [LangBotプラグイン](ja-plugin-plugin-intro)
   - [システム互換性](ja-plugin-compatibility)
 - **企業サポート**
-  - [企業サポート購読](ja-enterprise-overview)
-  - [サービス範囲と応答方針](ja-enterprise-service-scope)
-  - [サポートチケットの送信](ja-enterprise-submit-ticket)
-  - [調達と提供物](ja-enterprise-procurement)
+  - [エンタープライズサポート](ja-enterprise-overview)
+  - [サービス範囲と応答](ja-enterprise-service-scope)
+  - [チケットの送信](ja-enterprise-submit-ticket)
+  - [調達と利用開始](ja-enterprise-procurement)
 
 </details>
 
