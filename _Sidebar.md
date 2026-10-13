@@ -85,6 +85,11 @@
 - **插件使用**
   - [LangBot 插件](zh-plugin-plugin-intro)
   - [系统兼容处理](zh-plugin-compatibility)
+- **企业支持**
+  - [企业支持订阅](zh-enterprise-overview)
+  - [服务范围与响应说明](zh-enterprise-service-scope)
+  - [提交支持工单](zh-enterprise-submit-ticket)
+  - [企业采购与交付](zh-enterprise-procurement)
 
 </details>
 
@@ -169,7 +174,7 @@
 <summary>Other pages</summary>
 
 - [组件：知识检索器](zh-plugin-dev-components-knowledge-retriever)
-- [咨询方式](zh-tob-contact)
+- [企业支持与采购咨询](zh-tob-contact)
 - [规模使用和商用指南](zh-tob-index)
 - [消息平台稳定性](zh-tob-platform)
 - [AI 内容合规性](zh-tob-provider)
@@ -256,6 +261,11 @@
 - **Using Plugins**
   - [LangBot Plugins](en-plugin-plugin-intro)
   - [System Compatibility](en-plugin-compatibility)
+- **Enterprise support**
+  - [Enterprise Support](en-enterprise-overview)
+  - [Service scope and response policy](en-enterprise-service-scope)
+  - [Submit a support ticket](en-enterprise-submit-ticket)
+  - [Procurement and delivery](en-enterprise-procurement)
 
 </details>
 
@@ -417,6 +427,11 @@
 - **プラグインの利用**
   - [LangBotプラグイン](ja-plugin-plugin-intro)
   - [システム互換性](ja-plugin-compatibility)
+- **企業サポート**
+  - [企業サポート購読](ja-enterprise-overview)
+  - [サービス範囲と応答方針](ja-enterprise-service-scope)
+  - [サポートチケットの送信](ja-enterprise-submit-ticket)
+  - [調達と提供物](ja-enterprise-procurement)
 
 </details>
 
