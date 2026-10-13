@@ -144,6 +144,10 @@
   - [LangBot 文章](zh-articles-index)
 - **产品动态**
   - [LangBot Cloud 新版上线：多用户 Workspace 也来到开源版](zh-articles-langbot-cloud-multi-user-workspaces)
+- **在线体验**
+  - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
+  - [Telegram：体验 LangBot 沙箱 Agent](zh-articles-langbot-telegram-sandbox-agent)
+  - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
 - **技术解析**
   - [LangBot v4.10.0：Agent 沙箱与技能——让 Agent 真正像开发者一样工作](zh-articles-langbot-v4100-sandbox-skills)
   - [LangBot v4.9.0：知识库全面插件化——RAG 引擎、解析器与无边界知识架构](zh-articles-langbot-v490-rag-plugin-architecture)
