@@ -118,6 +118,7 @@
 - **插件 SDK API**
   - [上下文 API](zh-plugin-dev-apis-agent-run)
   - [LangBot API](zh-plugin-dev-apis-common)
+  - [LLM 请求配置](zh-plugin-dev-apis-llm-requests)
   - [平台 API](zh-plugin-dev-apis-platform)
   - [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
   - [消息平台实体](zh-plugin-dev-apis-messages)
@@ -298,6 +299,7 @@
 - **Plugin SDK API**
   - [Context APIs](en-plugin-dev-apis-agent-run)
   - [LangBot API](en-plugin-dev-apis-common)
+  - [LLM request configuration](en-plugin-dev-apis-llm-requests)
   - [Platform APIs](en-plugin-dev-apis-platform)
   - [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
   - [Message Platform Entities](en-plugin-dev-apis-messages)
@@ -464,6 +466,7 @@
 - **プラグイン SDK API**
   - [コンテキスト API](ja-plugin-dev-apis-agent-run)
   - [LangBot API](ja-plugin-dev-apis-common)
+  - [LLM リクエスト設定](ja-plugin-dev-apis-llm-requests)
   - [プラットフォーム API](ja-plugin-dev-apis-platform)
   - [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
   - [メッセージプラットフォームエンティティ](ja-plugin-dev-apis-messages)
