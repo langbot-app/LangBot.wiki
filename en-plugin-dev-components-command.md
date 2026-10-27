@@ -2,7 +2,7 @@
 
 Command components are triggered by user command messages starting with `!` (or other configured prefixes). Here's an example of triggering the `!help` command:
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/command_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/command_use.png" />
 
 ## Adding Command Components
 
@@ -135,7 +135,7 @@ In subcommand functions, you can read command parameters through the `context` v
 
 The effect of the above command is shown in the image:
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/info_command_demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/info_command_demo.png" />
 
 ### Command Context
 

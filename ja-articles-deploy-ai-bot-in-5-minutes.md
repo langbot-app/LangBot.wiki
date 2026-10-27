@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/deploy-ai-bot.png)
+![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/deploy-ai-bot.png)
 
 What if you could have GPT-5, Claude, DeepSeek, and Gemini all answering questions in your Discord server, Telegram group, and WeChat — at the same time?
 
@@ -38,7 +38,7 @@ Deploy a single LangBot instance and connect it to:
 
 Each platform gets its own adapter — you just fill in your bot token in the WebUI and you're live.
 
-![LangBot Bot Management Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/13-bot-page.png)
+![LangBot Bot Management Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/13-bot-page.png)
 
 ### 20+ LLM Models, Zero Lock-in
 
@@ -53,7 +53,7 @@ Through **LangBot Space**, you get instant access to 20 cloud models out of the 
 
 Or add your own providers — OpenAI-compatible endpoints, Ollama for local models, any provider you want.
 
-![Model Selection](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/08-model-select.png)
+![Model Selection](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/08-model-select.png)
 
 ### Built-in Agent with Tool Calling
 
@@ -64,7 +64,7 @@ LangBot's Local Agent isn't just a chat wrapper — it's a full agent runtime:
 - **MCP (Model Context Protocol)** support for connecting to 100+ pre-built tools
 - **Knowledge base (RAG)** with built-in vector search
 
-![Pipeline AI Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/06-pipeline-ai.png)
+![Pipeline AI Configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/06-pipeline-ai.png)
 
 ### Plugin Marketplace
 
@@ -76,7 +76,7 @@ LangBot's Local Agent isn't just a chat wrapper — it's a full agent runtime:
 - **ScheNotify** — Schedule reminders with natural language
 - **Google Search**, **Tavily Search**, **RAGFlow Retriever**, and more
 
-![LangBot Space Plugin Market](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/14-space-market.png)
+![LangBot Space Plugin Market](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/14-space-market.png)
 
 ## Deploy in 5 Minutes — For Real
 
@@ -98,7 +98,7 @@ Open the WebUI and click **"Initialize with Space"**. This connects your instanc
 - One-click plugin installation
 - Managed API keys
 
-![Initialize with Space](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/01-init-page.png)
+![Initialize with Space](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/01-init-page.png)
 
 ### Step 3: Configure Your Pipeline
 
@@ -108,7 +108,7 @@ Go to **Pipelines** and edit the default `ChatPipeline`:
 2. Customize the system prompt
 3. Optionally attach a knowledge base or enable tools
 
-![Pipelines Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/05-pipelines.png)
+![Pipelines Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/05-pipelines.png)
 
 ### Step 4: Connect a Platform
 
@@ -120,17 +120,17 @@ Done. Your bot is live.
 
 Use the built-in **Debug Chat** to test your pipeline before going live:
 
-![Debug Chat](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/07-debug-chat.png)
+![Debug Chat](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/07-debug-chat.png)
 
 ## Real Conversations, Real Value
 
 Here's what it looks like when LangBot is running in a QQ group — users asking technical questions and getting instant, accurate answers:
 
-![Group Chat Demo](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/10-group-chat.png)
+![Group Chat Demo](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/10-group-chat.png)
 
 And in private chat:
 
-![Private Chat Demo](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/article-mcp/11-private-chat.png)
+![Private Chat Demo](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/article-mcp/11-private-chat.png)
 
 ## Architecture That Scales
 

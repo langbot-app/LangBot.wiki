@@ -6,7 +6,7 @@ LangBot 支持多种消息平台，每个消息平台的`消息实体`格式均�
 
 消息平台的`消息`不同于用于 AI 交互的消息，消息平台的消息以`消息链`的形式描述，QQ 上展示的每一个独立的消息就是一条消息链，消息链中可以包含`文字`、`图片`、`@组件`等多种`消息链组件`，例如：
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
 
 这就是一个消息链，包含 一个 Plain 组件（Hello World）和 一个 Image 组件（乌萨奇）
 

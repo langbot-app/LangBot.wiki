@@ -9,7 +9,7 @@ LangBot currently supports two application types for WeKnora: `Knowledge Base Q&
 
 Please deploy the WeKnora service and complete knowledge base creation and document upload according to the [WeKnora Official Documentation](https://github.com/Tencent/WeKnora).
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
 
 After deployment, access the WeKnora WebUI (default `http://localhost:80`), navigate to `Settings` -> `API Keys` page, click `Generate API Key` and copy it for safekeeping.
 
@@ -20,7 +20,7 @@ After deployment, access the WeKnora WebUI (default `http://localhost:80`), navi
 
 After clicking, you can obtain the basic URL and key information.
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
 
 > [!NOTE]
 > **Deployment Tips**
@@ -29,11 +29,11 @@ After clicking, you can obtain the basic URL and key information.
 
 ## Obtaining WeKnora Agent Information
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
 
 On the 'Agents' page, click on the Agent you want to select to enter its details page. In `Agent Configuration`, you can view the `Agent ID` (formatted as `builtin-smart-reasoning`), and in `Tool List`, you can view the tool names (such as `web-search`, `file-search`, etc.) that the Agent can call. These information will be needed when configuring LangBot.
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
 
 At this point, you have prepared the necessary information to connect to the WeKnora API. Next, please follow the steps below to complete the configuration in LangBot.
 
@@ -41,7 +41,7 @@ At this point, you have prepared the necessary information to connect to the WeK
 
 Open the LangBot WebUI page, add a new pipeline or switch to the `AI Capabilities` configuration page in an existing pipeline.
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
 
 1. Select `WeKnora API` in `Runner`.
 2. In the runner configuration items, fill in:

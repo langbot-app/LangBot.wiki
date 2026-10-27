@@ -4,7 +4,7 @@ This article is synchronized from the LangBot Blog. [Read the canonical version]
 
 Published 2026-08-25 · Author: LangBot Team
 
-![LangBot multi-user Workspace dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
+![LangBot multi-user Workspace dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/cloud-multi-user/oss-dashboard.png)
 
 The new [LangBot Cloud](https://cloud.langbot.app) is live. This release tackles a practical question: when a team uses LangBot together, who can access which resources?
 
@@ -18,7 +18,7 @@ The model layer is provider-neutral. LangBot connects to OpenAI, Anthropic Claud
 
 A team can therefore run AI assistants on several messaging platforms from one place and choose a hosted model, a local model, or an existing agent workflow for each use case.
 
-![The new LangBot Cloud sign-in page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-login.png)
+![The new LangBot Cloud sign-in page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/cloud-multi-user/cloud-login.png)
 
 ## Cloud: start in your own Workspace
 
@@ -32,7 +32,7 @@ Cloud continues to provide the hosting, updates, and runtime environment. It is 
 
 An Owner, or another role with member-management permission, can send a one-time invitation. The recipient accepts it with their own account and enters the Workspace with the assigned role.
 
-![LangBot Cloud invitation page with the Workspace name anonymized](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
+![LangBot Cloud invitation page with the Workspace name anonymized](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/cloud-multi-user/cloud-invitation.png)
 
 That is a better long-term setup than sharing one administrator password: each person has an identity, and access can match the work they actually do.
 

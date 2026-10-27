@@ -4,7 +4,7 @@ LangBotは、大規模言語モデルツール、コマンド、メッセージ�
 
 プラグインは Plugin Runtime により統一して管理されます。多くのプラグインは専用ランタイムを使用し、正確な artifact の有効な署名が確認されたリリースのみ、LangBot Cloud で[ワークスペース間の共有資格](ja-plugin-certified-plugins)を得られます。レビューだけでは認証になりません。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/plugin_system_arch.png" />
 
 ## プラグイン構造
 
@@ -22,17 +22,17 @@ LangBotは、大規模言語モデルツール、コマンド、メッセージ�
 現在、プラグインパッケージのアップロードとプラグインマーケットプレイスからのプラグインのインストールをサポートしています。
 LangBotのプラグイン管理ページで、右上隅をクリックしてインストール方法を選択します。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_method.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/install_method.png" />
 
 `Upload Local`をクリックして、他の人が共有した`.lbpkg`ファイルまたはマーケットプレイスからダウンロードしたファイルを選択してプラグインをインストールします。
 
 または、プラグインマーケットプレイスタブをクリックし、プラグインを選択してインストールをクリックします。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_from_marketplace.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/install_from_marketplace.png" />
 
 プラグインをインストールした後、パイプライン設定ページでプラグインを選択する必要があります。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/pipeline_extensions.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/pipeline_extensions.png" />
 
 ## プラグイン管理
 
@@ -40,13 +40,13 @@ LangBotのプラグイン管理ページで、右上隅をクリックしてイ�
 
 一部のプラグインでは、特定の設定項目を入力する必要がある場合があります(プラグインREADMEの指示を参照)。プラグインカードをクリックしてプラグイン詳細ページに入り、プロンプトに従って必要な情報を取得して入力します。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/plugin_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/plugin_config.png" />
 
 ### プラグインの更新
 
 プラグインマーケットプレイスからインストールされたプラグインのみを更新できます。
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/update_plugin.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/update_plugin.png" />
 
 ## プラグインマーケットプレイス
 

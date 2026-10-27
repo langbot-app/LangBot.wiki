@@ -8,18 +8,18 @@
 
 在 LangBot 的 **机器人 → 创建机器人** 中填写名称，选择 **Slack**，提交后进入配置页。选择接入方式，然后点击 **Slack 快速配置 → 开始**：
 
-![创建机器人并选择 Slack 适配器](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-create-bot.jpg)
+![创建机器人并选择 Slack 适配器](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-create-bot.jpg)
 
 - **长连接（Socket Mode，推荐）**：LangBot 主动连接 Slack，无需公网事件 Webhook，适合本地或内网部署。
 - **Webhook**：Slack 向 LangBot 推送事件，需要可从公网访问的 HTTPS 地址。
 
-![选择长连接并打开 Slack 快速配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
+![选择长连接并打开 Slack 快速配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
 
 ### 2. 获取 App Configuration Tokens
 
 打开 [Slack 应用页面](https://api.slack.com/apps)，找到 **Your App Configuration Tokens**，点击 **Generate Token**，选择目标工作区。分别复制 **Access Token** 和 **Refresh Token**；已有令牌时，可以直接使用对应的复制按钮。
 
-![Slack 配置令牌入口与复制按钮](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
+![Slack 配置令牌入口与复制按钮](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
 
 这两个令牌用于创建和配置应用，**不是机器人运行时使用的 Bot Token 或 App-Level Token**。在助手中分别填入对应字段，并确认应用名称。
 
@@ -27,7 +27,7 @@
 
 长连接模式下，确认 **OAuth 授权返回地址**。它用于授权完成后让浏览器返回 LangBot，支持 HTTPS 或 `http://localhost`，末尾为 `/api/v1/platform/adapters/slack/setup/callback`。只需你的浏览器能访问这个地址；它不是接收消息的 Webhook。远程部署时，不要填写浏览器所在电脑无法访问的服务器内部地址。
 
-![长连接快速配置表单](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
+![长连接快速配置表单](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
 
 Webhook 模式下，助手显示的是 **Webhook 回调地址**。确认域名、HTTPS 和反向代理均可用，保留 `/bots/<机器人 UUID>` 后缀。LangBot 会从该地址生成 OAuth 返回地址，并自动完成 Slack 的事件地址验证。
 
@@ -37,7 +37,7 @@ Webhook 模式下，助手显示的是 **Webhook 回调地址**。确认域名�
 
 点击 **前往 Slack 授权**，核对应用名称、工作区和权限，然后点击 **Allow**。工作区策略可能要求管理员批准。完成后返回原来的 LangBot 配置助手。
 
-![Slack 安装授权页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
+![Slack 安装授权页面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
 
 ### 5. 长连接模式：补充 App-Level Token
 
@@ -47,7 +47,7 @@ Webhook 模式可跳过本步。长连接模式中，点击助手的 **打开应
 2. 点击 **Add Scope**，选择 **connections:write**。
 3. 点击 **Generate**，复制生成的 `xapp-` 令牌，填回助手的 **App-Level Token**。
 
-![为 App-Level Token 添加 connections:write 权限](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
+![为 App-Level Token 添加 connections:write 权限](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
 
 不需要开启 **Token rotation**。这里必须使用刚创建的同一个 Slack 应用的令牌，不能填入第 2 步的 Access Token 或 Refresh Token。
 
@@ -55,17 +55,17 @@ Webhook 模式可跳过本步。长连接模式中，点击助手的 **打开应
 
 助手显示 **授权完成** 后，点击 **填入适配器配置**。长连接模式需先填入 App-Level Token，此按钮才可用。Bot Token 等适配器凭据会自动回填。
 
-![授权完成并回填适配器配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-authorized.jpg)
+![授权完成并回填适配器配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-authorized.jpg)
 
 在 **事件路由 → 添加行为 → 回复收到的消息** 中，为 `message.received` 选择已配置好的流水线或 Agent，并保持该路由启用。最后点击页面右上角 **保存并启用**。
 
-![配置收到消息的路由并保存启用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-routing.jpg)
+![配置收到消息的路由并保存启用](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-routing.jpg)
 
 ### 7. 验证对话
 
 在 Slack 中打开应用的 **Messages** 页面，发送一条私聊消息。也可以将机器人加入频道后 @ 它。收到回复即表示接入成功。
 
-![Slack 机器人成功回复消息](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-conversation.png)
+![Slack 机器人成功回复消息](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-conversation.png)
 
 > [!NOTE]
 > 配置令牌仅在短期配置会话中使用，不作为机器人运行凭据保存。会话有效期为 15 分钟；取消助手不会删除已创建的 Slack 应用。重新开始可能创建另一个应用，请勿因为授权返回页显示异常就反复创建，先检查原助手是否已显示“授权完成”。
@@ -110,7 +110,7 @@ Webhook 模式可跳过本步。长连接模式中，点击助手的 **打开应
 
 前往 [Slack的App平台](https://api.slack.com/apps)。
 
-![Slack平台](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack平台](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_01.jpg)
 
 点击右上角的 `Create New App` ，选择从 `from a manifest` ， 选择要部署机器人的工作区，选择下一步，
 选择创建机器人。
@@ -119,9 +119,9 @@ Webhook 模式可跳过本步。长连接模式中，点击助手的 **打开应
 
 进入左侧 `OAuth & Permissions` ，往下拉到 `Scopes`，添加如下机器人权限：
 
-![机器人权限1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![机器人权限1](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![机器人权限2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![机器人权限2](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_03.jpg)
 
 添加上述权限之后，点击 `Install to your workspace`，记录下开头为 `xoxb-xxxxx`的token。<br>
 
@@ -135,11 +135,11 @@ Webhook 模式可跳过本步。长连接模式中，点击助手的 **打开应
 
 进入左侧 `Event Subscriptions` ，打开开关，点击 `Subscribe to bot events`，
 将如下权限添加进去:
-![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![事件权限](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_04.jpg)
 
 上述操作都完成之后，打开 LangBot Webui 配置页面，添加一个新的机器人
 
-![事件权限](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![事件权限](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ### 启动机器人
 
@@ -154,4 +154,4 @@ Slack 配置项在填写完成后，**启动 LangBot**。
 
 ### 效果图
 
-![效果图](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![效果图](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_05.jpg)

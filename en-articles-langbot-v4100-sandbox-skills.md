@@ -4,7 +4,7 @@ This article is synchronized from the LangBot Blog. [Read the canonical version]
 
 Published 2026-06-04 · Author: LangBot Team
 
-![LangBot v4.10.0 Agentic Sandbox & Skills](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/sandbox-skills.png)
+![LangBot v4.10.0 Agentic Sandbox & Skills](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/sandbox-skills.png)
 
 LangBot v4.10.0 is our biggest Agent update yet. It ships two features that point in the same direction — **letting the built-in Agent work like a real developer**:
 
@@ -32,7 +32,7 @@ v4.10.0 introduces the new **Box Runtime**. It gives the Agent an isolated sandb
 
 With this toolkit, the Agent can work like a developer: run a script, save the output to a file, read it back to analyze, and post-process the result. All of it happens inside an isolated environment that never touches the host.
 
-![LangBot sandbox in action](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/sandbox.png)
+![LangBot sandbox in action](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/sandbox.png)
 
 ### Pluggable backends
 
@@ -44,7 +44,7 @@ The sandbox's execution backend is **pluggable**, and LangBot selects one automa
 
 You don't have to pick manually — `box.enabled` is the master switch. Once on, LangBot probes for the most suitable backend and degrades gracefully if probing fails.
 
-![Sandbox native tools](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/sandbox-tools.png)
+![Sandbox native tools](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/sandbox-tools.png)
 
 ### It also hosts MCP Servers
 
@@ -69,7 +69,7 @@ A Skill is an **on-demand instruction pack** containing:
 
 By default the Agent only sees a **list of available skills** (name + summary), which costs almost nothing in context. When it decides a task needs a particular skill, it pulls the full content just in time via the `activate` action.
 
-![LangBot Skills system](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/skills.png)
+![LangBot Skills system](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/skills.png)
 
 The benefits are clear:
 

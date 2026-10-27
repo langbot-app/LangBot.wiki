@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![LangBot v4.9.0 RAG Plugin Architecture](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/rag-plugin.png)
+![LangBot v4.9.0 RAG Plugin Architecture](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/rag-plugin.png)
 
 LangBot v4.9.0, codenamed **"Knowledge Without Borders,"** does exactly what the name says: **the entire knowledge base capability has been refactored from a built-in implementation to a plugin-driven architecture.**
 
@@ -46,7 +46,7 @@ This is the headline addition. `KnowledgeEngine` replaces the old `KnowledgeRetr
 
 A KnowledgeEngine plugin has full control over indexing and retrieval strategies — not just retrieval.
 
-![Knowledge Engine plugins in the Marketplace](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b9a33a8551a7-8dd37939-4f10-4046-bd84-cce798005cd4.png)
+![Knowledge Engine plugins in the Marketplace](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b9a33a8551a7-8dd37939-4f10-4046-bd84-cce798005cd4.png)
 
 ### 3. Parser Component
 
@@ -54,7 +54,7 @@ Document parsing has been extracted into its own plugin component type. A Parser
 
 **The data flow:**
 
-![Data flow: Parser → KnowledgeEngine](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/rag-plugin/data-flow.png)
+![Data flow: Parser → KnowledgeEngine](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/rag-plugin/data-flow.png)
 
 If a RAG engine declares `DOC_PARSING` capability, it can handle parsing internally and skip the external Parser.
 
@@ -82,7 +82,7 @@ lbp comp KnowledgeEngine
 
 This generates the directory structure:
 
-![Plugin directory structure](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/rag-plugin/dir-structure.png)
+![Plugin directory structure](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/rag-plugin/dir-structure.png)
 
 ### Define Configuration Schemas
 

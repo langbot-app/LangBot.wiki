@@ -2,7 +2,7 @@
 
 Commandコンポーネントは、`!`(または他の設定されたプレフィックス)で始まるユーザーコマンドメッセージによってトリガーされます。`!help`コマンドをトリガーする例を次に示します:
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/command_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/command_use.png" />
 
 ## Commandコンポーネントの追加
 
@@ -135,7 +135,7 @@ class Info(Command):
 
 上記のコマンドの効果は画像に示されています:
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/info_command_demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/info_command_demo.png" />
 
 ### コマンドコンテキスト
 

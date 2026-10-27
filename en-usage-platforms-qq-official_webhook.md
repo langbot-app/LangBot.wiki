@@ -11,7 +11,7 @@ This article only provides the deployment of test bots. For the official launch 
 
 Go to the [QQ Open Platform](https://q.qq.com/#/), find `Application Management` at the bottom, click Create Bot, fill in the basic information, and then enter the bot page, as shown:
 
-![Bot Main Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial1.png)
+![Bot Main Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial1.png)
 
 The `Release Process` in the `Home` option is the step to launch the bot. Since you are deploying a test version bot, you only need to complete the `Information` and `Sandbox Configuration` sections.<br>
 
@@ -27,7 +27,7 @@ If you want to deploy in a QQ channel, follow the requirements under `Channel ID
 
 Click on `Development Management`.
 
-![Development Management Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial2.png)
+![Development Management Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial2.png)
 
 Record the `AppID`, `Token`, and `AppSecret`, and add the IP address of the server where LangBot is located to the IP whitelist.
 
@@ -39,7 +39,7 @@ Click on Bots, then click Add
 
 Select `QQ Official API` for `Platform/Adapter Selection`
 
-![QQ Official Bot Integration with LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial3.png)
+![QQ Official Bot Integration with LangBot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial3.png)
 
 ## Configure Callback Address
 
@@ -67,7 +67,7 @@ Click on `Callback Configuration` in the bot management portal, check all events
 Go to the LangBot configuration page, enable and select the corresponding QQ bot, copy the Webhook callback address from the corresponding bot configuration page, replace the IP address and port with the domain name configured in Caddy, and enter it in the request address.
 
 As shown in the image:
-![Caddy Documentation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial4.png)
+![Caddy Documentation](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial4.png)
 
 For example, if the domain is `testlb.com`, then enter `testlb.com/bots/xxxxxx-xxxxxx` in the request address, and click to confirm the configuration. If the callback address is saved successfully, it means the deployment is successful. If you see `Verification Failed`, please carefully check if the above configuration items are filled in correctly.
 

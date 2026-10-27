@@ -2,7 +2,7 @@
 
 机器人用于从消息平台接收消息事件并调用流水线处理消息。
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/arch.png)
 
 | 平台 | 状态 | 备注  |教程 |
 | ------ | ---- | ---- | ---- |

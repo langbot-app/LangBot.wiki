@@ -6,7 +6,7 @@
 
 ## 効果のデモンストレーション
 
-![効果のデモンストレーション](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
+![効果のデモンストレーション](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
 
 ## 企業微信カスタマーサービスをデプロイする
 
@@ -14,11 +14,11 @@
 
 [企業微信カスタマーサービス管理画面](https://kf.weixin.qq.com/kf)を開き、ログイン後、「企業情報」をクリックし、「企業ID」を取得します。
 
-![ホーム画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
+![ホーム画面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
 
 企業IDを保存したら、「開発構成」をクリックし、「開始使用」をクリックして、Token と EncodingAESKey をランダムに生成します。この3つの項目を LangBot 設定ページに入力します。Secret は適当に填写如下图所示：
 
-![connect](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
+![connect](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
 
 LangBot 設定ページの提交をクリックして 로봇を有効化し、Webhook コールバックアドレスをコピーし、企業微信カスタマーサービス管理画面の URL に入力します（自分の IP またはドメインに変更することを忘れないでください）。保存をクリックし、成功すれば正常に接続できることを意味します。
 
@@ -34,11 +34,11 @@ LangBot 設定ページの提交をクリックして 로봇を有効化し、We
 1. [WeChat カスタマーサービス管理画面](https://kf.weixin.qq.com/kf)に戻り、`客服帐号`（カスタマーサービスアカウント）から、LangBot に接続するアカウントを作成または選択します。
 2. アカウントの接続ページを開き、`在微信外App/网页中接入`（WeChat 外のアプリ・Web ページに接続）までスクロールして、`去接入` をクリックします。
 
-![WeChat 外のアプリ・Web ページへの接続入口](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
+![WeChat 外のアプリ・Web ページへの接続入口](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
 
 3. 接続ページ上部の対象アカウントで、`复制链接` をクリックすると問い合わせリンクをコピーでき、`生成二维码` をクリックすると QR コードを表示できます。
 
-![問い合わせリンクのコピーと QR コードの生成](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
+![問い合わせリンクのコピーと QR コードの生成](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
 
 > [!NOTE]
 > スクリーンショットのリンクは例です。自分のアカウントで生成したリンクまたは QR コードを使用してください。Webhook コールバック URL は LangBot へのイベント通知用で、問い合わせリンクと QR コードはユーザーが会話を開始するためのものです。

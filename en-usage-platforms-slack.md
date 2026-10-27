@@ -8,18 +8,18 @@ Use **Quick Slack setup** to create your app. LangBot configures bot scopes, mes
 
 In LangBot, open **Bots → Create bot**, enter a name, select **Slack**, and submit. On the configuration page, choose a connection mode and select **Quick Slack setup → Start**:
 
-![Create a bot and select the Slack adapter](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-create-bot.jpg)
+![Create a bot and select the Slack adapter](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-create-bot.jpg)
 
 - **Socket Mode (recommended)**: LangBot connects to Slack. No public event webhook is required, making this suitable for local or private-network deployments.
 - **Webhook**: Slack sends events to LangBot through a publicly reachable HTTPS endpoint.
 
-![Select Socket Mode and open Quick Slack setup](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
+![Select Socket Mode and open Quick Slack setup](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
 
 ### 2. Get App Configuration Tokens
 
 Open the [Slack apps page](https://api.slack.com/apps). Under **Your App Configuration Tokens**, select **Generate Token** and choose the target workspace. Copy both the **Access Token** and **Refresh Token**. If tokens already exist, use their copy buttons.
 
-![Slack configuration token section and copy buttons](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
+![Slack configuration token section and copy buttons](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
 
 These tokens create and configure apps. **They are not the runtime Bot Token or App-Level Token.** Paste each into its matching field in the assistant and confirm the app name.
 
@@ -27,7 +27,7 @@ These tokens create and configure apps. **They are not the runtime Bot Token or 
 
 For Socket Mode, check the **OAuth return URL**. It returns your browser to LangBot after authorization, accepts HTTPS or `http://localhost`, and ends in `/api/v1/platform/adapters/slack/setup/callback`. Only your browser needs to reach it; this is not an event webhook. For remote deployments, do not use a server-internal address that your browser cannot reach.
 
-![Socket Mode quick setup form](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
+![Socket Mode quick setup form](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
 
 For Webhook, the assistant shows a **Webhook URL** instead. Verify the public domain, HTTPS and reverse proxy, and preserve the `/bots/<bot UUID>` suffix. LangBot derives the OAuth return URL from it and completes Slack's event URL verification automatically.
 
@@ -37,7 +37,7 @@ Select **Create and configure**, then wait for **Authorize in Slack**.
 
 Select **Authorize in Slack**, review the app name, workspace and permissions, and select **Allow**. Workspace policy may require administrator approval. Return to the original LangBot assistant afterward.
 
-![Slack installation authorization page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
+![Slack installation authorization page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
 
 ### 5. Socket Mode: add an App-Level Token
 
@@ -47,7 +47,7 @@ Skip this step for Webhook. For Socket Mode, use **Open app settings** in the as
 2. Select **Add Scope**, then **connections:write**.
 3. Select **Generate**, copy the resulting `xapp-` token, and paste it into **App-Level Token** in the assistant.
 
-![Add connections:write to the App-Level Token](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
+![Add connections:write to the App-Level Token](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
 
 Leave **Token rotation** disabled. The token must belong to the same Slack app you just created. Do not use the Access Token or Refresh Token from step 2 here.
 
@@ -55,17 +55,17 @@ Leave **Token rotation** disabled. The token must belong to the same Slack app y
 
 When the assistant reports successful authorization, select **Fill adapter configuration**. In Socket Mode, this button becomes available after you enter the App-Level Token. The assistant fills the Bot Token and other adapter credentials automatically.
 
-![Authorization completed and adapter configuration ready to fill](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-authorized.jpg)
+![Authorization completed and adapter configuration ready to fill](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-authorized.jpg)
 
 Under **Event routing → Add action → Reply to received messages**, select a configured pipeline or Agent for `message.received` and keep the route enabled. Finally, select **Save and enable** at the top right.
 
-![Configure the message route and save the bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-routing.jpg)
+![Configure the message route and save the bot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-routing.jpg)
 
 ### 7. Test a conversation
 
 Open the app's **Messages** tab in Slack and send a direct message. You can also invite the bot to a channel and mention it. A reply confirms the integration works.
 
-![A successful Slack bot conversation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-conversation.png)
+![A successful Slack bot conversation](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-conversation.png)
 
 > [!NOTE]
 > Configuration tokens are used only during the temporary setup session, not saved as runtime credentials. Sessions last 15 minutes. Cancelling does not delete an app already created in Slack, and starting again may create another app. If the return page shows an error, check whether the original assistant already reports successful authorization before restarting.
@@ -110,7 +110,7 @@ The manual Webhook instructions follow. For manual Socket Mode setup, enable Soc
 
 Go to the [Slack App Platform](https://api.slack.com/apps).
 
-![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack Platform](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_01.jpg)
 
 Click `Create New App` in the top right corner, select `from a manifest`, select the workspace where you want to deploy the bot, select next, and choose to create the bot.
 
@@ -118,9 +118,9 @@ Enter the `Basic Information` option on the left, record the `signing_secret`.
 
 Enter `OAuth & Permissions` on the left, scroll down to `Scopes`, add the following bot permissions:
 
-![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_03.jpg)
 
 After adding the above permissions, click `Install to your workspace`, record the token starting with `xoxb-xxxxx`.<br>
 
@@ -134,11 +134,11 @@ Enter the `App Home` tab on the left, scroll to the bottom where you'll find `Me
 
 Enter `Event Subscriptions` on the left, turn on the switch, click `Subscribe to bot events`,
 add the following permissions:
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_04.jpg)
 
 After completing all the above operations, open the LangBot Webui configuration page, add a new bot
 
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ### Start Bot
 
@@ -153,4 +153,4 @@ Otherwise, check if the above configuration items are filled in correctly.
 
 ### Effect Demonstration
 
-![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_05.jpg)

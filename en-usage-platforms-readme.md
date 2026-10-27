@@ -2,7 +2,7 @@
 
 Bots are used to receive message events from messaging platforms and call pipelines to process messages.
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/arch.png)
 
 | Platform | Status | Notes | Tutorial |
 | ------ | ---- | ---- | ---- |

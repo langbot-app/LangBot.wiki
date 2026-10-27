@@ -10,10 +10,10 @@
 
 在胜算云顶部进入`大厂模型Router`，即可查看可用的模型列表，并复制模型名称。
 
-<img src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/shengsuanyun-integration/llm-models.png" alt="胜算云模型列表" />
+<img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/shengsuanyun-integration/llm-models.png" alt="胜算云模型列表" />
 
 前往 LangBot 模型管理页，添加模型（选择胜算云提供商，填入模型名称和 API Key）：
 
-<img src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/shengsuanyun-integration/add-llm-model.png" alt="添加模型" />
+<img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/shengsuanyun-integration/add-llm-model.png" alt="添加模型" />
 
 现在即可在流水线中选择使用该模型。

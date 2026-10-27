@@ -6,7 +6,7 @@
 
 打开 LangBot WebUI，进入**机器人 > 创建机器人**，填写机器人名称，平台/适配器选择 `页面机器人`。
 
-![创建页面机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_01.png)
+![创建页面机器人](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/web_page/webpage_01.png)
 
 ## 配置项
 
@@ -22,7 +22,7 @@
 
 创建并保存后，在机器人配置页面的**嵌入代码**区域会自动生成一段 `<script>` 标签。
 
-![嵌入代码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/web_page/webpage_02.png)
+![嵌入代码](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/web_page/webpage_02.png)
 
 复制此代码并粘贴到你的网站 HTML 中（通常放在 `</body>` 前），保存后页面右下角将出现聊天气泡，访客即可与机器人对话。
 

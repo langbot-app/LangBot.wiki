@@ -2,7 +2,7 @@
 
 ## Architecture
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/plugin_system_arch.png" />
 
 In version 4.0, we introduced a high-security, high-flexibility production-grade plugin system and provided developers with rich APIs and easy-to-use supporting tools.
 

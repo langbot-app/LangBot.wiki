@@ -4,7 +4,7 @@
 
 发布于 2025-12-05 · 作者：LangBot Team
 
-![用 Langflow 拖拽式工作流构建多平台 AI 机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/langflow.png)
+![用 Langflow 拖拽式工作流构建多平台 AI 机器人](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/langflow.png)
 
 用可视化工作流驱动 QQ、微信、Telegram、Discord 等平台的聊天机器人，无需编写代码。
 
@@ -35,11 +35,11 @@ uvx langbot
 
 首次运行会自动初始化并打开浏览器访问 http://127.0.0.1:5300。
 
-![LangBot Initial Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/0c8aa2c940ab-01-langbot-initial-page.png)
+![LangBot Initial Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/0c8aa2c940ab-01-langbot-initial-page.png)
 
 注册后登录进入控制台：
 
-![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b93d97b5b830-04-langbot-dashboard.png)
+![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b93d97b5b830-04-langbot-dashboard.png)
 
 ## 第二步：部署 Langflow
 
@@ -51,13 +51,13 @@ docker run -d --name langflow -p 7860:7860 langflowai/langflow:latest
 
 访问 http://localhost:7860 进入 Langflow：
 
-![Langflow Welcome Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/7e7ebfc3ba58-01-langflow-welcome.png)
+![Langflow Welcome Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/7e7ebfc3ba58-01-langflow-welcome.png)
 
 ## 第三步：创建 Langflow 工作流
 
 在 Langflow 中选择 "Basic Prompting" 模板快速开始：
 
-![Langflow Template Selection](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b304cebf8ce9-02-langflow-template-selection.png)
+![Langflow Template Selection](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b304cebf8ce9-02-langflow-template-selection.png)
 
 这个模板包含四个基础组件：
 - **Chat Input**：接收用户消息
@@ -65,7 +65,7 @@ docker run -d --name langflow -p 7860:7860 langflowai/langflow:latest
 - **Language Model**：调用 LLM 生成回复
 - **Chat Output**：返回结果
 
-![Langflow Workflow Editor](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/6e24402fd4a8-03-langflow-workflow-editor.png)
+![Langflow Workflow Editor](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/6e24402fd4a8-03-langflow-workflow-editor.png)
 
 ### 配置语言模型
 
@@ -75,7 +75,7 @@ docker run -d --name langflow -p 7860:7860 langflowai/langflow:latest
 2. **Model Name**：选择 gpt-4o-mini 或 deepseek-chat
 3. **OpenAI API Key**：填入你的 API Key
 
-![Langflow OpenAI API Key Configured](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/bcd91ef5e4b3-14-langflow-openai-api-key-configured.png)
+![Langflow OpenAI API Key Configured](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/bcd91ef5e4b3-14-langflow-openai-api-key-configured.png)
 
 > 提示：你可以使用 OpenAI 兼容的 API 服务，比如 SiliconFlow 或 New API，只需修改 Base URL 即可。
 
@@ -87,15 +87,15 @@ docker run -d --name langflow -p 7860:7860 langflowai/langflow:latest
 
 在 Langflow 右上角：Settings → API Keys，进入 API Keys 页面：
 
-![Langflow API Keys Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/21fc47358066-05-langflow-api-keys-page.png)
+![Langflow API Keys Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/21fc47358066-05-langflow-api-keys-page.png)
 
 点击 Create New Key：
 
-![Langflow Create API Key Dialog](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/8f04c7b00759-06-langflow-create-api-key-dialog.png)
+![Langflow Create API Key Dialog](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/8f04c7b00759-06-langflow-create-api-key-dialog.png)
 
 生成并保存 API Key：
 
-![Langflow API Key Generated](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/e5a019491ef8-07-langflow-api-key-generated.png)
+![Langflow API Key Generated](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/e5a019491ef8-07-langflow-api-key-generated.png)
 
 格式：`sk-xxxxxxxxxxxxxxxxxxxxxxxx`
 
@@ -115,22 +115,22 @@ http://localhost:7860/flow/{flow-id}
 
 点击 ChatPipeline 进行编辑，在 AI 标签页：
 
-![LangBot Pipeline AI Tab](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3c7d6bc96738-08-langbot-pipeline-ai-tab.png)
+![LangBot Pipeline AI Tab](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3c7d6bc96738-08-langbot-pipeline-ai-tab.png)
 
 配置**运行器**，选择 **Langflow API**：
 
-![LangBot 运行器下拉菜单](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
+![LangBot 运行器下拉菜单](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
 
 填写 Langflow 配置：
 
-![LangBot Langflow Config Form](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/82d5e2ffb9a0-10-langbot-langflow-config-form.png)
+![LangBot Langflow Config Form](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/82d5e2ffb9a0-10-langbot-langflow-config-form.png)
 
 配置项：
 - **Base URL**：`http://localhost:7860`（本地）或 `http://langflow:7860`（Docker 网络）
 - **API Key**：在 Langflow 中生成的 API Key
 - **Flow ID**：之前记录的 Flow ID
 
-![LangBot Langflow Config Filled](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/2fb54ce0f7a2-11-langbot-langflow-config-filled.png)
+![LangBot Langflow Config Filled](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/2fb54ce0f7a2-11-langbot-langflow-config-filled.png)
 
 > Docker 提示：如果两个服务都在容器中运行，确保它们在同一个网络，并使用容器名作为 Base URL。
 
@@ -140,11 +140,11 @@ http://localhost:7860/flow/{flow-id}
 
 在 Pipelines 页面点击 **Debug Chat** 打开调试对话界面：
 
-![LangBot Debug Chat Interface](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b36d6dea3702-12-langbot-debug-chat-interface.png)
+![LangBot Debug Chat Interface](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b36d6dea3702-12-langbot-debug-chat-interface.png)
 
 输入测试消息如 "Hello"，查看 AI 回复：
 
-![LangBot Chat Test Success](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3d7fa393f210-13-langbot-chat-with-response.png)
+![LangBot Chat Test Success](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3d7fa393f210-13-langbot-chat-with-response.png)
 
 ## 工作原理
 

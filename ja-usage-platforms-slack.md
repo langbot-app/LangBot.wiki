@@ -8,18 +8,18 @@
 
 LangBot の **ボット → ボットを作成**で名前を入力し、**Slack** を選んで送信します。設定ページで接続方式を選び、**Slack クイック設定 → 開始**をクリックします。
 
-![ボットを作成して Slack アダプターを選択する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-create-bot.jpg)
+![ボットを作成して Slack アダプターを選択する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-create-bot.jpg)
 
 - **Socket Mode（推奨）**：LangBot から Slack に接続するため、公開イベント Webhook は不要です。ローカル環境やプライベートネットワークに適しています。
 - **Webhook**：Slack がイベントを送信するため、公開 HTTPS エンドポイントが必要です。
 
-![Socket Mode を選びクイック設定を開く](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
+![Socket Mode を選びクイック設定を開く](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-connection-mode.jpg)
 
 ### 2. App Configuration Tokens を取得する
 
 [Slack アプリページ](https://api.slack.com/apps)を開き、**Your App Configuration Tokens → Generate Token** で対象のワークスペースを選択します。**Access Token** と **Refresh Token** をそれぞれコピーしてください。既存のトークンがある場合は、そのコピー用ボタンを使用できます。
 
-![設定トークンの場所とコピーボタン](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
+![設定トークンの場所とコピーボタン](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-configuration-tokens.jpg)
 
 これらはアプリの作成・設定用であり、**実行時に使う Bot Token や App-Level Token とは異なります**。アシスタントの対応する欄に入力し、アプリ名を確認します。
 
@@ -27,7 +27,7 @@ LangBot の **ボット → ボットを作成**で名前を入力し、**Slack*
 
 Socket Mode では **OAuth 戻り先 URL** を確認します。承認後にブラウザーを LangBot に戻す URL で、HTTPS または `http://localhost` を使用でき、末尾は `/api/v1/platform/adapters/slack/setup/callback` です。ブラウザーからアクセスできればよく、イベント Webhook ではありません。リモート環境では、ブラウザーから到達できないサーバー内部のアドレスを指定しないでください。
 
-![Socket Mode のクイック設定フォーム](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
+![Socket Mode のクイック設定フォーム](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-socket-mode.jpg)
 
 Webhook の場合は **Webhook URL** が表示されます。公開ドメイン、HTTPS、リバースプロキシを確認し、末尾の `/bots/<ボット UUID>` を維持してください。この URL から OAuth 戻り先 URL が生成され、Slack のイベント URL 検証も自動で行われます。
 
@@ -37,7 +37,7 @@ Webhook の場合は **Webhook URL** が表示されます。公開ドメイン�
 
 **Slack で承認**を開き、アプリ名、ワークスペース、権限を確認して **Allow** をクリックします。ワークスペースのポリシーによっては管理者の承認が必要です。完了後、元の LangBot アシスタントに戻ります。
 
-![Slack のインストール承認画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
+![Slack のインストール承認画面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-slack-permissions.jpg)
 
 ### 5. Socket Mode：App-Level Token を追加する
 
@@ -47,7 +47,7 @@ Webhook の場合はこの手順をスキップします。Socket Mode ではア
 2. **Add Scope** で **connections:write** を選択します。
 3. **Generate** をクリックし、生成された `xapp-` トークンをコピーして、アシスタントの **App-Level Token** に入力します。
 
-![App-Level Token に connections:write を追加する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
+![App-Level Token に connections:write を追加する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-app-token-scope.jpg)
 
 **Token rotation** は無効のままにしてください。作成した同じ Slack アプリのトークンを使用します。手順 2 の Access Token や Refresh Token をここに入力しないでください。
 
@@ -55,17 +55,17 @@ Webhook の場合はこの手順をスキップします。Socket Mode ではア
 
 承認完了が表示されたら、**アダプター設定に入力**をクリックします。Socket Mode では App-Level Token を入力すると、このボタンが有効になります。Bot Token などの認証情報は自動で反映されます。
 
-![承認完了とアダプター設定への反映](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-authorized.jpg)
+![承認完了とアダプター設定への反映](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-authorized.jpg)
 
 **イベントルーティング → アクションを追加 → 受信メッセージに返信**で、`message.received` に設定済みのパイプラインまたは Agent を指定し、ルートを有効にします。最後に右上の**保存して有効化**をクリックします。
 
-![メッセージのルートを設定して保存する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-routing.jpg)
+![メッセージのルートを設定して保存する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-routing.jpg)
 
 ### 7. 会話を確認する
 
 Slack でアプリの **Messages** タブを開き、DM を送信します。ボットをチャンネルに招待してメンションすることもできます。返信が届けば接続成功です。
 
-![Slack ボットとの会話成功例](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/setup-conversation.png)
+![Slack ボットとの会話成功例](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/setup-conversation.png)
 
 > [!NOTE]
 > 設定トークンは一時的な設定セッションでのみ使用し、実行用の認証情報として保存しません。セッションは 15 分間有効です。キャンセルしても作成済みの Slack アプリは削除されず、再実行すると別のアプリが作成される場合があります。戻り先ページでエラーが出ても、最初に元のアシスタントで承認完了になっていないか確認してください。
@@ -110,7 +110,7 @@ Slack でアプリの **Messages** タブを開き、DM を送信します。ボ
 
 [Slack App Platform](https://api.slack.com/apps)にアクセスします。
 
-![Slack Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_01.jpg)
+![Slack Platform](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_01.jpg)
 
 右上の「Create New App」をクリックし、「from a manifest」を選択し、ボットをデプロイするワークスペースを選択し、next を選択して、ボットを作成します。
 
@@ -118,9 +118,9 @@ Slack でアプリの **Messages** タブを開き、DM を送信します。ボ
 
 左側の「OAuth & Permissions」に入り、「Scopes」までスクロールダウンし、次のボット権限を追加します：
 
-![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_02.jpg)
+![Bot Permissions 1](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_02.jpg)
 
-![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_03.jpg)
+![Bot Permissions 2](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_03.jpg)
 
 上記の権限を追加した後、「Install to your workspace」をクリックし、`xoxb-xxxxx` で始まるトークンを記録します。<br>
 
@@ -134,11 +134,11 @@ Slack でアプリの **Messages** タブを開き、DM を送信します。ボ
 
 左側の「Event Subscriptions」に入り、スイッチをオンにし、「Subscribe to bot events」をクリックし、
 次の権限を追加します：
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_04.jpg)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_04.jpg)
 
 上記のすべての操作を完了した後、LangBot Webui 設定ページを開き、新しいボットを追加します
 
-![Event Permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/connect_to_langbot.png)
+![Event Permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/connect_to_langbot.png)
 
 ### ボットの起動
 
@@ -153,4 +153,4 @@ LangBot ホームページで Slack ボットを有効にして開き、ボッ�
 
 ### 効果のデモンストレーション
 
-![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/slack/slack_05.jpg)
+![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/slack/slack_05.jpg)

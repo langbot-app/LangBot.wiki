@@ -33,4 +33,4 @@ LangBot 企业支持订阅（LangBot Enterprise Support）面向需要**官方�
 
 咨询订阅请扫码添加我们的企业微信。使用微信或企业微信扫一扫；手机上可长按保存二维码后识别。
 
-![扫码添加 LangBot 企业微信](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/enterprise/wecom-contact.png)
+![扫码添加 LangBot 企业微信](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/enterprise/wecom-contact.png)

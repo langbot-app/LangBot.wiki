@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![LangBot 4.6.0 External Knowledge Base Tutorial: Integrating Dify with LangBot for RAG-powered Conversations](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/dify-rag.png)
+![LangBot 4.6.0 External Knowledge Base Tutorial: Integrating Dify with LangBot for RAG-powered Conversations](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/dify-rag.png)
 
 LangBot 4.6.0 introduces external knowledge base functionality, allowing users to integrate external knowledge retrieval services such as Dify and RAGFlow into conversation pipelines. This tutorial demonstrates how to combine Dify knowledge base with LangBot to enable intelligent conversations based on domain-specific knowledge.
 

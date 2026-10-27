@@ -7,7 +7,7 @@
 3. **付款登记**：按合同付款，登记联系人、Space 账号和服务期限。
 4. **开始使用**：收到订阅证书和服务说明后，即可[提交支持工单](zh-enterprise-submit-ticket)。
 
-![扫码添加 LangBot 企业微信](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/enterprise/wecom-contact.png)
+![扫码添加 LangBot 企业微信](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/enterprise/wecom-contact.png)
 
 使用微信或企业微信扫一扫；手机上可长按保存二维码后识别。
 

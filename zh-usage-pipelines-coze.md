@@ -5,17 +5,17 @@
 ## 1. 获取 Token 与 Bot ID
 
 1. 登录 Coze 平台，进入你的开发控制台。
-![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze07.png)
+![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze07.png)
 2. 在“API 管理”中创建并复制令牌。
-![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze06.png)
+![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze06.png)
 
 > [!NOTE]
 > coze.cn 的授权中有可以长期授权的`服务身份及凭证`，但是 coze.com 只有个人访问令牌。
 
 3. 从项目开发中选择你自己的智能体，或者新建智能体，拿到一下id就是bot_id。
-![Coze bot_id](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze05.png)
+![Coze bot_id](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze05.png)
 * 智能体发布一定要选上api的选项
-![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze04.png)
+![Coze 应用 API 密钥](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze04.png)
 
 请妥善保存以上两项信息：
 - token：Coze 平台生成的令牌
@@ -30,7 +30,7 @@
    - bot_id：粘贴对应机器人的 Bot ID
    - 请根据您使用的 Coze 站点选择 `API 基础 URL`：coze.cn 请填写 `https://api.coze.cn`；coze.com 请填写 `https://api.coze.com`
 
-    ![流水线配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/coze/coze08.png)
+    ![流水线配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze08.png)
 4. 点击“保存”完成配置。
 
 完成后，你即可在该流水线中调用 Coze 机器人完成对话处理。

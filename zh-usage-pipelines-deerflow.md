@@ -26,7 +26,7 @@ LangBot 目前支持将 DeerFlow 作为 `AI 能力` 运行器接入对话流水�
 
 打开 LangBot WebUI 页面，添加一个新的流水线或在已有流水线中切换到 `AI 能力` 配置页面。
 
-![deerflow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
+![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
 1. 在 `运行器` 中选择 `DeerFlow API`。
 2. 在运行器的配置项中，填写：

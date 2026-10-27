@@ -6,7 +6,7 @@ Publish plugins to [LangBot Plugin Marketplace](https://space.langbot.app/market
 
 LangBot Space is LangBot's centralized service platform. Please visit [LangBot Space](https://space.langbot.app), click the top-right corner to log in with GitHub and create an account.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/login_space.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/login_space.png" />
 
 This will redirect to GitHub authorization page, please complete authorization as prompted.
 
@@ -47,7 +47,7 @@ Waiting for verification...
 
 Please click `Verification URL` to redirect to LangBot Space, enter `User Code` to complete login.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/space_device_flow.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/space_device_flow.png" />
 
 ```bash
 ==================================================
@@ -76,7 +76,7 @@ Plugin built successfully: dist/tmp/RockChinQ-HelloPlugin-0.1.0.lbpkg
 
 You can now check your plugin submission task at [LangBot Plugin Marketplace](https://space.langbot.app/market). Please wait for approval, after which you can view your plugin in the marketplace.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_submission.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/plugin_submission.png" />
 
 Publishing does not involve certification: plugins run in dedicated mode by default. If this release should also be certified, see [Certified plugins and shared runtime](en-plugin-certified-plugins).
 

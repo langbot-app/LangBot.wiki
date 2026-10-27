@@ -6,7 +6,7 @@ LangBot supports multiple messaging platforms, and each platform has different `
 
 `Messages` on messaging platforms are different from messages used for AI interaction. Messages on messaging platforms are described in the form of `message chains`. Each independent message displayed on QQ is a message chain, which can contain various `message chain components` such as `text`, `images`, `@mentions`, etc. For example:
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/apis/plugin_dev_messages_01.png)
 
 This is a message chain containing one Plain component (Hello World) and one Image component (Usagi).
 

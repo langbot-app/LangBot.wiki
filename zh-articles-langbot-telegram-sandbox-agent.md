@@ -6,7 +6,7 @@
 
 你可以直接在 Telegram 中描述目标，让 Agent 运行命令、创建文件、修改内容、搜索资料或执行代码，再把结果返回给你。
 
-![Telegram 沙箱 Agent 使用效果](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/telegram-sandbox.jpg)
+![Telegram 沙箱 Agent 使用效果](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/telegram-sandbox.jpg)
 
 ## 不只是回答，而是动手完成
 
@@ -132,7 +132,7 @@ Agent 能执行命令、创建文件并返回统计结果，就说明模型、�
 
 使用 Telegram 扫描下方二维码，打开 LangBot 沙箱 Agent 后直接发送任务。
 
-![Telegram 沙箱 Agent 二维码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/telegram-sandbox-qr.png)
+![Telegram 沙箱 Agent 二维码](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/telegram-sandbox-qr.png)
 
 如果不知道从哪里开始，可以先试试：
 

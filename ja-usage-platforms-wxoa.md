@@ -49,7 +49,7 @@ WeChat Official Account ボットをデプロイして LangBot に接続しま�
 
 [WeChat Official Account Platform](https://mp.weixin.qq.com/)に入り、すでに公式アカウントをお持ちの場合は、QR コードをスキャンしてログインしてコンソールに入ります。
 以前に公式アカウントを登録したことがない場合は、今すぐ登録をクリックし、「公式アカウント」を選択し、順番に情報を入力し、コンソールに入ります。コンソールは次のようになります：
-![Console Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa1.png)
+![Console Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/wxoa1.png)
 
 ## コールバックアドレスの設定
 
@@ -59,7 +59,7 @@ WeChat Official Account ボットをデプロイして LangBot に接続しま�
 ### 設定項目の取得
 
 「設定と開発」、「開発インターフェイス管理」をクリックすると、次のようなページが表示されます：
-![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/wxoa2.png)
+![Set Development Items](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/wxoa2.png)
 
 「開発者 ID（AppID）」、「開発者パスワード（AppSecret）」を記録し、LangBot がデプロイされているサーバーを「IP ホワイトリスト」に追加します。
 
@@ -73,7 +73,7 @@ WeChat Official Accounts は http（ポート 80）と https（ポート 443）�
 
 この時点で、LangBot Webui ページを開き、新しいボットを作成し、取得した 4 つの設定項目（AppID、AppSecret、token、EncodingAESKey）を入力します
 
-![Set Development Items](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
+![Set Development Items](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/connect_to_langbot.png)
 
 設定項目の「Mode」で、上記の比較を参考に `auto`、`passive`、`drop` を選択してください。デフォルトは `drop` です。
 

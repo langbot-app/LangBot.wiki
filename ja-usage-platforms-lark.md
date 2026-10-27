@@ -8,7 +8,7 @@
 - **Lark (open.larksuite.com)**：海外のLarkユーザー向け
 - **カスタム (custom)**：プライベートデプロイユーザー向け
 
-![プラットフォームドメインの選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_platform_domain.png)
+![プラットフォームドメインの選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_platform_domain.png)
 
 > [!WARNING]
 > 海外版のLarkを選択する場合、`open.larksuite.com`ドメインを使用してください。そうしないと、接続に失敗する可能性があります。プライベートデプロイユーザーは、実際のデプロイアドレスに応じてカスタムを選択し、対応するドメインを入力してください。
@@ -21,24 +21,24 @@ LangBot は Feishu アプリのワンクリック作成とクレデンシャル�
 2. ボット名を入力し、プラットフォーム/アダプターで `飞书` を選択
 3. 表示される **一键创建应用** エリアで **開始** ボタンをクリック
 
-![一键创建飞书应用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_oneclick_qrcode.png)
+![一键创建飞书应用](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_oneclick_qrcode.png)
 
 4. 飛書で QR コードをスキャンし、手机端で飞書開放平台のボット作成ページが表示されます
 5. **既存のアプリを使用** または **新規作成** を選択できます：
 
-![手机端で選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_select_or_create_bot.png)
+![手机端で選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_select_or_create_bot.png)
 
 既存のアプリを選択すると、アプリ一覧が表示されます：
 
-![既存アプリを選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_select_existing.png)
+![既存アプリを選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_select_existing.png)
 
 6. 認証成功後、手机端に「設定成功」と表示され、app_id と app_secret が LangBot WebUI に**自動入力**されます
 
-![設定成功](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_config_success.png)
+![設定成功](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_config_success.png)
 
 7. 新しいアダプターはボットを自動識別するため、グループ内のメンション認識用のボット名は不要です。旧版アダプターでこの項目が表示される場合は、飛書のボット名と一致させてください。
 
-![ボット名の入力](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_fill_bot_name.png)
+![ボット名の入力](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_fill_bot_name.png)
 
 8. **送信** をクリックして完了
 
@@ -72,20 +72,20 @@ LangBot は Feishu アプリのワンクリック作成とクレデンシャル�
 
 [Feishu Open Platform](https://open.feishu.cn/app)にアクセスし、ログインして、企業の自己構築アプリケーションまたはストアアプリケーションを作成します。[(違いの紹介)](https://open.feishu.cn/document/platform-overveiw/overview)
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_01.png)
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_02.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_02.png)
 
 アプリケーションにボット機能を追加します：
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_03.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_03.png)
 
 権限管理で画像に示されている権限を追加します：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_04.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_04.png)
 
 カードストリーミング権限が必要な場合は、画像に示されている次のカード作成と更新権限を追加します：
 
-![img_1.png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/ja/usage/platforms/../../../images/zh/deploy/bots/lark/lark_14.png)
+![img_1.png](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/ja/usage/platforms/../../../images/zh/deploy/bots/lark/lark_14.png)
 
 > [!WARNING]
 > デフォルトのカードテンプレートを変更する必要がある場合は、プラットフォームアダプターのコードでカードテンプレートを自分で修正する必要があります。
@@ -94,16 +94,16 @@ LangBot は Feishu アプリのワンクリック作成とクレデンシャル�
 
 「認証情報と基本情報」ページで `app_id` と `app_secret` を見つけます。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_05.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_05.png)
 
 LangBot の Webui 設定ページを開き、新しいボットを作成します
 
 フォームに関連情報を入力します
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/connect_to_langbot.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/connect_to_langbot.png)
 
 ストリーミング関連：
-![Streaming related](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/ja/usage/platforms/../../../images/zh/deploy/bots/lark/connect_to_langbot01.png)
+![Streaming related](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/ja/usage/platforms/../../../images/zh/deploy/bots/lark/connect_to_langbot01.png)
 
 入力後、LangBot を起動します。設定が成功した場合、ログに `[01-29 23:42:56.796] manager.py (68) - [INFO] : Initializing platform adapter 1: lark` と表示されます。LangBot を実行し続けてください。
 
@@ -121,24 +121,24 @@ LangBot の Webui 設定ページを開き、新しいボットを作成しま�
 
 「イベントとコールバック」ページに移動し、サブスクリプション方式を「長時間接続」として設定します：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_07.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_07.png)
 
 そして、イベント：「メッセージを受信」を追加します
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_08.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_08.png)
 
 `コールバック設定`を設定し、長時間接続のコールバックを選択します（webhook の場合は webhook を使用）
 
-![コールバック設定](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_16.png)
+![コールバック設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_16.png)
 
 コールバック`カードコールバックインタラクション`を追加します
 
-![コールバックを追加](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_17.png)
+![コールバックを追加](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_17.png)
 
 > [!WARNING]
 > Webhook モード設定方法：
 >
-> ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_13.png)
+> ![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_13.png)
 >
 > まず LangBot を起動してください。ここに LangBot から取得した Webhook アドレスを入力します。
 
@@ -146,17 +146,17 @@ LangBot の Webui 設定ページを開き、新しいボットを作成しま�
 
 上部の「バージョンを作成」をクリックし、バージョン番号とその他の情報を入力し、下部の「保存」をクリックします。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_09.png)
 
 ボットを Feishu グループに追加して使用します：
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_10.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_10.png)
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_11.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_11.png)
 
 プライベートチャットでも直接使用できます
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/lark/lark_12.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/lark/lark_12.png)
 
 ## よくある問題
 - ストアアプリのボットは、作成/保存直後にチャットメッセージに応答できません。[app_ticket イベント](https://open.feishu.cn/document/server-docs/application-v6/event/app_ticket-events)の遅延メカニズムにより、正常に動作するまで約 2 分待つ必要があります。

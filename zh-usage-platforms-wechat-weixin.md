@@ -15,15 +15,15 @@ LangBot 支持扫码一键登录微信，自动填写凭证，无需手动复制
 2. 填写机器人名称，平台/适配器选择 `个人微信机器人`
 3. 在下方出现的**扫码登录**区域，点击右侧的 **开始** 按钮
 
-![选择扫码登录](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_login.png)
+![选择扫码登录](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_login.png)
 
 4. 使用微信扫描弹出的二维码，手机端会提示「将新的 OpenClaw 连接到微信」，点击**继续连接**
 
-![扫码后手机点击连接](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
+![扫码后手机点击连接](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
 
 5. 授权成功后，令牌和账号标识会**自动填入**配置表单
 
-![配置自动填入](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
+![配置自动填入](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
 
 6. 点击**提交**，完成创建
 
@@ -34,12 +34,12 @@ LangBot 支持扫码一键登录微信，自动填写凭证，无需手动复制
 
 扫码成功后，手机端会进入与 ClawBot 的聊天页面。
 
-![微信 ClawBot 聊天页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_05.jpg)
+![微信 ClawBot 聊天页面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_05.jpg)
 
 同时，LangBot 日志中会出现连接成功的信息，配置页面中的令牌和账号也会自动更新，表示登录成功。
 
-![日志信息](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_06.png)
-![配置页](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_07.png)
+![日志信息](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_06.png)
+![配置页](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_07.png)
 
 ## 开始使用
 

@@ -4,23 +4,23 @@
 
 登录Mattermost实例（自部署/官方皆可），点击左上角的`Mattermost图标`，在下拉菜单中选择`集成`。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_main_page.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_main_page.png)
 
 进入集成页面后，在左侧菜单中选择`机器人账号`，点击右上角的添加机器人账号。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_account.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_account.png)
 
 为机器人起一个用户名。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_add_new.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_add_new.png)
 
 身份选择`成员`即可（暂不支持管理员相关功能），需要私聊选`post:all`，仅需要公共频道就只勾选`post:channels`，然后点击右下角的`创建机器人账号`。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_deploy.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_deploy.png)
 
 点击按钮复制令牌（只显示一次，记得保存），点右下角`完成`。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_token.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_token.png)
 
 ## 配置LangBot机器人
 
@@ -33,8 +33,8 @@
 - （可选）如果你的流水线/AI供应商不支持流式输出，则关闭该选项
 - 点击右上角的提交后会进入编辑该机器人的界面
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_langbot_add_new.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_add_new.png)
 
 绑定现有的流水线，以及配置路由（如果有需求的话），并点击右上角的保存。
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)

@@ -4,7 +4,7 @@
 
 发布于 2026-02-23 · 作者：LangBot Team
 
-![LangBot Plugin System](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/plugin-system.png)
+![LangBot Plugin System](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/plugin-system.png)
 
 大多数聊天机器人框架的"插件系统"不过是一个 Python 模块的动态导入。LangBot 4.0 选择了一条更难但更正确的路——**每个插件运行在独立进程中**，通过结构化的 JSON-RPC 风格协议与宿主通信。
 
@@ -14,7 +14,7 @@
 
 LangBot 的插件系统由三层进程协作：
 
-![LangBot 插件系统三层架构](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/plugin-system/architecture.png)
+![LangBot 插件系统三层架构](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/plugin-system/architecture.png)
 
 **三个层次各司其职：**
 
@@ -322,7 +322,7 @@ class LangBotAPIProxy:
 
 事件从主进程到插件的完整路径：
 
-![事件分发流程](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/plugin-system/event-dispatch.png)
+![事件分发流程](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/plugin-system/event-dispatch.png)
 
 关键源码：
 

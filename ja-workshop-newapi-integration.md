@@ -35,10 +35,10 @@ docker run --name new-api -d --restart always \
    - リクエストURL: `http://server-IP:3000/v1`を入力します
    - APIキー: New APIで作成したトークンを入力します
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model.png)
 
 2. **パイプラインで新しく設定したモデルを選択**
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model2.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model2.png)
 
 3. これで、New APIのモデルを使用できます。

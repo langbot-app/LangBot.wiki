@@ -22,7 +22,7 @@ At this point, uv will automatically create a virtual environment (.venv) for yo
 
 <img
   width="600"
-  src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/develop/confirm_venv.png"
+  src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/develop/confirm_venv.png"
 />
 
 If the prompt does not appear, please manually set the Python interpreter path to the interpreter in the venv from the bottom-right corner.

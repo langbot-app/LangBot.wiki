@@ -4,7 +4,7 @@
 
 发布于 2025-12-03 · 作者：LangBot Team
 
-![用 n8n 和 LangBot 构建多平台 AI 聊天机器人](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/n8n.png)
+![用 n8n 和 LangBot 构建多平台 AI 聊天机器人](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/n8n.png)
 
 将 n8n 的可视化工作流自动化与 LangBot 的多平台机器人框架相结合，可以在 QQ、微信、Discord、Telegram、Slack 等平台上以无代码方式部署 AI 聊天机器人。本教程演示如何在几分钟内完成集成。
 
@@ -27,11 +27,11 @@ uvx langbot@latest
 
 首次启动时 LangBot 会自动初始化。在浏览器打开 `http://127.0.0.1:5300`。
 
-![LangBot initialization screen](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/70ee40a6d232-01-langbot-initialization.png)
+![LangBot initialization screen](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/70ee40a6d232-01-langbot-initialization.png)
 
 按提示注册管理员账号。注册成功后进入控制台，可以管理机器人、模型、流水线和集成。
 
-![LangBot dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/4f1f5c28fbfc-03-langbot-dashboard.png)
+![LangBot dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/4f1f5c28fbfc-03-langbot-dashboard.png)
 
 ## 搭建 n8n 工作流自动化
 
@@ -46,13 +46,13 @@ npx n8n
 
 访问 `http://127.0.0.1:5678` 创建你的主账号。
 
-![n8n initial setup](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/12d0e04600c5-05-n8n-setup.png)
+![n8n initial setup](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/12d0e04600c5-05-n8n-setup.png)
 
 ## 构建 AI 工作流
 
 在 n8n 中创建新工作流。你需要两个核心节点：
 
-![n8n workflow editor](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/e36d04ca4a5b-07-n8n-workflow-editor.png)
+![n8n workflow editor](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/e36d04ca4a5b-07-n8n-workflow-editor.png)
 
 ### 添加 Webhook 触发器
 
@@ -62,7 +62,7 @@ npx n8n
 - **Response Mode**：Streaming（启用实时聊天响应）
 - **Authentication**：None（生产环境请调整）
 
-![Webhook node configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/03443176ae5c-08-n8n-webhook-node.png)
+![Webhook node configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/03443176ae5c-08-n8n-webhook-node.png)
 
 ### 添加 AI Agent
 
@@ -82,7 +82,7 @@ npx n8n
 
 这个表达式从 webhook 请求体中提取用户消息。
 
-![Configured webhook with AI Agent](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/621f3d526678-09-n8n-webhook-configured.png)
+![Configured webhook with AI Agent](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/621f3d526678-09-n8n-webhook-configured.png)
 
 ### 激活并获取 Webhook URL
 
@@ -96,7 +96,7 @@ http://localhost:5678/webhook/{your-webhook-id}
 
 回到 LangBot 控制台，进入 **Pipelines** 页面，点击默认的 "ChatPipeline"。
 
-![LangBot pipelines page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef2b2f83bd16-04-langbot-pipelines.png)
+![LangBot pipelines page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/ef2b2f83bd16-04-langbot-pipelines.png)
 
 切换到 **AI** 标签页，在运行器下拉菜单中选择 "n8n Workflow API"。配置：
 

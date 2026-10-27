@@ -6,7 +6,7 @@
 
 这些问题的答案通常分散在产品手册、销售政策、实施流程、员工制度和会议纪要中。现在，你不必逐份查找文档，直接在微信里向 LangBot 知识库提问即可。
 
-![企业微信客服知识库问答效果](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/wecom-customer-service.jpg)
+![企业微信客服知识库问答效果](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/wecom-customer-service.jpg)
 
 ## 知识库里有什么
 
@@ -22,7 +22,7 @@
 
 知识库支持导入 **PDF、Word、Markdown** 等多种常用文档格式。不同部门可以直接使用已有资料建立知识库，不必把所有内容重新整理成固定问答。
 
-![LangBot 企业知识库配置](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/wecom-knowledge-base-config.png)
+![LangBot 企业知识库配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/wecom-knowledge-base-config.png)
 
 ## 像聊天一样查询企业资料
 
@@ -165,7 +165,7 @@ LangBot Cloud 会托管运行环境，并提供企业微信回调所需的公网
 
 使用微信扫描下方二维码，进入企业微信客服后即可直接提问。
 
-![企业微信客服二维码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/wecom-customer-service-qr.png)
+![企业微信客服二维码](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/wecom-customer-service-qr.png)
 
 如果不知道从哪里开始，可以先发送：
 

@@ -1,6 +1,6 @@
 # LangBot Documentation
 
-This GitHub Wiki is automatically synchronized from [langbot-app/langbot-docs](https://github.com/langbot-app/langbot-docs).
+This GitHub Wiki is automatically synchronized from [LangBot/docs](https://github.com/langbot-app/LangBot/tree/master/docs).
 
 ## 简体中文
 

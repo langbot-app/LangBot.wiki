@@ -4,7 +4,7 @@
 
 发布于 2026-02-21 · 作者：LangBot Team
 
-![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/deepseek-wechat.png)
+![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/deepseek-wechat.png)
 
 DeepSeek 已经引爆了 AI 圈。其 R1 推理模型在逻辑能力上媲美 OpenAI o1，但它是开源的，而且 API 价格极低（甚至免费）。
 

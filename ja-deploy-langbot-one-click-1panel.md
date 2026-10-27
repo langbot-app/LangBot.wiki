@@ -10,7 +10,7 @@
 
 [1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot)にアクセスし、1Panelが公式に提供するLinuxパネルインストールスクリプトを使用します。お使いのオペレーティングシステムに応じて対応するスクリプトを選択してください。
 
-![1Panelのインストール](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_install_01.png)
+![1Panelのインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_install_01.png)
 
 対応するスクリプトをコピーし、サーバーに貼り付けて実行します。
 
@@ -22,17 +22,17 @@
 
 `アプリストア`を開き、`AI`カテゴリを選択し、LangBotをクリックしてインストールします。
 
-![LangBotのインストール](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
+![LangBotのインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
 
 `外部ポートアクセス`のチェックボックスをオンにして、確認をクリックします。
 
-![LangBotのインストール](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
+![LangBotのインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
 
 しばらく待つと、インストールが完了します。
 
 左側の`コンテナ`をクリックし、`コンテナ`カテゴリを選択すると、LangBotコンテナバーが表示されます。
 
-![LangBotコンテナ情報の表示](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
+![LangBotコンテナ情報の表示](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
 
 サーバーのパブリックIPアドレスをコピーします。例: `http://xxx.xxx.xxx.xxx:5300`(xxx.xxx.xxx.xxxは1Panelが配置されているサーバーのIPアドレス、5300はポート番号)。
 

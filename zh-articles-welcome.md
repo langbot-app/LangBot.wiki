@@ -4,7 +4,7 @@
 
 发布于 2026-02-17 · 作者：LangBot Team
 
-![LangBot Blog](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/welcome.png)
+![LangBot Blog](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/welcome.png)
 
 我们很高兴推出 LangBot 官方博客！在这里，我们将分享产品更新、新功能、里程碑和来自 LangBot 团队的见解。
 

@@ -6,7 +6,7 @@
 
 ## Effect Demonstration
 
-![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
+![Effect Demonstration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
 
 ## Deploy WeCom Customer Service
 
@@ -14,11 +14,11 @@
 
 Open the [WeCom Customer Service Admin](https://kf.weixin.qq.com/kf), log in, click on `Enterprise Information`, and obtain the `Enterprise ID`.
 
-![Home Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
+![Home Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
 
 Save the Enterprise ID, then click on `Developer Settings`, click on `Start Using`, and randomly generate a Token and EncodingAESKey. Fill these three items into the LangBot configuration page. The Secret can be filled in arbitrarily, as shown below:
 
-![connect](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
+![connect](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
 
 Click Submit on the LangBot configuration page to enable the robot, copy the Webhook callback address, and fill it into the URL in the WeCom Customer Service admin backend (remember to change it to your own IP or domain name), then click Save. If it saves successfully, it means the connection is working.
 
@@ -34,11 +34,11 @@ After configuring the callback, obtain an entry point that WeChat users can use 
 1. Return to the [WeChat Customer Service console](https://kf.weixin.qq.com/kf), open **Customer Service Accounts** (`客服帐号`), and create or select the account you want to connect to LangBot.
 2. Open its integration page, scroll to **Integrate into apps or websites outside WeChat** (`在微信外App/网页中接入`), and click **Integrate** (`去接入`).
 
-![Find the integration entry for apps and websites outside WeChat](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
+![Find the integration entry for apps and websites outside WeChat](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
 
 3. Find the account at the top of the integration page. Click **Copy Link** (`复制链接`) to obtain its customer service link, or **Generate QR Code** (`生成二维码`) to display its QR code.
 
-![Copy the customer service link or generate a QR code](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
+![Copy the customer service link or generate a QR code](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
 
 > [!NOTE]
 > The link in the screenshot is an example. Use the link or QR code generated for your own account. The Webhook callback URL delivers events to LangBot; the customer service link and QR code let users start a conversation.

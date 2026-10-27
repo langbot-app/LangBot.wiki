@@ -27,7 +27,7 @@ After deployment, please confirm that DeerFlow has started normally and note its
 
 Open the LangBot WebUI page, add a new pipeline or switch to the `AI Capabilities` configuration page in an existing pipeline.
 
-![deerflow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
+![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
 1. Select `DeerFlow API` in `Runner`.
 2. In the runner configuration items, fill in:

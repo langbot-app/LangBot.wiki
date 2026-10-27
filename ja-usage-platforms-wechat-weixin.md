@@ -15,15 +15,15 @@ LangBot は WeChat のワンクリックスキャンログインをサポート�
 2. ボット名を入力し、プラットフォーム/アダプターで `個人微信ボット` を選択
 3. 表示される **スキャンログイン** エリアで **開始** ボタンをクリック
 
-![スキャンログインを選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_login.png)
+![スキャンログインを選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_login.png)
 
 4. WeChat で QR コードをスキャンし、手机端で「新しい OpenClaw を WeChat に接続」をタップし **続行** をクリック
 
-![スキャンして接続](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
+![スキャンして接続](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
 
 5. 認証成功後、トークンとアカウント ID がフォームに**自動入力**されます
 
-![設定自動入力](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
+![設定自動入力](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
 
 6. **送信** をクリックして完了
 
@@ -34,12 +34,12 @@ LangBot は WeChat のワンクリックスキャンログインをサポート�
 
 スキャンが成功すると、スマートフォンに ClawBot のチャット画面が表示されます。
 
-![WeChat ClawBot チャット画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_05.jpg)
+![WeChat ClawBot チャット画面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_05.jpg)
 
 同時に、LangBot のログに接続成功のメッセージが表示され、設定ページのトークンとアカウントが自動的に更新されます。これでログイン成功です。
 
-![ログ情報](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_06.png)
-![設定ページ](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wexin/wexin_07.png)
+![ログ情報](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_06.png)
+![設定ページ](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_07.png)
 
 ## 使い方
 

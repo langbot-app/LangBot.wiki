@@ -4,7 +4,7 @@ This article is synchronized from the LangBot Blog. [Read the canonical version]
 
 Published 2025-12-11 · Author: LangBot Team
 
-![Finally Got My Dify Agent Working in Discord, Telegram and Slack](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/dify-agent.png)
+![Finally Got My Dify Agent Working in Discord, Telegram and Slack](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/dify-agent.png)
 
 Want your Dify Agent to break free from the browser and chat directly in WeChat, QQ, or Telegram? Combine LangBot with Dify and you can set it up in under 10 minutes.
 
@@ -26,13 +26,13 @@ uvx langbot@latest
 
 Visit `http://127.0.0.1:5300` and register an admin account:
 
-![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/c6d52212ba91-02-langbot-dashboard.png)
+![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/c6d52212ba91-02-langbot-dashboard.png)
 
 ## Create a Dify Agent
 
 Log in to [cloud.dify.ai](https://cloud.dify.ai) and create a new app. Choose **Agent** type - unlike basic chat apps, Agents can reason autonomously and call tools for complex tasks.
 
-![Select Agent Type](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3e5b1d8ec6ec-07-dify-create-app-types.png)
+![Select Agent Type](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3e5b1d8ec6ec-07-dify-create-app-types.png)
 
 ### Configure the Agent
 
@@ -51,19 +51,19 @@ Please always maintain a friendly and professional attitude. If you need to use 
 
 **Add Tools** - Pick from Dify's 50+ built-in tools, like Weather and Web Scraper:
 
-![Add Tools](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/9066d99b172c-11-dify-tools-panel.png)
+![Add Tools](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/9066d99b172c-11-dify-tools-panel.png)
 
 **Select Model** - Supports GPT, Claude, Gemini, DeepSeek, and other major LLMs.
 
 Final configuration:
 
-![Configuration Complete](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/be278ca435e8-12-dify-agent-configured.png)
+![Configuration Complete](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/be278ca435e8-12-dify-agent-configured.png)
 
 ### Get the API Key
 
 Click "Publish", then go to "Access API" to create a key:
 
-![Create API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/471b316018e5-13-dify-api-key-created.png)
+![Create API Key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/471b316018e5-13-dify-api-key-created.png)
 
 Save the API key and server address `https://api.dify.ai/v1`.
 
@@ -71,22 +71,22 @@ Save the API key and server address `https://api.dify.ai/v1`.
 
 Back in LangBot, go to Pipelines > ChatPipeline > AI Capability:
 
-![AI Capability Config](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/8f4b3820ed5b-14-langbot-pipeline-ai-capability.png)
+![AI Capability Config](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/8f4b3820ed5b-14-langbot-pipeline-ai-capability.png)
 
 Select **Dify Service API** as the Runner:
 
-![Select Dify Runner](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
+![Select Dify Runner](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
 
 Enter the configuration:
 - **Base URL**: `https://api.dify.ai/v1`
 - **API Key**: The key you just created
 - **App Type**: Chat (including Chatflow)
 
-![Enter Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/74f71a8bf1dc-17-langbot-dify-api-key-entered.png)
+![Enter Configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/74f71a8bf1dc-17-langbot-dify-api-key-entered.png)
 
 Save and click "Debug Conversation" to test:
 
-![Test Conversation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/9999c12907eb-20-langbot-chat-test.png)
+![Test Conversation](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/9999c12907eb-20-langbot-chat-test.png)
 
 If the Agent responds correctly and calls tools, the integration is working.
 

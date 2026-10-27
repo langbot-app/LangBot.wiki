@@ -4,7 +4,7 @@ LangBot is composed of various internal components such as Large Language Model 
 
 Plugins are managed uniformly by the Plugin Runtime. Most plugins use a dedicated runtime; a release with a valid artifact-bound certificate may qualify for [cross-tenant shared execution](en-plugin-certified-plugins) in LangBot Cloud. Review alone is not certification.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/plugin_system_arch.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/plugin_system_arch.png" />
 
 ## Plugin Structure
 
@@ -22,17 +22,17 @@ More component types will be supported for plugin implementation in the future.
 Currently supports uploading plugin packages and installing plugins from the plugin marketplace.
 In LangBot's plugin management page, click the top-right corner to choose the installation method.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_method.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/install_method.png" />
 
 Click `Upload Local`, select `.lbpkg` files shared by others or downloaded from the Marketplace to install plugins.
 
 Or click the Plugin Marketplace tab, select a plugin, and click install.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/install_from_marketplace.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/install_from_marketplace.png" />
 
 After installing plugins, you need to select the plugin in your pipeline configuration page.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/pipeline_extensions.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/pipeline_extensions.png" />
 
 ## Plugin Management
 
@@ -40,13 +40,13 @@ After installing plugins, you need to select the plugin in your pipeline configu
 
 Some plugins may require you to fill in specific configuration items (please refer to the plugin README instructions). Click on the plugin card to enter the plugin details page and obtain and input the required information as prompted.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/plugin_config.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/plugin_config.png" />
 
 ### Updating Plugins
 
 Only plugins installed from the plugin marketplace can be updated.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/update_plugin.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/update_plugin.png" />
 
 ## Plugin Marketplace
 

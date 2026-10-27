@@ -47,7 +47,7 @@ Discord には一通の文字数制限があるため、長いストリーミン
 
 メンバーの参加・退出イベントには送信元チャンネルがありません。返信にはサーバーで設定された **システムメッセージのチャンネル** を使用します。Discord のサーバー設定で指定し、Bot にチャンネルの閲覧とメッセージ送信を許可してください。未設定の場合、返信は明示的に失敗します。退出コールバックでは自主退出とキックを区別できないため、`is_kicked` を確実な管理判断に使用しないでください。
 
-![Discord への実際の配信：プラグインが画像とテキストファイルを返し、その後 Pipeline の DM 返信も成功しています。](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/discord/attachment-roundtrip.jpg)
+![Discord への実際の配信：プラグインが画像とテキストファイルを返し、その後 Pipeline の DM 返信も成功しています。](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/discord/attachment-roundtrip.jpg)
 
 ## トラブルシューティング
 

@@ -138,14 +138,14 @@ LangBot 支持从一行命令到 Kubernetes 集群的多种部署方式：
 
 ## 案例截图
 
-![LangBot 机器人配置页：在 Web 管理面板中将网页机器人绑定到流水线](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/bot-page.png)
+![LangBot 机器人配置页：在 Web 管理面板中将网页机器人绑定到流水线](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/bot-page.png)
 
-![LangBot 模型配置：接入 OpenAI、Anthropic 等任意 OpenAI / Anthropic 接口格式的大模型](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/create-model.png)
+![LangBot 模型配置：接入 OpenAI、Anthropic 等任意 OpenAI / Anthropic 接口格式的大模型](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/create-model.png)
 
-![LangBot 流水线 AI 配置：选择内置 Agent 运行器与主模型](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/edit-pipeline.png)
+![LangBot 流水线 AI 配置：选择内置 Agent 运行器与主模型](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/edit-pipeline.png)
 
-![LangBot 扩展市场：一键安装数百个社区插件与 MCP 工具](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/plugin-market.png)
+![LangBot 扩展市场：一键安装数百个社区插件与 MCP 工具](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/plugin-market.png)
 
-![LangBot 内置 Agent 调用代码沙箱：实时执行 Python 完成精确计算](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-sandbox.png)
+![LangBot 内置 Agent 调用代码沙箱：实时执行 Python 完成精确计算](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/agent-sandbox.png)
 
-![LangBot Skill 技能驱动 Agent：按预设技能输出结构化结果](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/insight/features/agent-skill.png)
+![LangBot Skill 技能驱动 Agent：按预设技能输出结构化结果](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/agent-skill.png)

@@ -2,7 +2,7 @@
 
 命令组件由用户通过`!`（或其他已设置的前缀）开头的命令消息触发。如下是命令`!help`的触发示例：
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/command_use.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/command_use.png" />
 
 ## 添加命令组件
 
@@ -135,7 +135,7 @@ class Info(Command):
 
 上述命令效果如图：
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/info_command_demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/info_command_demo.png" />
 
 ### 命令上下文
 

@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![LangTARS Logo](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3fe5bdc18716-icon.svg)
+![LangTARS Logo](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3fe5bdc18716-icon.svg)
 
 **LangBot Native Plugin | OpenClaw-like Experience | Ready to Use with One-Click Deployment**
 
@@ -20,7 +20,7 @@ As a versatile **AI agent** for **remote computer control**, LangTARS allows you
 
 > 💡 **Deploy LangBot, and you can experience LangTARS instantly!** No extra standalone agent installation needed—just get it with one click from the plugin marketplace.
 
-![LangTARS Demo](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/70b26e660a60-tars.gif)
+![LangTARS Demo](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/70b26e660a60-tars.gif)
 
 ---
 
@@ -55,8 +55,8 @@ As a comprehensive **automation tool**, just send a message, and the AI will han
 | `!tars create a meeting note for our marketing sync` | 📝 Automatically creates a markdown note file |
 | `!tars check system memory and CPU` | 💻 Uses MCP tools to get computer status |
 
-![Usage Example](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/6613b3025b8b-usage-example.png)
-![Plan Mode](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ff42857251ab-planner-mode.png)
+![Usage Example](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/6613b3025b8b-usage-example.png)
+![Plan Mode](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/ff42857251ab-planner-mode.png)
 
 ---
 
@@ -87,7 +87,7 @@ uvx langbot@latest
 
 **No complex configuration, no extra deployment. LangBot users can experience OpenClaw-style computer control directly!**
 
-![Installation Flow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/2a3a0d5f4ae9-install-flow.png)
+![Installation Flow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/2a3a0d5f4ae9-install-flow.png)
 
 ---
 
@@ -122,7 +122,7 @@ The AI assistant thinks like a human and automatically breaks down complex tasks
 - 📋 **Command Whitelist** — Configurable allowed commands
 - 👤 **User Access Control** — Restricts usage to specific authorized users
 
-![Security Features](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/a618d3d41416-security.png)
+![Security Features](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/a618d3d41416-security.png)
 
 ---
 

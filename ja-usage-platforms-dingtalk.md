@@ -10,19 +10,19 @@ LangBot は DingTalk アプリのワンクリック作成とクレデンシャ�
 2. ボット名を入力し、プラットフォーム/アダプターで `钉钉` を選択
 3. 表示される **一键创建应用** エリアで **開始** ボタンをクリック
 
-![一键创建應用](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
+![一键创建應用](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
 
 4. DingTalk で QR コードをスキャンし、スマートフォンで組織を選択
 
-![組織を選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
+![組織を選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
 
 5. **新しいボットを作成** または **既存のボットを選択** できます
 
-![作成または選択](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
+![作成または選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
 
 6. 認証成功後、スマートフォンに「設定成功」と表示され、Client ID と Client Secret が LangBot WebUI に**自動入力**されます
 
-![設定成功](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
+![設定成功](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
 
 7. **送信** をクリックして完了します。LangBot がボットの識別情報を自動的に取得します。
 
@@ -44,11 +44,11 @@ LangBot は DingTalk アプリのワンクリック作成とクレデンシャ�
 2. [DingTalk カードプラットフォーム](https://open-dev.dingtalk.com/fe/card)でボットアプリと同じ組織を選び、**新規テンプレート**を作成します。
 3. 名前を入力し、カード種類を **メッセージカード（消息卡片）**、シナリオを **AI カード（AI 卡片）** に設定します。現在のボットアプリを関連付け、作成方法で **空白から作成（空白搭建）** を選び、**空白テンプレートを作成（创建空白模板）** をクリックします。
 
-![メッセージカード、AI カード、関連アプリ、空白から作成を選択する画面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/create_ai_card_template.png)
+![メッセージカード、AI カード、関連アプリ、空白から作成を選択する画面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/create_ai_card_template.png)
 
 4. エディター上部の **その他 → カードテンプレートをインポート（更多 → 导入卡片模板）** から `dingtalk_stream_card.json` を選択します。
 
-![エディターのその他メニューにあるインポート項目](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/import_card_template.png)
+![エディターのその他メニューにあるインポート項目](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/import_card_template.png)
 
 > [!NOTE]
 > インポート項目はテンプレート一覧ではなく、エディター内にあります。インポートすると現在の内容が置き換わるため、新しい空白テンプレートを使用してください。インポートしたコンポーネント、変数、イベントの設定は維持します。
@@ -80,29 +80,29 @@ LangBot は DingTalk アプリのワンクリック作成とクレデンシャ�
 ### ボットの作成
 
 [DingTalk 開発者バックエンド](https://open-dev.dingtalk.com/?spm=ding_open_doc.document.0.0.74f445e5MkawbT#/)にアクセスし、ログインして組織に入ります。ログインに成功したら、オープンプラットフォームに入ります。以下のように表示されます：
-![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
+![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk1.png)
 
 上部の「アプリケーション開発」をクリックし、右側の青いボタン「アプリケーションを作成」をクリックして、ボットの基本情報を入力し、保存をクリックします。
 
 ボットのバックエンドに入ります。例えば、langbot2 という名前のボットがある場合、管理ページは以下のように表示されます：
-![Bot Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
+![Bot Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk2.png)
 
 ### ボットの設定
 
 「アプリケーション機能を追加」、「その他のアプリケーション機能」、「ロボット」の「設定」をクリックし、設定をクリックして情報を入力します。以下のように：
-![Bot Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
+![Bot Configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk3.png)
 
 ページ下部の「公開」をクリックし、公開が成功したら、ボットページの左下にある「バージョン管理と公開」をクリックします。以下のように：
-![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
+![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk4.png)
 
 初めてボットを作成する場合、右側は空なので、「新しいバージョンを作成」をクリックし、その中で情報を設定し、「アプリケーションの表示範囲」を設定して、保存をクリックします。
 
 「イベントサブスクリプション」をクリックし、プッシュ方式を「ストリームモードプッシュ」に変更します。
 
 カードストリーミングが必要な場合は、権限管理でカード権限を申請する必要があります。以下のように：
-![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
+![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk6.png)
 
-![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
+![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk7.png)
 
 カードテンプレートは、上記の手順で LangBot 提供のテンプレートをインポートして公開してください。
 
@@ -120,7 +120,7 @@ LangBot は DingTalk アプリのワンクリック作成とクレデンシャ�
 ### ボットの追加
 
 この記事では DingTalk Windows デスクトップ版を例として使用します。上部の「検索」、「機能」をクリックし、先ほど作成したボットの名前を入力します。以下のように：
-![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
+![robot_png](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk5.png)
 
 ボットをクリックしてチャットします。
 

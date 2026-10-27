@@ -11,7 +11,7 @@ Please follow the [Dify documentation](https://docs.dify.ai) to deploy Dify and 
 
 After publishing your application, go to the `Access API` page of your application to generate an API key.
 
-![Dify Application API Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_sv_api_01.png)
+![Dify Application API Key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/dify/dify_sv_api_01.png)
 
 Save the API server and API key for configuring LangBot's pipeline `AI Capability`.
 
@@ -24,13 +24,13 @@ Save the API server and API key for configuring LangBot's pipeline `AI Capabilit
 
 Open the LangBot WebUI page, add a new pipeline or switch to the AI capability configuration page in an existing pipeline.
 
-![Setting Development Item](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_sv_api_02.png)
+![Setting Development Item](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/dify/dify_sv_api_02.png)
 
 > [!NOTE]
 > **### Workflow Output Key**
 > If you are using a Dify workflow application, please use `summary` as the key to pass the output content.
 >
-> ![Dify Workflow Application Output Key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/dify/dify_workflow_output_key.png)
+> ![Dify Workflow Application Output Key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/dify/dify_workflow_output_key.png)
 >
 > ## Output Processing
 >

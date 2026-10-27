@@ -47,7 +47,7 @@ For message events, `chat_id` is the channel ID and `group.id` is the server ID.
 
 For member join/leave events, there is no originating channel. Replies use the server's configured **System Messages Channel**. Configure it in Discord's server settings and grant the bot View Channels and Send Messages there; without a system channel, the reply fails explicitly. The member-leave callback does not distinguish voluntary departure from a kick, so do not use `is_kicked` as an authoritative moderation signal.
 
-![Real Discord delivery: the plugin returns the uploaded image and text file, followed by a successful Pipeline DM reply.](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/discord/attachment-roundtrip.jpg)
+![Real Discord delivery: the plugin returns the uploaded image and text file, followed by a successful Pipeline DM reply.](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/discord/attachment-roundtrip.jpg)
 
 ## Troubleshooting
 

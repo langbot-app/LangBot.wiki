@@ -15,33 +15,33 @@
 
 1. 在开发者控制台中，创建一个新的 Provider（如果没有的话）
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line01.png)
 
 2. 在 Provider 下，点击 "Create"
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line02.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line02.png)
 
 3. 填入名称，并点击 Create
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line03.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line03.png)
 
 4. 跳转页面后选择 Create a Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line04.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line04.png)
 * 继续点击 Create a Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line05.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line05.png)
 * 跳转页面后填入基本信息
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line06.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line06.png)
    - Channel Name（频道名称）
    - Channel Description（频道描述）
    - Category（类别）
    - Subcategory（子类别）
    - Email Address（邮箱地址）
 5. 全部填好之后点击 "Continue" 创建
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line07.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line07.png)
 6. 检查填入的信息，无问题点击 Submit 即可
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line08.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line08.png)
 7. 创建成功去使用
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line09.png)
 
 ### 获取配置信息
 
@@ -50,48 +50,48 @@
 1. Channel Secret
 > [刚刚点击使用跳转页面](https://manager.line.biz/account)
 * 选择 Settings
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line09.png)
 * 点击 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line11.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line11.png)
 * 开启 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line12.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line12.png)
 * 选择刚刚新建的 Provider 并点击 Agree
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line13.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line13.png)
 * 隐私条款直接点击 OK
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line14.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line14.png)
 * 点击 OK 创建成功
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line15.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line15.png)
 * Copy 即可
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line16.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line16.png)
 
 2. Channel Access Token（需要点击 "Issue" 按钮生成）
 * 点击控制台或者直接访问 [控制台](https://developers.line.biz/console/)
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line17.png)
 * 选择你创建的 Provider 并点击 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line18.png)
 * 点击 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line19.png)
 * 下滑到最下面，点击 Issue
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line20.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line20.png)
 * 点击图标复制
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line21.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line21.png)
 
 ## 对接 LangBot
 
 接下来打开 LangBot 配置页面：
 
 1. 点击 "机器人"，然后点击 "添加"
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line26.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line26.png)
 2. 在 "平台/适配器选择" 中选择 "LINE"
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line27.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line27.png)
 
 3. 填写配置信息：
    - Channel Secret：您之前获取的 Channel Secret
    - Channel Access Token：您之前获取的 Channel Access Token
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line28.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line28.png)
 
 4. 点击 "保存" 完成配置
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line29.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line29.png)
 
 ## 配置Webhook
 
@@ -102,24 +102,24 @@
 > **不想配置公网和域名？** [LangBot Cloud](https://space.langbot.app/cloud) 自带域名和 HTTPS，开箱即用。
 
 * 从 LangBot 配置页面获取 Webhook 回调地址
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line30.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line30.png)
 
 * 点击控制台或者直接访问 [控制台](https://developers.line.biz/console/)
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line17.png)
 * 选择你创建的 Provider 并点击 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line18.png)
 * 点击 Message API
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line19.png)
 * 点击 Edit 填写连接
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line22.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line22.png)
 * 填入连接（必须要 HTTPS 的连接，也就是要 SSL 证书），点击 Update
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line23.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line23.png)
 
 * 选择 Use Webhook
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line24.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line24.png)
 
 5. 点击 "Verify" 按钮测试连接是否成功
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line25.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line25.png)
 
 ## 功能配置
 

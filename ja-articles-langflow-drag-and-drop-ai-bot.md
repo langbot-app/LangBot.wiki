@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![How I Built a Multi-Platform AI Bot with Langflow's Drag-and-Drop Workflows](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/langflow.png)
+![How I Built a Multi-Platform AI Bot with Langflow's Drag-and-Drop Workflows](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/langflow.png)
 
 Drive chatbots across QQ, WeChat, Telegram, Discord, and more using visual workflows - no coding required.
 
@@ -37,11 +37,11 @@ uvx langbot
 
 First run auto-initializes and opens your browser to http://127.0.0.1:5300.
 
-![LangBot Initial Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/0c8aa2c940ab-01-langbot-initial-page.png)
+![LangBot Initial Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/0c8aa2c940ab-01-langbot-initial-page.png)
 
 After registration, log in to access the dashboard:
 
-![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b93d97b5b830-04-langbot-dashboard.png)
+![LangBot Dashboard](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b93d97b5b830-04-langbot-dashboard.png)
 
 ## Step 2: Deploy Langflow
 
@@ -53,13 +53,13 @@ docker run -d --name langflow -p 7860:7860 langflowai/langflow:latest
 
 Visit http://localhost:7860 to access Langflow:
 
-![Langflow Welcome Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/7e7ebfc3ba58-01-langflow-welcome.png)
+![Langflow Welcome Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/7e7ebfc3ba58-01-langflow-welcome.png)
 
 ## Step 3: Create a Langflow Workflow
 
 In Langflow, select the "Basic Prompting" template to get started quickly:
 
-![Langflow Template Selection](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b304cebf8ce9-02-langflow-template-selection.png)
+![Langflow Template Selection](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b304cebf8ce9-02-langflow-template-selection.png)
 
 This template includes four basic components:
 - **Chat Input**: Receives user messages
@@ -67,7 +67,7 @@ This template includes four basic components:
 - **Language Model**: Calls LLM to generate responses
 - **Chat Output**: Returns results
 
-![Langflow Workflow Editor](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/6e24402fd4a8-03-langflow-workflow-editor.png)
+![Langflow Workflow Editor](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/6e24402fd4a8-03-langflow-workflow-editor.png)
 
 ### Configure Language Model
 
@@ -77,7 +77,7 @@ Click the Language Model component and configure:
 2. **Model Name**: Select gpt-4o-mini or deepseek-chat
 3. **OpenAI API Key**: Enter your API Key
 
-![Langflow OpenAI API Key Configured](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/bcd91ef5e4b3-14-langflow-openai-api-key-configured.png)
+![Langflow OpenAI API Key Configured](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/bcd91ef5e4b3-14-langflow-openai-api-key-configured.png)
 
 > Tip: You can use OpenAI-compatible API services like SiliconFlow or New API by simply modifying the Base URL.
 
@@ -89,15 +89,15 @@ Save the workflow after configuration.
 
 In Langflow's upper right: Settings → API Keys, navigate to the API Keys page:
 
-![Langflow API Keys Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/21fc47358066-05-langflow-api-keys-page.png)
+![Langflow API Keys Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/21fc47358066-05-langflow-api-keys-page.png)
 
 Click Create New Key:
 
-![Langflow Create API Key Dialog](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/8f04c7b00759-06-langflow-create-api-key-dialog.png)
+![Langflow Create API Key Dialog](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/8f04c7b00759-06-langflow-create-api-key-dialog.png)
 
 Generate and save the API Key:
 
-![Langflow API Key Generated](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/e5a019491ef8-07-langflow-api-key-generated.png)
+![Langflow API Key Generated](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/e5a019491ef8-07-langflow-api-key-generated.png)
 
 Format: `sk-xxxxxxxxxxxxxxxxxxxxxxxx`
 
@@ -117,22 +117,22 @@ Return to LangBot dashboard and go to **Pipelines** page.
 
 Click ChatPipeline to edit, in the AI tab:
 
-![LangBot Pipeline AI Tab](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3c7d6bc96738-08-langbot-pipeline-ai-tab.png)
+![LangBot Pipeline AI Tab](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3c7d6bc96738-08-langbot-pipeline-ai-tab.png)
 
 Configure **Runner**, select **Langflow API**:
 
-![LangBot Runner Dropdown](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
+![LangBot Runner Dropdown](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/ef9bbef78165-09-langbot-runner-dropdown.png)
 
 Fill in the Langflow configuration:
 
-![LangBot Langflow Config Form](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/82d5e2ffb9a0-10-langbot-langflow-config-form.png)
+![LangBot Langflow Config Form](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/82d5e2ffb9a0-10-langbot-langflow-config-form.png)
 
 Configuration items:
 - **Base URL**: `http://localhost:7860` (local) or `http://langflow:7860` (Docker network)
 - **API Key**: The API Key generated in Langflow
 - **Flow ID**: The Flow ID recorded earlier
 
-![LangBot Langflow Config Filled](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/2fb54ce0f7a2-11-langbot-langflow-config-filled.png)
+![LangBot Langflow Config Filled](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/2fb54ce0f7a2-11-langbot-langflow-config-filled.png)
 
 > Docker Tip: If both services run in containers, ensure they're on the same network and use the container name for Base URL.
 
@@ -142,11 +142,11 @@ Click **Save** to save the configuration.
 
 Click **Debug Chat** on the Pipelines page to open the debug chat interface:
 
-![LangBot Debug Chat Interface](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/b36d6dea3702-12-langbot-debug-chat-interface.png)
+![LangBot Debug Chat Interface](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/b36d6dea3702-12-langbot-debug-chat-interface.png)
 
 Enter a test message like "Hello" and view the AI response:
 
-![LangBot Chat Test Success](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/external/3d7fa393f210-13-langbot-chat-with-response.png)
+![LangBot Chat Test Success](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/3d7fa393f210-13-langbot-chat-with-response.png)
 
 ## How It Works
 

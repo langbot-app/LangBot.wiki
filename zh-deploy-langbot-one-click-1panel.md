@@ -13,7 +13,7 @@
 
 打开[1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot)，使用1Panel官方提供的Linux面板安装脚本，根据自己使用的系统选择对应的脚本
 
-![安装1Panel](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_install_01.png)
+![安装1Panel](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_install_01.png)
 
 复制对应脚本，粘贴到服务器执行。
 
@@ -25,17 +25,17 @@
 
 打开`应用商店`，选择`AI`类别，点击安装 LangBot
 
-![安装 LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
+![安装 LangBot ](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_01.png)
 
 勾选`端口外部访问`，点击确认即可
 
-![安装 LangBot ](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
+![安装 LangBot ](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_02.png)
 
 稍等片刻，安装完成
 
 点击左侧`容器`，选择`容器`类目，即可看到 LangBot 容器栏
 
-![查看 LangBot 容器信息](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
+![查看 LangBot 容器信息](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_langbot_03.png)
 
 复制服务器公网地址，例如`http://xxx.xxx.xxx.xxx:5300`（xxx.xxx.xxx.xxx为1Panel 明白所在服务器的 IP，5300为端口号）
 

@@ -16,7 +16,7 @@ This will generate a `.lbpkg` file in the `dist` directory.
 
 Upload your plugin to GitHub, then go to the Release page of your plugin repository, click to create a Release, and upload the `.lbpkg` file you just built.
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/dist/github_release.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/dist/github_release.png" />
 
 ## Auto-create Release (GitHub Actions)
 

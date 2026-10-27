@@ -44,7 +44,7 @@ Images and files arrive as message attachments. Test with a clearly captioned im
 
 Streaming text progressively updates a Telegram message; attachments are sent separately at completion. Generated files must use the processor's attachment output mechanism, not just return a sandbox path. Images Telegram cannot process as photos are retried as documents to preserve their original bytes.
 
-![Real group acceptance: the Agent identifies an image, reads a file, and returns a file and a generated image.](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/telegram/agent-group-media.jpg)
+![Real group acceptance: the Agent identifies an image, reads a file, and returns a file and a generated image.](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/telegram/agent-group-media.jpg)
 
 ## Other events
 

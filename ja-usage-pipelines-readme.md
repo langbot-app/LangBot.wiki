@@ -4,7 +4,7 @@
 
 LangBotは最初の起動時にデフォルトパイプラインを自動的に作成します。ボットを作成すると、自動的にデフォルトパイプラインにバインドされます。最初のモデルを作成すると、自動的にデフォルトパイプラインのモデルとして設定されます。
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/arch.png)
 
 異なるシナリオに適応するために、異なるボット用に複数のパイプラインを作成できます。
 
@@ -18,13 +18,13 @@ AI機能は主に2つの部分に分かれています: ランナーの選択と
 
 ランナーは、メッセージを処理するために大規模モデルをスケジュールする方法を定義します。デフォルトは`組み込みエージェント`で、これはLangBotによって実装された複数ラウンドのエージェント戦略です。このランナーが選択されている場合のみ、LangBot内で設定されたモデルとツールが使用されます。
 
-{/* ![edit_pipeline](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/edit_pipeline_ai.png) */}
+{/* ![edit_pipeline](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/edit_pipeline_ai.png) */}
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/edit_pipeline_ai.png" alt="edit_pipeline" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/edit_pipeline_ai.png" alt="edit_pipeline" />
 
 `Dify`、[`n8n`](https://n8n.io/)などの外部Agent プラットフォームを使用することもできます。この場合、使用されるモデル、プロンプト、ツール、その他のリソースはAgent プラットフォームによって提供されます。
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/more_runner.png" alt="more_runner" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/more_runner.png" alt="more_runner" />
 
 - Difyへの接続の詳細手順は、[チュートリアルを参照](ja-usage-pipelines-dify)してください。
 - n8nへの接続の詳細手順は、[チュートリアルを参照](ja-usage-pipelines-n8n)してください。
@@ -44,7 +44,7 @@ AI機能は主に2つの部分に分かれています: ランナーの選択と
 
 [プラグインを通じて任意の変数をカスタマイズできます](en-plugin-dev-apis-common#set-request-variables)。
 
-![Difyワークフロー開始ノード設定](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/dify-service-api/dify_workflow_var.png)
+![Difyワークフロー開始ノード設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/dify-service-api/dify_workflow_var.png)
 
 ## その他の設定
 

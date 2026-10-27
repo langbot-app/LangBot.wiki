@@ -4,7 +4,7 @@
 
 发布于 2026-06-04 · 作者：LangBot Team
 
-![LangBot v4.10.0 Agentic Sandbox & Skills](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/sandbox-skills.png)
+![LangBot v4.10.0 Agentic Sandbox & Skills](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/sandbox-skills.png)
 
 LangBot v4.10.0 是迄今为止幅度最大的一次 Agent 更新。它做了两件事，都指向同一个方向——**让内置 Agent 真正像一个开发者那样工作**：
 
@@ -32,7 +32,7 @@ v4.10.0 引入了全新的 **Box Runtime**。它给 Agent 提供一个隔离的�
 
 有了这套工具，Agent 就能像开发者一样：跑一段脚本、把输出存到文件、再读回来分析、对结果做二次处理。整个过程都发生在隔离环境内，不会污染宿主。
 
-![LangBot 沙箱运行界面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/sandbox.png)
+![LangBot 沙箱运行界面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/sandbox.png)
 
 ### 可插拔的后端
 
@@ -44,7 +44,7 @@ v4.10.0 引入了全新的 **Box Runtime**。它给 Agent 提供一个隔离的�
 
 你不需要手动指定——`box.enabled` 是总开关，开启后 LangBot 会自动探测并选用最合适的后端，探测失败时优雅降级。
 
-![沙箱原生工具](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/sandbox-tools.png)
+![沙箱原生工具](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/sandbox-tools.png)
 
 ### 它还托管 MCP Server
 
@@ -69,7 +69,7 @@ v4.10.0 引入了全新的 **Box Runtime**。它给 Agent 提供一个隔离的�
 
 Agent 平时只能看到**可用技能的列表**（名称 + 简介），这只占用极少的上下文。当它判断某个任务需要某个技能时，再通过 `activate` 动作即时拉取该技能的完整内容。
 
-![LangBot 技能系统](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/sandbox-skills/skills.png)
+![LangBot 技能系统](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/sandbox-skills/skills.png)
 
 这样做的好处显而易见：
 

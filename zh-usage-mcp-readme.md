@@ -33,15 +33,15 @@ LangBot 支持调用来自 MCP 服务器的工具。添加 MCP 后，启用了�
 
 进入 `插件管理` → `MCP 管理`：
 
-<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp02.png" alt="MCP 管理页面" />
+<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp02.png" alt="MCP 管理页面" />
 
 点击右上角 `添加` → `添加 MCP 服务器`，选择**本地（stdio）**或**远程**模式：远程只需粘贴 URL，本地填写启动命令。点 `测试` 验证连通，点 `提交` 保存：
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp03.png" alt="新建 MCP 服务器" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp03.png" alt="新建 MCP 服务器" />
 
 保存后点击卡片上的开关连接 MCP，点击卡片可查看详情：
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp05.png" alt="MCP 服务器详情" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp05.png" alt="MCP 服务器详情" />
 
 ## 在流水线启用
 

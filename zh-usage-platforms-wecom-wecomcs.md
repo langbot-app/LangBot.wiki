@@ -6,7 +6,7 @@
 
 ## 效果图
 
-![效果图](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
+![效果图](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_01.jpg)
 
 ## 部署企业微信客服
 
@@ -14,11 +14,11 @@
 
 打开[企业微信客服后台](https://kf.weixin.qq.com/kf)，登录之后进入，点击`企业信息`，获取`企业ID`。
 
-![主页](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
+![主页](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/wecomcs_03.png)
 
 保存企业ID，然后点击`开发配置`，点击`开始使用`，进入之后随机获取 Token，EncodingAESKey，随后将此三项填写入 LangBot 配置页中，Secret 随便填写,如图：
 
-![connect](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
+![connect](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/connect_to_langbot.png)
 
 点击 LangBot 配置页中的提交，启用机器人，复制 WebHook回调地址，填写入企业微信客服后台中的 URl （记得改成自己的 ip 或者域名），点击保存，如果可以保存成功，那么说明可以正常连接。
 
@@ -34,11 +34,11 @@
 1. 回到[微信客服后台](https://kf.weixin.qq.com/kf)，进入`客服帐号`，创建或选择需要接入 LangBot 的客服帐号。
 2. 打开该帐号的接入页面，向下找到`在微信外App/网页中接入`，点击`去接入`。
 
-![在微信外 App 或网页中接入微信客服](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
+![在微信外 App 或网页中接入微信客服](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-entry.png)
 
 3. 在接入页面顶部找到对应的客服帐号。点击`复制链接`可获取客服咨询链接，点击`生成二维码`可查看该帐号的咨询二维码。
 
-![复制客服链接或生成二维码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
+![复制客服链接或生成二维码](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wecom/wecomcs/customer-service-link.png)
 
 > [!NOTE]
 > 截图中的客服链接仅作示例，请使用自己帐号生成的链接或二维码。Webhook 回调地址用于微信向 LangBot 推送消息，客服链接和二维码用于用户发起咨询。

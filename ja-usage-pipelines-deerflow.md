@@ -27,7 +27,7 @@ LangBot は現在、DeerFlow を `AI 機能` ランナーとして会話パイ�
 
 LangBot WebUI ページを開き、新しいパイプラインを追加するか、既存のパイプラインで `AI 機能` 設定ページに切り替えます。
 
-![deerflow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
+![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
 1. `ランナー` で `DeerFlow API` を選択します。
 2. ランナーの設定項目に以下を入力します：

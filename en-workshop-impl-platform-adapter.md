@@ -40,7 +40,7 @@ The main work of a message platform adapter is to `receive events from the messa
 
 The following diagram shows the processing patterns for two scenarios: message platform protocol without SDK and with mature SDK. In the first case, we need to implement connection management and network format data conversion to LB message Python objects according to the message platform protocol documentation. In the second case, the message platform has a mature SDK, we only need to create connections according to the SDK documentation, register event listeners, and implement message converters.
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/impl-platform-adapter/workshop_impl_platform_adapter_01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/impl-platform-adapter/workshop_impl_platform_adapter_01.png)
 
 In the `pkg.platform.sources.aiocqhttp` file, we can see not only `AiocqhttpAdapter`, but also `class AiocqhttpMessageConverter(adapter.MessageConverter):` and `class AiocqhttpEventConverter(adapter.EventConverter):`.
 

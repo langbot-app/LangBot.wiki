@@ -8,7 +8,7 @@ Page 组件允许插件在 LangBot 的 WebUI 侧边栏中注册自定义的可�
 - **数据展示**：展示插件运行时的统计数据、日志、图表等
 - **交互式工具**：提供表单、编辑器等交互式界面
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/plugin-page-demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/plugin-page-demo.png" />
 
 ## 添加页面组件
 

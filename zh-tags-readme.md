@@ -9,11 +9,11 @@ LangBot 提供了一套供外部服务使用的 RESTful API 接口，便于集�
 
 点击 WebUI 侧栏的 `API Keys` 按钮，创建一个 API Key。
 
-![create_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/create_api_key.png)
+![create_api_key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/api/create_api_key.png)
 
 创建后，复制 API Key 并保存。
 
-![copy_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/copy_api_key.png)
+![copy_api_key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/api/copy_api_key.png)
 
 ## 认证方式
 

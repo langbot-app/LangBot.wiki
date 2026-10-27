@@ -11,7 +11,7 @@
 
 [QQ Open Platform](https://q.qq.com/#/)にアクセスし、下部の「アプリケーション管理」を見つけ、ボットを作成をクリックし、基本情報を入力して、ボットページに入ります。以下のように：
 
-![Bot Main Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial1.png)
+![Bot Main Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial1.png)
 
 「ホーム」オプションの「リリースプロセス」は、ボットを起動する手順です。テストバージョンのボットをデプロイしているため、「情報」と「サンドボックス設定」セクションを完了するだけで済みます。<br>
 
@@ -27,7 +27,7 @@ QQ チャンネルにデプロイする場合は、「チャンネル ID」の�
 
 「開発管理」をクリックします。
 
-![Development Management Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial2.png)
+![Development Management Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial2.png)
 
 「AppID」、「Token」、「AppSecret」を記録し、LangBot が配置されているサーバーの IP アドレスを IP ホワイトリストに追加します。
 
@@ -39,7 +39,7 @@ Bots をクリックし、次に Add をクリックします
 
 `Platform/Adapter Selection` で `QQ Official API` を選択します
 
-![QQ Official Bot Integration with LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial3.png)
+![QQ Official Bot Integration with LangBot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial3.png)
 
 ## コールバックアドレスの設定
 
@@ -67,7 +67,7 @@ Caddy の起動に失敗した場合は、[Caddy ドキュメント](https://cad
 LangBot 設定ページに移動し、対応する QQ ボットを有効にして選択し、対応するボット設定ページから Webhook コールバックアドレスをコピーし、IP アドレスとポートを Caddy で設定したドメイン名に置き換えて、リクエストアドレスに入力します。
 
 画像に示されているように：
-![Caddy Documentation](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial4.png)
+![Caddy Documentation](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial4.png)
 
 たとえば、ドメインが `testlb.com` の場合、リクエストアドレスに `testlb.com/bots/xxxxxx-xxxxxx` を入力し、設定の確認をクリックします。コールバックアドレスが正常に保存された場合、デプロイは成功です。「検証失敗」が表示された場合は、上記の設定項目が正しく入力されているかどうかを注意深く確認してください。
 

@@ -8,7 +8,7 @@
 
 安装LiteLoaderQQNT的教程：https://llonebot.github.io/zh-CN/guide/getting-started
 
-![图片1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
+![图片1](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
 
 确保地址中 IP地址 是 LangBot 运行的主机的地址（若在同一网络内运行则为 127.0.0.1）
 
@@ -20,7 +20,7 @@
 
 `平台/适配器选择`为`OneBot v11`
 
-![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
+![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
 
 > [!NOTE]
 > 注意，如果涉及多个 docker 容器的网络连接问题，请参考[网络配置详解](zh-workshop-network-details)

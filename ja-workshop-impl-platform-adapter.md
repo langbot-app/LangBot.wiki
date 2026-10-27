@@ -40,7 +40,7 @@ class AiocqhttpAdapter(adapter.MessageSourceAdapter):
 
 次の図は、2つのシナリオの処理パターンを示しています: SDKのないメッセージプラットフォームプロトコルと成熟したSDKを持つプロトコル。最初のケースでは、メッセージプラットフォームプロトコルのドキュメントに従って、接続管理とネットワーク形式データのLBメッセージPythonオブジェクトへの変換を実装する必要があります。2番目のケースでは、メッセージプラットフォームに成熟したSDKがあり、SDKドキュメントに従って接続を作成し、イベントリスナーを登録し、メッセージコンバーターを実装するだけです。
 
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/impl-platform-adapter/workshop_impl_platform_adapter_01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/impl-platform-adapter/workshop_impl_platform_adapter_01.png)
 
 `pkg.platform.sources.aiocqhttp`ファイルでは、`AiocqhttpAdapter`だけでなく、`class AiocqhttpMessageConverter(adapter.MessageConverter):`と`class AiocqhttpEventConverter(adapter.EventConverter):`も確認できます。
 

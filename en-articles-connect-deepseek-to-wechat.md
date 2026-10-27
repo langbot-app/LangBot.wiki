@@ -4,7 +4,7 @@ This article is synchronized from the LangBot Blog. [Read the canonical version]
 
 Published 2026-02-21 · Author: LangBot Team
 
-![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/deepseek-wechat.png)
+![DeepSeek x WeChat Integration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/deepseek-wechat.png)
 
 DeepSeek has taken the AI world by storm. Its R1 reasoning model rivals OpenAI's o1 but is open-source and significantly cheaper.
 

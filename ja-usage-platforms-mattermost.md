@@ -7,23 +7,23 @@
 
 Mattermost インスタンス（セルフホスト版または Mattermost が提供するホスト版）にログインします。左上の `Mattermost アイコン`をクリックし、メニューから「統合機能（Integrations）」を選択します。
 
-![Mattermost メニューから統合機能を開く](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_main_page.png)
+![Mattermost メニューから統合機能を開く](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_main_page.png)
 
 統合機能のページで、左側のメニューから「ボットアカウント（Bot Accounts）」を選択し、右上の「ボットアカウントを追加（Add Bot Account）」をクリックします。
 
-![ボットアカウントの一覧から新しいアカウントを追加する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_account.png)
+![ボットアカウントの一覧から新しいアカウントを追加する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_account.png)
 
 ボットのユーザー名を入力します。
 
-![ボットのユーザー名を入力する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_add_new.png)
+![ボットのユーザー名を入力する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_add_new.png)
 
 ロールは「メンバー（Member）」を選択します（管理者向けの機能には現在対応していません）。ダイレクトメッセージが必要な場合は `post:all`、公開チャンネルのみを使用する場合は `post:channels` だけを選択します。右下の「ボットアカウントを作成（Create Bot Account）」をクリックします。
 
-![ボットのロールと投稿権限を選択する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_deploy.png)
+![ボットのロールと投稿権限を選択する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_deploy.png)
 
 ボタンをクリックしてトークンをコピーします。トークンは一度しか表示されないため、安全な場所に保存してください。右下の「完了（Done）」をクリックします。
 
-![アカウント作成を完了する前にボットのトークンをコピーする](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_bot_token.png)
+![アカウント作成を完了する前にボットのトークンをコピーする](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_bot_token.png)
 
 ## LangBot でのボット設定
 
@@ -36,8 +36,8 @@ LangBot Cloud またはセルフホストの LangBot インスタンスを開き
 - （任意）パイプラインまたは AI プロバイダーがストリーミング出力に対応していない場合は、このオプションを無効にします。
 - 右上の「送信（Submit）」をクリックすると、ボットの編集画面が開きます。
 
-![LangBot に Mattermost ボットを追加し、インスタンスのアドレスとトークンを入力する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_langbot_add_new.png)
+![LangBot に Mattermost ボットを追加し、インスタンスのアドレスとトークンを入力する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_add_new.png)
 
 既存のパイプラインを紐付け、必要に応じてルーティングを設定し、右上の「保存（Save）」をクリックします。
 
-![パイプラインを紐付けて Mattermost ボットの設定を保存する](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)
+![パイプラインを紐付けて Mattermost ボットの設定を保存する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)

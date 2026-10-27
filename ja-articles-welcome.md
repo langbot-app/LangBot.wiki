@@ -6,7 +6,7 @@
 
 > この記事の日本語版はまだ公開されていないため、英語版を掲載しています。
 
-![LangBot Blog](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/welcome.png)
+![LangBot Blog](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/welcome.png)
 
 We're excited to launch the official LangBot blog! This is where we'll share product updates, new features, milestones, and insights from the LangBot team.
 

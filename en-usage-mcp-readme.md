@@ -33,15 +33,15 @@ This covers most cases. For services that aren't listed, use the manual flow bel
 
 Open `Plugin Management` → `MCP Management`:
 
-<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp02.png" alt="MCP management page" />
+<img width="1000px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp02.png" alt="MCP management page" />
 
 Click `Add` in the top right, choose `Add MCP Server`, pick **Local (stdio)** or **Remote** mode: for remote just paste the URL, for local fill in the launch command. Click `Test` to verify connectivity, then `Submit`:
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp03.png" alt="create new MCP server" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp03.png" alt="create new MCP server" />
 
 After saving, toggle the switch on the card to connect. Click the card to see details:
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/mcp/mcp05.png" alt="MCP server detail" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp05.png" alt="MCP server detail" />
 
 ## Enabling in a Pipeline
 

@@ -44,7 +44,7 @@
 
 流式文本在 Telegram 中通过持续更新消息展示；附件在结束时单独发送。生成文件必须使用处理器提供的附件输出机制，不能只返回沙盒路径。Telegram 无法作为照片处理的图片会尝试以文件发送，便于保留原始内容。
 
-![真实群聊验收：Agent 识别图片、读取文件并返回文件和生成的图片。](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/telegram/agent-group-media.jpg)
+![真实群聊验收：Agent 识别图片、读取文件并返回文件和生成的图片。](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/telegram/agent-group-media.jpg)
 
 ## 其他事件
 

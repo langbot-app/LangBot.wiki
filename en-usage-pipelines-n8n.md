@@ -8,40 +8,40 @@ LangBot currently supports triggering workflows and receiving responses through 
 
 Please open the configuration page of an existing pipeline or create a new pipeline (recommended) and open the configuration page. Select `n8n Workflow API` as the runner in `AI`.
 
-![n8n as the runner](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_runner.png)
+![n8n as the runner](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_runner.png)
 
 Then configure and fill in the other settings according to the content below.
 
 ## Configuring n8n Workflow Connection
 
-![n8n Workflow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/create_wf.png)
+![n8n Workflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/create_wf.png)
 or
-![n8n Workflow](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/create_wf01.png)
+![n8n Workflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/create_wf01.png)
 
 Select `Webhook` or `On chat message` as the trigger and configure as follows:
 - Webhook:
-    ![n8n webhook configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_webhook.png)
+    ![n8n webhook configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_webhook.png)
 - On chat message:
-    ![n8n on chat message configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_n8n_onchatmessage.png)
+    ![n8n on chat message configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_n8n_onchatmessage.png)
 
 > [!NOTE]
 > If you need streaming responses, set `Response Mode` to `Streaming`.
 >
-> ![n8n streaming configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_response_model.png)
+> ![n8n streaming configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_response_model.png)
 
 > [!NOTE]
 > Authentication corresponds to the authentication methods in LangBot's pipeline configuration, which you can modify as needed.
 >
-> ![n8n workflow configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_auth.png)
+> ![n8n workflow configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_auth.png)
 
 Configure the node that calls the AI model as `AI Agent`, following the setup below:
 > For streaming responses, add the items highlighted in the red box. If you don't need streaming, you can skip this.
 
-![n8n AI model call configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_call_ai.png)
+![n8n AI model call configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_call_ai.png)
 
 For the workflow response content in n8n, please use the `Respond to Webhook` node and configure it according to the image below (if you choose streaming responses with the `AI Agent` node, you do not need this step):
 
-![n8n workflow response configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/n8n/config_respond.png)
+![n8n workflow response configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_respond.png)
 
 The response content key name in `Response Body` needs to match the `output key name` in LangBot's pipeline configuration.
 

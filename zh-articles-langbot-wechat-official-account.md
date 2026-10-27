@@ -133,7 +133,7 @@ https://你的实例名.langbot.cloud/bots/xxxxx
 
 也可以使用微信扫描下方二维码关注：
 
-![LangBot 微信公众号二维码](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/langbot-wechat-official-account-qr.png)
+![LangBot 微信公众号二维码](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/langbot-wechat-official-account-qr.png)
 
 你还可以访问以下资源了解 LangBot：
 

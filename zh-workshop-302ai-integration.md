@@ -2,4 +2,4 @@
 
 打开 WebUI 页面，添加模型时选择[302.AI](https://share.302ai.cn/SuTG99)即可
 
-![model](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/302ai-integration/model.png)
+![model](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/302ai-integration/model.png)

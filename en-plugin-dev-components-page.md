@@ -8,7 +8,7 @@ The Page component allows plugins to register custom visual pages in the LangBot
 - **Data displays**: Show runtime statistics, logs, charts, etc.
 - **Interactive tools**: Provide forms, editors, and other interactive interfaces
 
-<img width="600" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/plugin/dev/components/plugin-page-demo.png" />
+<img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/plugin-page-demo.png" />
 
 ## Adding a Page Component
 

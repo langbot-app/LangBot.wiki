@@ -1,1 +1,1 @@
-Automatically synchronized from [langbot-app/langbot-docs](https://github.com/langbot-app/langbot-docs).
+Automatically synchronized from [LangBot/docs](https://github.com/langbot-app/LangBot/tree/master/docs).

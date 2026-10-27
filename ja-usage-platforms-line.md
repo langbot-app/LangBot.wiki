@@ -14,29 +14,29 @@
 > [Developer Console](https://developers.line.biz/console)
 
 1. 開発者コンソールで、新しい Provider を作成します（ない場合）
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line01.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line01.png)
 2. Provider の下で、「Create」をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line02.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line02.png)
 3. 名前を入力して Create をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line03.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line03.png)
 
 4. リダイレクト後、Message API の作成を選択します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line04.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line04.png)
 * Message API の作成をクリックして続行します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line05.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line05.png)
 * リダイレクト後、基本情報を入力します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line06.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line06.png)
    - Channel Name
    - Channel Description
    - Category
    - Subcategory
    - Email Address
 5. すべての情報を入力したら、「Continue」をクリックして作成します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line07.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line07.png)
 6. 入力した情報を確認し、問題がなければ Submit をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line08.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line08.png)
 7. 正常に作成されました。使用に進みます
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line09.png)
 
 ### 設定情報の取得
 
@@ -45,48 +45,48 @@
 1. Channel Secret
 > [使用をクリックした後のページ](https://manager.line.biz/account)
 * Settings を選択
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line09.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line09.png)
 * Message API をクリック
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line11.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line11.png)
 * Message API を有効にします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line12.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line12.png)
 * 作成したばかりの Provider を選択し、Agree をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line13.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line13.png)
 * プライバシー規約については、単に OK をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line14.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line14.png)
 * OK をクリックして作成を完了します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line15.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line15.png)
 * コピーします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line16.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line16.png)
 
 2. Channel Access Token（「Issue」ボタンをクリックして生成する必要があります）
 * console をクリックするか、直接 [Console](https://developers.line.biz/console/) にアクセスします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line17.png)
 * 作成した Provider を選択し、Message API をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line18.png)
 * Message API をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line19.png)
 * 一番下までスクロールし、Issue をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line20.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line20.png)
 * アイコンをクリックしてコピーします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line21.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line21.png)
 
 ## LangBot に接続
 
 次に、LangBot 設定ページを開きます：
 
 1. 「Bots」をクリックし、次に「Add」をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line26.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line26.png)
 2. 「Platform/Adapter Selection」で「LINE」を選択します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line27.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line27.png)
 
 3. 設定情報を入力します：
    - Channel Secret：以前に取得した Channel secret
    - Channel Access Token：以前に取得した Channel access token
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line28.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line28.png)
 
 4. 「Save」をクリックして設定を完了します
-   ![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line29.png)
+   ![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line29.png)
 
 ## Webhook の設定
 
@@ -97,24 +97,24 @@
 > **パブリックサーバーとドメインの設定が不要です。** [LangBot Cloud](https://space.langbot.app/cloud) にはドメインと HTTPS が含まれており、すぐに使用できます。
 
 * LangBot 設定ページから Webhook コールバック URL を取得します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line30.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line30.png)
 
 * console をクリックするか、直接 [Console](https://developers.line.biz/console/) にアクセスします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line17.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line17.png)
 * 作成した Provider を選択し、Message API をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line18.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line18.png)
 * Message API をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line19.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line19.png)
 * Edit をクリックして接続を入力します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line22.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line22.png)
 * 接続を入力します（HTTPS 接続である必要があります。つまり、SSL 証明書が必要です）、Update をクリックします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line23.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line23.png)
 
 * Use Webhook を選択します
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line24.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line24.png)
 
 5. 「Verify」ボタンをクリックして、接続が成功したかどうかをテストします
-![alt text](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/line/line25.png)
+![alt text](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/line/line25.png)
 
 ## 機能設定
 

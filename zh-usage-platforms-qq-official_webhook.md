@@ -11,7 +11,7 @@
 
 前往 [QQ开放平台](https://q.qq.com/#/) ，找到下方的 `应用管理` ，点击创建机器人，填写基本信息之后，进入机器人页面，如图：
 
-![机器人主页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial1.png)
+![机器人主页面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial1.png)
 
 `首页` 选项中的 `发布流程` 即为上线机器人的步骤。由于部署的是测试版机器人，所以只需要进行其中的 `资料` 和 `沙箱配置` 。<br>
 
@@ -27,7 +27,7 @@
 
 点击 `开发管理` 。
 
-![开发管理页面](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial2.png)
+![开发管理页面](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial2.png)
 
 记录其中的 `AppID` , `Token` , `AppSecret` ,并将 LangBot 所在服务器的IP地址填写到IP白名单中。
 
@@ -39,7 +39,7 @@
 
 `平台/适配器选择`为`QQ官方API`
 
-![QQ 官方 Bot 对接 LangBot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial3.png)
+![QQ 官方 Bot 对接 LangBot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial3.png)
 
 ## 配置回调地址
 
@@ -67,7 +67,7 @@
 进入 LangBot 配置页面，启用并且选择对应的QQ机器人，粘贴对应机器人配置页面中的 Webhook 回调地址，将其中的 IP 地址和端口改成之前 Caddy 配置的域名，在请求地址中填入。
 
 如图：
-![Caddy文档](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/official/qqofficial4.png)
+![Caddy文档](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/official/qqofficial4.png)
 
 比如域名为 `testlb.com`，那么请求地址中填写 `testlb.com/bots/xxxxxx-xxxxxx` ，点击确定配置。如果回调地址保存成功，那么意味着部署成功。若出现 `校验失败` 字样，请认真检查上述配置项是否填写正确。
 

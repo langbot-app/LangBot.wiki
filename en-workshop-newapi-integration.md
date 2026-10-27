@@ -35,10 +35,10 @@ After deployment, open `http://server-IP:3000` to configure New API.
    - Request URL: Enter `http://server-IP:3000/v1`
    - API Key: Enter the token created in New API
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model.png)
 
 2. **Select the newly configured model in the pipeline**
 
-![](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/workshop/newapi-integration/model2.png)
+![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model2.png)
 
 3. Now you can use the models in New API.

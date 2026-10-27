@@ -10,19 +10,19 @@ LangBot supports one-click DingTalk app creation with automatic credential filli
 2. Enter a bot name, select `DingTalk` as the platform/adapter
 3. In the **One-Click Create App** section that appears, click the **Start** button
 
-![One-Click Create App](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
+![One-Click Create App](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_oneclick_qrcode.png)
 
 4. Scan the QR code with the DingTalk app. On your phone, select the organization to create the bot in
 
-![Select Organization](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
+![Select Organization](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_select_org.png)
 
 5. Choose to **create a new bot** or **select an existing one**
 
-![Create or Select Bot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
+![Create or Select Bot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_create_or_select.png)
 
 6. After authorization, the phone will show "Configuration Successful", and Client ID / Client Secret will be **auto-filled** in the LangBot WebUI
 
-![Config Success](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
+![Config Success](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk_config_success.png)
 
 7. Click **Submit** to complete. LangBot automatically identifies the bot.
 
@@ -44,11 +44,11 @@ For card replies, import the templates supplied by LangBot instead of building c
 2. Open [DingTalk Card Platform](https://open-dev.dingtalk.com/fe/card), select the same organization as your bot app, and click **New Template**.
 3. Enter a name. Set **Card Type** to **Message Card**, **Template Scenario** to **AI Card**, associate your bot app, and select **Build from Blank**. Click **Create Blank Template**. The screenshot shows these options in the Chinese interface.
 
-![Create a message card with the AI Card scenario, associated bot app, and blank creation mode](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/create_ai_card_template.png)
+![Create a message card with the AI Card scenario, associated bot app, and blank creation mode](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/create_ai_card_template.png)
 
 4. In the card editor, choose **More → Import Card Template** and select `dingtalk_stream_card.json`.
 
-![Import Card Template in the card editor's More menu](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/import_card_template.png)
+![Import Card Template in the card editor's More menu](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/import_card_template.png)
 
 > [!NOTE]
 > The import option is inside the editor, not on the template list page. Importing replaces the current template contents, so use a new blank template. Keep the imported components, variables, and event bindings.
@@ -80,29 +80,29 @@ Import the two templates separately and use their corresponding fields. The huma
 ### Create Bot
 
 Enter the [DingTalk Developer Backend](https://open-dev.dingtalk.com/?spm=ding_open_doc.document.0.0.74f445e5MkawbT#/), log in and enter the organization. After successful login, enter the open platform, which looks like this:
-![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk1.png)
+![DingTalk Open Platform](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk1.png)
 
 Click `Application Development` at the top, then click the blue button `Create Application` on the right, fill in the basic information of the bot, and click save.
 
 Enter the bot's backend, for example, if we have a bot named langbot2, its management page looks like this:
-![Bot Page](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk2.png)
+![Bot Page](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk2.png)
 
 ### Configure Bot
 
 Click `Add Application Capability`, `Other Application Capabilities`, `Configure` in `Robot`, click configure and fill in the information, as shown below:
-![Bot Configuration](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk3.png)
+![Bot Configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk3.png)
 
 Click `Publish` at the bottom of the page, after successful publication, click `Version Management and Publishing` at the bottom left of the bot page, as shown:
-![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk4.png)
+![Version Management and Publishing](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk4.png)
 
 If this is the first time creating a bot, the right side is empty, you need to click `Create New Version`, set information in it, then set `Application Visibility Range`, and click save.
 
 Click `Event Subscription`, change the push method to `Stream Mode Push`.
 
 If card streaming is needed, you must apply for card permissions in the permission management, as shown:
-![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk6.png)
+![Before applying for card permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk6.png)
 
-![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk7.png)
+![After applying for card permissions](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk7.png)
 
 For card templates, follow the steps above to import and publish the templates supplied by LangBot.
 
@@ -119,7 +119,7 @@ Click [Card Platform](https://open-dev.dingtalk.com/fe/card?spm=ding_open_doc.do
 ### Add Bot
 
 This article uses DingTalk Windows desktop version as an example, click `Search` at the top, `Features`, then enter the name of the bot you just created, as shown:
-![robot_png](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/dingtalk/dingtalk5.png)
+![robot_png](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/dingtalk/dingtalk5.png)
 
 Click on the bot to chat with it.
 

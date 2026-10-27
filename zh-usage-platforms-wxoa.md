@@ -8,11 +8,11 @@
 
 进入「设置与开发 → 账号设置 → 账号详情」，找到页面底部的「主体信息」，点击「详情」。如果显示「待完善」，请先完成主体信息。
 
-![账号详情页面底部的主体信息入口](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/account-details.png)
+![账号详情页面底部的主体信息入口](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/account-details.png)
 
 在主体信息页面点击「实名验证」，按照微信提示完成实名认证。
 
-![主体信息页面的实名验证按钮](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/identity-verification.png)
+![主体信息页面的实名验证按钮](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/identity-verification.png)
 
 > [!NOTE]
 > 这里需要完成的是「主体信息」中的实名验证。账号详情中还有「申请微信认证」「个人认证」等入口，请按截图进入主体信息页面操作。
@@ -21,7 +21,7 @@
 
 前往[微信开发者平台](https://developers.weixin.qq.com/platform)，进入公众号设置，选择要接入的公众号，打开「基础信息」。页面包含 AppID、「开发密钥」以及「域名与消息推送配置」。
 
-![微信开发者平台的公众号基础信息、开发密钥及消息推送入口](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/developer-platform.png)
+![微信开发者平台的公众号基础信息、开发密钥及消息推送入口](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/developer-platform.png)
 
 在 LangBot 中新建机器人，选择「微信公众号」适配器，进入机器人配置页：
 
@@ -31,7 +31,7 @@
 
 下面是 LangBot 适配器配置区域。图中的「令牌」和「消息加解密密钥」会在下一步与微信平台一起配置。
 
-![LangBot 微信公众号适配器的回调地址及配置字段](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/langbot-adapter-settings.png)
+![LangBot 微信公众号适配器的回调地址及配置字段](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/langbot-adapter-settings.png)
 
 ## 3. 启用消息推送并配置回调
 
@@ -45,7 +45,7 @@
 4. **消息加密**：选择「安全模式（推荐）」。
 5. **数据格式**：选择 **XML**。
 
-![微信开发者平台的配置消息推送弹窗](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/wxoa/message-push.png)
+![微信开发者平台的配置消息推送弹窗](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wxoa/message-push.png)
 
 两个平台的配置对应关系如下：
 

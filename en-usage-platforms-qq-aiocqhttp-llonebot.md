@@ -8,7 +8,7 @@ Connect through the OneBot 11 protocol, you need to select ``OneBot v11`` as the
 
 Installation tutorial for LiteLoaderQQNT: https://llonebot.github.io/zh-CN/guide/getting-started
 
-![Image 1](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
+![Image 1](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/onebot/llonebot/llob_cfg.png)
 
 Make sure the IP address in the address is the address of the host running LangBot (if running on the same network, use 127.0.0.1)
 
@@ -20,7 +20,7 @@ Click on Bots, then click Add
 
 Select `OneBot v11` for `Platform/Adapter Selection`
 
-![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
+![napcat_webui_03](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/qq/onebot/napcat/napcat_webui_03.png)
 
 > [!NOTE]
 > Note, if you have network connection issues involving multiple docker containers, please refer to [Network Configuration Details](en-workshop-network-details)

@@ -4,7 +4,7 @@
 
 LangBot Modelsは、LangBotが公式に提供するモデルサービスです。LangBot Spaceアカウントでローカルインスタンスを初期化すると、利用可能なモデルが自動的にインスタンスに追加され、設定は不要です。すぐに始められるように、一定の無料枠が提供されます。
 
-<img src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/langbot_models.png" alt="langbot_models" />
+<img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/langbot_models.png" alt="langbot_models" />
 
 具体的な利用可能モデルについては、[LangBot Space](https://space.langbot.app/models)をご確認ください。
 
@@ -16,11 +16,11 @@ LangBot Modelsは、LangBotが公式に提供するモデルサービスです�
 
 モデルはパイプラインによってメッセージ処理に使用されます。最初に設定したモデルがデフォルトパイプラインのモデルとして設定されます。
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/arch.png)
 
 複数のモデルを追加して、パイプラインでどのモデルを使用するかを選択できます。
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/model_config.png" alt="model_config" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/model_config.png" alt="model_config" />
 
 これら4つのパラメータを入力します: `モデル名`、`モデルプロバイダー`、`リクエストURL`、`APIキー`、そして送信します。
 
@@ -38,7 +38,7 @@ LangBot Modelsは、LangBotが公式に提供するモデルサービスです�
 
 埋め込みモデルはメッセージのベクトル表現を計算するために使用されます。ナレッジベースを使用する場合は、このモデルを設定してください。
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/embedding_model.png" alt="embedding_model" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/embedding_model.png" alt="embedding_model" />
 
 これら4つのパラメータを入力します: `モデル名`、`モデルプロバイダー`、`リクエストURL`、`APIキー`、そして送信します。その後、ナレッジベースでこのモデルを使用するように設定してください。
 

@@ -9,7 +9,7 @@ LangBot は現在、WeKnora の `ナレッジベース Q&A（chat）` と `エ�
 
 [WeKnora 公式ドキュメント](https://github.com/Tencent/WeKnora) に従って WeKnora サービスをデプロイし、ナレッジベースの作成と文書のアップロードを完了してください。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_api_lead.png)
 
 デプロイ完了後、WeKnora の WebUI（デフォルト `http://localhost:80`）にアクセスし、`設定` -> `API キー` ページで `API キーを生成` をクリックし、コピーして保存してください。
 
@@ -20,7 +20,7 @@ LangBot は現在、WeKnora の `ナレッジベース Q&A（chat）` と `エ�
 
 クリックすると、基本的な URL とキー情報を取得できます。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_api_information.png)
 
 > [!NOTE]
 > **デプロイのヒント**
@@ -29,11 +29,11 @@ LangBot は現在、WeKnora の `ナレッジベース Q&A（chat）` と `エ�
 
 ## WeKnora エージェント情報を取得する
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_agent_lead.png)
 
 「エージェント」ページで、選択したいエージェントをクリックして詳細ページに移動します。`エージェント設定` で `エージェント ID`（`builtin-smart-reasoning` の形式）を確認でき、`ツールリスト` でエージェントが呼び出せるツール名（`web-search`、`file-search` など）を確認できます。LangBot の設定時にこれらの情報が必要になります。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/weknora_other_information.png)
 
 これで WeKnora API に接続するために必要な情報が揃いました。次に、以下の手順に従って LangBot での設定を完了してください。
 
@@ -41,7 +41,7 @@ LangBot は現在、WeKnora の `ナレッジベース Q&A（chat）` と `エ�
 
 LangBot WebUI ページを開き、新しいパイプラインを追加するか、既存のパイプラインで `AI 機能` 設定ページに切り替えます。
 
-![weknora](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
+![weknora](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/weknora/creat_langbot_pipeline.png)
 
 1. `ランナー` で `WeKnora API` を選択します。
 2. ランナーの設定項目に以下を入力します：

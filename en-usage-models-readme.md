@@ -4,7 +4,7 @@
 
 LangBot Models is an official model service provided by LangBot. When you initialize a local instance with your LangBot Space account, available models will be automatically added to your instance without any configuration. You will receive a certain amount of free quota to get started quickly.
 
-<img src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/langbot_models.png" alt="langbot_models" />
+<img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/langbot_models.png" alt="langbot_models" />
 
 For specific available models, please check [LangBot Space](https://space.langbot.app/models).
 
@@ -16,11 +16,11 @@ You can also add models from other sources.
 
 Models will be used by pipelines to process messages. The first model you configure will be set as the model for the default pipeline.
 
-![arch](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/arch.png)
+![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/arch.png)
 
 You can add multiple models, and then select which model to use in the pipeline.
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/model_config.png" alt="model_config" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/model_config.png" alt="model_config" />
 
 Enter these four parameters: `Model Name`, `Model Provider`, `Request URL`, and `API Key`, then submit.
 
@@ -38,7 +38,7 @@ For model capabilities, enable the ones the underlying model actually supports:
 
 Embedding models are used to compute vector representations of messages. If you need to use knowledge bases, please configure this model.
 
-<img width="400px" src="https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/deploy/models/embedding_model.png" alt="embedding_model" />
+<img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/embedding_model.png" alt="embedding_model" />
 
 Enter these four parameters: `Model Name`, `Model Provider`, `Request URL`, and `API Key`, then submit. After that, please configure the knowledge base to use this model.
 

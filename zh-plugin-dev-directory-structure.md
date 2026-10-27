@@ -134,9 +134,9 @@ assets/
 ```markdown
 # MyPlugin
 
-![Example](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/plugin/dev/assets/example.png)
+![Example](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/zh/plugin/dev/assets/example.png)
 
-![Screenshot](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/zh/plugin/dev/assets/screenshot1.png)
+![Screenshot](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/zh/plugin/dev/assets/screenshot1.png)
 ```
 
 **注意：** 插件上传到 LangBot Space 后，资源文件会被自动处理并托管，用户查看 README 时会正确显示图片。

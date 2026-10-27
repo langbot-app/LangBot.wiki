@@ -4,7 +4,7 @@
 
 发布于 2025-12-02 · 作者：LangBot Team
 
-![LangBot 4.6.0 外部知识库教程：集成 Dify 实现 RAG 对话](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/articles/source/images/covers/dify-rag.png)
+![LangBot 4.6.0 外部知识库教程：集成 Dify 实现 RAG 对话](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/source/images/covers/dify-rag.png)
 
 LangBot 4.6.0 引入了外部知识库功能，允许用户将 Dify、RAGFlow 等外部知识检索服务集成到对话流水线中。本教程演示如何将 Dify 知识库与 LangBot 结合，实现基于领域知识的智能对话。
 

@@ -9,11 +9,11 @@ LangBotは、外部サービスと統合・自動管理するための RESTful A
 
 WebUIのサイドバーにある `API Keys` ボタンをクリックして、APIキーを作成します。
 
-![create_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/create_api_key.png)
+![create_api_key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/api/create_api_key.png)
 
 作成後、APIキーをコピーして保存します。
 
-![copy_api_key](https://raw.githubusercontent.com/langbot-app/langbot-docs/main/images/zh/api/copy_api_key.png)
+![copy_api_key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/api/copy_api_key.png)
 
 ## 認証方法
 
