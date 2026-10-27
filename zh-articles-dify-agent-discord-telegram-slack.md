@@ -73,9 +73,9 @@ Please always maintain a friendly and professional attitude. If you need to use 
 
 ![AI Capability Config](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/8f4b3820ed5b-14-langbot-pipeline-ai-capability.png)
 
-选择 **Dify Service API** 作为运行器：
+选择 **Dify Service API** 作为 Runner：
 
-![选择 Dify 运行器](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
+![Select Dify Runner](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/articles/external/efa6fcae9c58-15-langbot-runner-dropdown.png)
 
 填写配置：
 - **Base URL**: `https://api.dify.ai/v1`

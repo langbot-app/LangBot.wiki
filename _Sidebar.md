@@ -144,16 +144,16 @@
 - **浏览**
   - [LangBot 文章](zh-articles-index)
 - **产品动态**
+  - [LangBot 4.11：从消息回复走向事件驱动智能体](zh-articles-langbot-v411-event-driven-agents)
   - [LangBot Cloud 新版上线：多用户 Workspace 也来到开源版](zh-articles-langbot-cloud-multi-user-workspaces)
-- **在线体验**
-  - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
-  - [Telegram：体验 LangBot 沙箱 Agent](zh-articles-langbot-telegram-sandbox-agent)
-  - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
 - **技术解析**
   - [LangBot v4.10.0：Agent 沙箱与技能——让 Agent 真正像开发者一样工作](zh-articles-langbot-v4100-sandbox-skills)
   - [LangBot v4.9.0：知识库全面插件化——RAG 引擎、解析器与无边界知识架构](zh-articles-langbot-v490-rag-plugin-architecture)
   - [深入 LangBot 插件系统：进程隔离、事件驱动与组件化架构](zh-articles-langbot-plugin-system-deep-dive)
 - **教程与集成**
+  - [在飞书里查询 GitHub 更新：Dify Workflow + GPT-6 Astra + LangBot 实战](zh-articles-dify-langbot-github-release-briefing)
+  - [让客服问题走对分支：Dify + LangBot 钉钉、企业微信机器人实战](zh-articles-dify-langbot-support-triage)
+  - [把群公告交给 Dify：用 GPT-6 Astra 和 LangBot 搭建 QQ、飞书写作助手](zh-articles-dify-langbot-writing-assistant)
   - [LangTARS：开源 AI Agent 远程控制电脑 — 支持接入 Dify 和 n8n 工作流](zh-articles-langtars-remote-pc-control-dify-n8n)
   - [5分钟将 DeepSeek R1 接入微信、企业微信与 Discord (免费教程)](zh-articles-connect-deepseek-to-wechat)
   - [5 分钟部署你的 AI 机器人到 Discord、Telegram 和微信](zh-articles-deploy-ai-bot-in-5-minutes)
@@ -161,6 +161,9 @@
   - [用 Langflow 拖拽式工作流构建多平台 AI 机器人](zh-articles-langflow-drag-and-drop-ai-bot)
   - [用 n8n 和 LangBot 构建多平台 AI 聊天机器人](zh-articles-n8n-multi-platform-ai-chatbot)
   - [LangBot 4.6.0 外部知识库教程：集成 Dify 实现 RAG 对话](zh-articles-dify-langbot-rag-knowledge-base)
+  - [Telegram：体验 LangBot 沙箱 Agent](zh-articles-langbot-telegram-sandbox-agent)
+  - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
+  - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
 - **公告**
   - [LangBot 博客正式上线](zh-articles-welcome)
 
@@ -319,12 +322,16 @@
 - **Browse**
   - [LangBot Articles](en-articles-index)
 - **Product Updates**
+  - [LangBot 4.11: Event-Driven Agents, Plugin Runners, and a Workspace Assistant](en-articles-langbot-v411-event-driven-agents)
   - [The new LangBot Cloud is here — and multi-user Workspaces are now in open source](en-articles-langbot-cloud-multi-user-workspaces)
 - **Engineering**
   - [LangBot v4.10.0: Agentic Sandbox & Skills — Letting Your Agent Work Like a Developer](en-articles-langbot-v4100-sandbox-skills)
   - [LangBot v4.9.0: Full RAG Plugin Architecture — Knowledge Without Borders](en-articles-langbot-v490-rag-plugin-architecture)
   - [Deep Dive into the LangBot Plugin System: Process Isolation, Event-Driven Hooks, and Component Architecture](en-articles-langbot-plugin-system-deep-dive)
 - **Tutorials & Integrations**
+  - [Turn GitHub Releases into Telegram Briefings with Dify and LangBot](en-articles-dify-langbot-github-release-briefing)
+  - [Route Support Questions in Discord and LINE with Dify and LangBot](en-articles-dify-langbot-support-triage)
+  - [A Dify Writing Assistant for Discord and Telegram with GPT-6 Astra and LangBot](en-articles-dify-langbot-writing-assistant)
   - [LangTARS: Open-Source AI Agent for Remote PC Control — Works with Dify, n8n & 10+ Messaging Platforms](en-articles-langtars-remote-pc-control-dify-n8n)
   - [How to Connect DeepSeek R1 to WeChat, Discord & Telegram in 5 Minutes (FREE)](en-articles-connect-deepseek-to-wechat)
   - [Deploy Your Own AI Bot to Discord, Telegram & WeChat in 5 Minutes](en-articles-deploy-ai-bot-in-5-minutes)
@@ -486,12 +493,16 @@
 - **一覧**
   - [LangBot 記事](ja-articles-index)
 - **製品アップデート**
+  - [LangBot 4.11：イベント駆動エージェントとプラグイン化された Runner](ja-articles-langbot-v411-event-driven-agents)
   - [新しい LangBot Cloud が公開—オープンソース版もマルチユーザー Workspace に対応](ja-articles-langbot-cloud-multi-user-workspaces)
 - **エンジニアリング**
   - [LangBot v4.10.0：Agent Sandbox と Skills](ja-articles-langbot-v4100-sandbox-skills)
   - [LangBot v4.9.0：完全プラグイン化された RAG アーキテクチャ](ja-articles-langbot-v490-rag-plugin-architecture)
   - [LangBot プラグインシステム詳解：プロセス分離・イベント駆動・コンポーネント設計](ja-articles-langbot-plugin-system-deep-dive)
 - **チュートリアルと連携**
+  - [Turn GitHub Releases into Telegram Briefings with Dify and LangBot](ja-articles-dify-langbot-github-release-briefing)
+  - [Route Support Questions in Discord and LINE with Dify and LangBot](ja-articles-dify-langbot-support-triage)
+  - [A Dify Writing Assistant for Discord and Telegram with GPT-6 Astra and LangBot](ja-articles-dify-langbot-writing-assistant)
   - [LangTARS：Dify・n8n と連携するオープンソース PC 操作 Agent](ja-articles-langtars-remote-pc-control-dify-n8n)
   - [DeepSeek R1 を WeChat・Discord・Telegram に5分で接続する方法](ja-articles-connect-deepseek-to-wechat)
   - [AI Bot を Discord・Telegram・WeChat に5分でデプロイ](ja-articles-deploy-ai-bot-in-5-minutes)
