@@ -99,6 +99,7 @@
 - **插件开发**
   - [插件开发教程](zh-plugin-dev-tutor)
   - [完善配置信息](zh-plugin-dev-basic-info)
+  - [插件权限](zh-plugin-dev-permissions)
   - [插件目录规范](zh-plugin-dev-directory-structure)
   - **组件开发**
     - [添加组件](zh-plugin-dev-components-add)
@@ -118,6 +119,7 @@
 - **插件 SDK API**
   - [上下文 API](zh-plugin-dev-apis-agent-run)
   - [LangBot API](zh-plugin-dev-apis-common)
+  - [工作区 API](zh-plugin-dev-apis-workspace)
   - [LLM 请求配置](zh-plugin-dev-apis-llm-requests)
   - [平台 API](zh-plugin-dev-apis-platform)
   - [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
@@ -283,6 +285,7 @@
 - **Plugin Development**
   - [Plugin Development Tutorial](en-plugin-dev-tutor)
   - [Completing Plugin Configuration Information](en-plugin-dev-basic-info)
+  - [Plugin permissions](en-plugin-dev-permissions)
   - [Plugin Directory Structure](en-plugin-dev-directory-structure)
   - **Component Development**
     - [Adding Components](en-plugin-dev-components-add)
@@ -302,6 +305,7 @@
 - **Plugin SDK API**
   - [Context APIs](en-plugin-dev-apis-agent-run)
   - [LangBot API](en-plugin-dev-apis-common)
+  - [Workspace API](en-plugin-dev-apis-workspace)
   - [LLM request configuration](en-plugin-dev-apis-llm-requests)
   - [Platform APIs](en-plugin-dev-apis-platform)
   - [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
@@ -454,6 +458,7 @@
 - **プラグイン開発**
   - [プラグイン開発チュートリアル](ja-plugin-dev-tutor)
   - [プラグイン設定情報の完成](ja-plugin-dev-basic-info)
+  - [プラグインの権限](ja-plugin-dev-permissions)
   - [プラグインディレクトリ構造](ja-plugin-dev-directory-structure)
   - **コンポーネント開発**
     - [コンポーネントの追加](ja-plugin-dev-components-add)
@@ -473,6 +478,7 @@
 - **プラグイン SDK API**
   - [コンテキスト API](ja-plugin-dev-apis-agent-run)
   - [LangBot API](ja-plugin-dev-apis-common)
+  - [ワークスペース API](ja-plugin-dev-apis-workspace)
   - [LLM リクエスト設定](ja-plugin-dev-apis-llm-requests)
   - [プラットフォーム API](ja-plugin-dev-apis-platform)
   - [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
