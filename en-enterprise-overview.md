@@ -9,7 +9,7 @@ LangBot Enterprise Support is for organizations that need an **official support 
 
 | | Enterprise Support | Enterprise Assurance |
 | --- | --- | --- |
-| Annual fee (USD) | US$2,900 | US$7,500 |
+| Annual fee (USD) | US$599 | US$1,199 |
 | Best for | Funding the project with a formal support relationship | Running LangBot in production |
 | Contract, invoice and annual certificate | ✓ | ✓ |
 | Enterprise tickets, first response within 2 business days | ✓ | ✓ |
@@ -31,4 +31,4 @@ Fees are charged per contracting organization per year, not per seat or deployme
 - [Submit a ticket](en-enterprise-submit-ticket): how subscribers request support
 - [Procurement and activation](en-enterprise-procurement): contracts, invoices and deliverables
 
-To subscribe, email [hello@langbot.app](mailto:hello@langbot.app).
+To subscribe, fill in the [inquiry form](https://langbot.app/en/enterprise#enterprise-contact) with your use case, industry, role and contact details. We reply within 1–2 business days.

@@ -9,7 +9,7 @@ LangBot エンタープライズサポート（LangBot Enterprise Support）は�
 
 | | 企業サポートプラン | 企業保障プラン |
 | --- | --- | --- |
-| 年額（米ドル） | US$2,900 | US$7,500 |
+| 年額（米ドル） | US$599 | US$1,199 |
 | 対象 | 正式なサポート関係を結び、プロジェクトを支援したい企業 | LangBot を本番環境で利用している企業 |
 | 契約書・請求書・年次証明書 | ✓ | ✓ |
 | 企業チケット、2 営業日以内の初回応答 | ✓ | ✓ |
@@ -31,4 +31,4 @@ LangBot エンタープライズサポート（LangBot Enterprise Support）は�
 - [チケットの送信](ja-enterprise-submit-ticket)：契約企業のサポート依頼方法
 - [調達と利用開始](ja-enterprise-procurement)：契約、請求書、提供物
 
-お問い合わせは [hello@langbot.app](mailto:hello@langbot.app) まで。
+お問い合わせは[お問い合わせフォーム](https://langbot.app/ja/enterprise#enterprise-contact)から、利用シーン・業種・お立場・連絡先をご入力ください。1〜2 営業日以内にご連絡します。
