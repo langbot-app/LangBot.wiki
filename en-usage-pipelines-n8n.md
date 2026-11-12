@@ -27,6 +27,8 @@ Select `Webhook` or `On chat message` as the trigger and configure as follows:
 > [!NOTE]
 > If you need streaming responses, set `Response Mode` to `Streaming`.
 >
+> If n8n reports a workflow error in the stream, the n8n Runner marks the run as failed. Text already sent to a streaming channel may remain visible.
+>
 > ![n8n streaming configuration](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_response_model.png)
 
 > [!NOTE]
