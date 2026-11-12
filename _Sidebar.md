@@ -22,6 +22,7 @@
   - [宝塔面板部署](zh-deploy-langbot-one-click-bt)
   - [手动部署](zh-deploy-langbot-manual)
   - [系统环境设置](zh-deploy-settings)
+  - [告警](zh-deploy-alerts)
   - [更新 LangBot](zh-deploy-update)
   - [命令](zh-deploy-command)
 - **配置机器人**
@@ -365,6 +366,7 @@
   - [aaPanel Deployment](en-deploy-langbot-one-click-bt)
   - [Manual Deployment](en-deploy-langbot-manual)
   - [System Environment Settings](en-deploy-settings)
+  - [Alerts](en-deploy-alerts)
   - [Update LangBot](en-deploy-update)
   - [Command](en-deploy-command)
 - **Configure Bots**
@@ -690,6 +692,7 @@
   - [aaPanelデプロイ](ja-deploy-langbot-one-click-bt)
   - [手動デプロイ](ja-deploy-langbot-manual)
   - [システム環境設定](ja-deploy-settings)
+  - [アラート](ja-deploy-alerts)
   - [LangBotの更新](ja-deploy-update)
   - [コマンド](ja-deploy-command)
 - **ボットを設定**
