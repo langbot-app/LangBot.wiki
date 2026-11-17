@@ -281,6 +281,7 @@
 - **核心开发**
   - [AI 助手开发上下文](zh-develop-agent-context)
   - [开发配置](zh-develop-dev-config)
+  - [Artifact 文件接口](zh-develop-artifacts)
   - [调试插件运行时、CLI、SDK](zh-develop-plugin-runtime)
   - [组件架构](zh-develop-comp-arch)
   - [实现一个消息平台适配器](zh-workshop-impl-platform-adapter)
@@ -620,6 +621,7 @@
 - **Core Development**
   - [AI Assistant Context](en-develop-agent-context)
   - [Development Configuration](en-develop-dev-config)
+  - [Artifact file API](en-develop-artifacts)
   - [Debugging Plugin Runtime, CLI, SDK](en-develop-plugin-runtime)
   - [Component Architecture](en-develop-comp-arch)
   - [Implementing a Message Platform Adapter](en-workshop-impl-platform-adapter)
@@ -946,6 +948,7 @@
 - **コア開発**
   - [AI アシスタント開発コンテキスト](ja-develop-agent-context)
   - [開発設定](ja-develop-dev-config)
+  - [Artifact ファイル API](ja-develop-artifacts)
   - [プラグインランタイム、CLI、SDKのデバッグ](ja-develop-plugin-runtime)
   - [コンポーネントアーキテクチャ](ja-develop-comp-arch)
   - [メッセージプラットフォームアダプターの実装](ja-workshop-impl-platform-adapter)
