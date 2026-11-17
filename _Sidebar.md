@@ -16,6 +16,7 @@
   - [数据收集政策](zh-insight-data-collection-policy)
 - **安装部署**
   - [一行命令安装（推荐）](zh-deploy-langbot-one-line)
+  - [使用 lbctl 管理 LangBot](zh-deploy-lbctl)
   - [使用包管理器部署](zh-deploy-langbot-package)
   - [Docker部署](zh-deploy-langbot-docker)
   - [Kubernetes 部署](zh-deploy-langbot-kubernetes)
@@ -362,6 +363,7 @@
   - [Data Collection Policy](en-insight-data-collection-policy)
 - **Installation**
   - [One-Line Install (Recommended)](en-deploy-langbot-one-line)
+  - [Manage LangBot with lbctl](en-deploy-lbctl)
   - [Deploy with Package Manager](en-deploy-langbot-package)
   - [Docker Deployment](en-deploy-langbot-docker)
   - [Kubernetes Deployment](en-deploy-langbot-kubernetes)
@@ -690,6 +692,7 @@
   - [データ収集ポリシー](ja-insight-data-collection-policy)
 - **インストール**
   - [ワンラインインストール（推奨）](ja-deploy-langbot-one-line)
+  - [lbctl で LangBot を管理する](ja-deploy-lbctl)
   - [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
   - [Dockerデプロイ](ja-deploy-langbot-docker)
   - [Kubernetes デプロイ](ja-deploy-langbot-kubernetes)

@@ -6,7 +6,13 @@
 lbctl upgrade --yes
 ```
 
-データをバックアップし、最新の安定版へアップグレードして再起動します。lbctl 自体は `lbctl update`、またはワンラインインストールを再実行して更新できます。
+データをバックアップし、最新の安定版へアップグレードして再起動します。アップグレードに失敗した場合、ネイティブデプロイは自動で元に戻り、Docker デプロイは復旧用にバックアップが残ります。すでに最新バージョンの場合は、その旨を表示するだけで何も変更しません。
+
+- 計画を確認：`lbctl upgrade --dry-run`
+- 指定したバージョンにアップグレード：`lbctl upgrade --version v4.11.8 --yes`
+- lbctl 自体の更新：`lbctl update`、またはワンラインインストールを再実行
+
+詳しくは [lbctl で LangBot を管理する](ja-deploy-lbctl#langbot-のアップグレード)を参照してください。
 
 ## パッケージマネージャー（uvx）を使用
 
@@ -19,6 +25,9 @@ uvx langbot@latest
 このコマンドは最新バージョンのLangBotをダウンロードして起動します。
 
 ## Dockerを使用(またはDockerベースのワンクリックデプロイ)
+
+> [!TIP]
+> `docker compose` でデプロイしたインスタンスは [lbctl に移行](ja-deploy-lbctl#既存の-docker-compose-デプロイを-lbctl-に移行する)できます。移行後は `lbctl upgrade --yes` だけでアップグレードでき、毎回事前にデータがバックアップされます。以下は lbctl を使わない場合の手動の手順です。
 
 LangBotをクローンしたディレクトリで実行してください:
 
