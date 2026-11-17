@@ -16,12 +16,10 @@
 
 ## 部署 LangBot
 
-用 uvx 三行命令搞定：
+用一行命令安装：
 
 ```bash
-mkdir langbot-instance
-cd langbot-instance
-uvx langbot@latest
+curl -fsSL https://langbot.app/install.sh | bash
 ```
 
 访问 `http://127.0.0.1:5300`，注册管理员账号：

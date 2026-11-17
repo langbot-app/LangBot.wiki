@@ -1,7 +1,7 @@
 # Deploy with Package Manager
 
-> [!NOTE]
-> Supports Windows, Linux, Mac OS, etc. Recommended for testing environments and personal use scenarios; production-level environments please use [Docker Deployment](en-deploy-langbot-docker).
+> [!WARNING]
+> For everyday deployments use the [one-line install](en-deploy-langbot-one-line): it sets everything up, starts on boot and upgrades with one command. The uvx method on this page is meant for development and quick experiments only.
 
 LangBot is packaged and released to PyPI. Please install [uv](https://docs.astral.sh/uv/getting-started/installation/), and then run the following command in an empty directory:
 

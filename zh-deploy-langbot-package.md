@@ -1,7 +1,7 @@
 # 使用包管理器部署
 
-> [!NOTE]
-> 支持 Windows、Linux、Mac OS 等系统，推荐在测试环境、个人用途场景使用；生产级环境请使用[Docker部署](zh-deploy-langbot-docker)。
+> [!WARNING]
+> 日常部署请使用[一行命令安装](zh-deploy-langbot-one-line)：自动准备环境、开机自启、一键升级。本页的 uvx 方式仅适合开发调试或临时体验。
 
 LangBot 已打包发布至 PyPI。请安装[uv](https://docs.astral.sh/uv/getting-started/installation/)，然后在空目录下运行以下命令：
 

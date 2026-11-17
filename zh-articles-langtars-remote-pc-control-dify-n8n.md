@@ -45,7 +45,7 @@
 
 ```bash
 # 一行命令部署 LangBot
-uvx langbot@latest
+curl -fsSL https://langbot.app/install.sh | bash
 
 # 插件市场安装 LangTARS，配置模型，开始使用！
 ```
@@ -96,7 +96,7 @@ AI 会像人一样思考，自动拆解复杂任务！
 ### Step 1: 部署 LangBot
 
 ```bash
-uvx langbot@latest
+curl -fsSL https://langbot.app/install.sh | bash
 ```
 
 ### Step 2: 配置聊天平台
@@ -153,7 +153,7 @@ uvx langbot@latest
 **让 AI 成为你忠诚的数字助手，就像 TARS 一样。**
 
 ```bash
-uvx langbot@latest
+curl -fsSL https://langbot.app/install.sh | bash
 ```
 
 **#LangTARS #LangBot #AI助手 #效率工具 #开源**

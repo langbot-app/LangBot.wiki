@@ -1,7 +1,7 @@
 # パッケージマネージャーでのデプロイ
 
-> [!NOTE]
-> Windows、Linux、Mac OSなどをサポート。テスト環境および個人使用シナリオに推奨。本番レベルの環境では[Dockerデプロイ](en-deploy-langbot-docker)を使用してください。
+> [!WARNING]
+> 通常のデプロイには[ワンラインインストール](ja-deploy-langbot-one-line)を使用してください。環境を自動で準備し、自動起動とワンコマンドアップグレードに対応します。このページの uvx 方式は開発・お試し専用です。
 
 LangBotはパッケージ化されてPyPIにリリースされています。[uv](https://docs.astral.sh/uv/getting-started/installation/)をインストールしてから、空のディレクトリで以下のコマンドを実行してください:
 
