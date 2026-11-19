@@ -4,6 +4,8 @@
 
 ![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/arch.png)
 
+运行 `lbctl bot get <bot>` 查看路由 ID，再用 `lbctl bot routes bind <bot> --binding <id> --agent <agent> --dry-run` 预览。确认后用 `--yes` 应用。绑定流水线时可用 `--pipeline`。若有人并发修改了路由，Core 返回冲突，此时可重新读取并核对。
+
 | 平台 | 状态 | 备注  |教程 |
 | ------ | ---- | ---- | ---- |
 | OneBot v11 | ✅ | 使用普通的 QQ 号作为机器人，需要使用独立的协议端，支持 OneBot v11 | [NapCat](zh-usage-platforms-qq-aiocqhttp-napcat) <br> [Lagrange](zh-usage-platforms-qq-aiocqhttp-lagrange) <br> [LiteLoaderQQNT](zh-usage-platforms-qq-aiocqhttp-llonebot) |

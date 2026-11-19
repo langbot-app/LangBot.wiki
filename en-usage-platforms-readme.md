@@ -4,6 +4,8 @@ Bots are used to receive message events from messaging platforms and call pipeli
 
 ![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/arch.png)
 
+Use `lbctl bot get <bot>` to find a route ID. With `lbctl bot routes bind <bot> --binding <id> --agent <agent> --dry-run` you can check a change before applying it with `--yes`. Use `--pipeline` for a Pipeline target. If the binding changes concurrently, Core returns a conflict and the CLI can read the latest configuration.
+
 | Platform | Status | Notes | Tutorial |
 | ------ | ---- | ---- | ---- |
 | Discord | ✅ |  | [Tutorial](en-usage-platforms-discord) |
