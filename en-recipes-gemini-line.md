@@ -1,6 +1,6 @@
 # Build a LINE AI Bot with Gemini
 
-This recipe puts a Gemini model behind a LINE bot. LangBot receives messages from LINE, runs them through a pipeline, and sends the answer back, so you do not write any platform code.
+This recipe puts a Gemini model behind a LINE bot. LangBot receives messages from LINE, runs them through a Chat, and sends the answer back, so you do not write any platform code.
 
 Use Google's Gemini models with LangBot's built-in Agent, including image input when the model supports vision.
 
@@ -21,9 +21,9 @@ LINE calls a webhook, so LangBot needs a public HTTPS URL. LangBot Cloud include
 3. Enable **Tool Use** if the model supports function calling; MCP tools, Skills and the sandbox need it.
 4. Create the key in Google AI Studio. Enable **Vision** on the model if you want the bot to read images.
 
-## 2. Create a pipeline
+## 2. Create a Chat
 
-Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default one) and set **AI** as follows.
+Open **Chats** in the LangBot WebUI, create a Chat (or edit the default one) and set **AI** as follows.
 
 | Field | Value |
 | --- | --- |
@@ -39,7 +39,7 @@ Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default 
 
 ## 4. Bind and test
 
-Open the bot, select the pipeline you created, save and make sure the bot is enabled.
+Open the bot, select the Chat you created, save and make sure the bot is enabled.
 
 Add the official account as a friend with its QR code and send a message.
 
@@ -48,7 +48,7 @@ Add the official account as a friend with its QR code and send a message.
 - Images are ignored: enable **Vision** on the model and check that the platform adapter forwards images.
 - Webhook verification fails: check the URL and that HTTPS works from the public internet.
 - No replies: turn off LINE's auto-reply messages in the Official Account Manager so they do not answer instead of the bot.
-- Check **Monitoring** in the WebUI: every message, pipeline run and error is recorded there.
+- Check **Monitoring** in the WebUI: every message, Chat run and error is recorded there.
 
 ## FAQ
 
@@ -62,7 +62,7 @@ Check the [platform feature matrix](en-insight-platform-features) for what this 
 
 ### Can the same Gemini setup serve other platforms too?
 
-Yes. A pipeline can be bound to many bots, so one configuration can answer on several platforms at once.
+Yes. A Chat can be bound to many bots, so one configuration can answer on several platforms at once.
 
 ## Related guides
 

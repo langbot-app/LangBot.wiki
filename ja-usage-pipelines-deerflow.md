@@ -5,7 +5,7 @@
 
 現在の統合は DeerFlow **2.0 `main` ブランチ**を対象としています。DeerFlow 公式は元の Deep Research フレームワークを `main-1.x` ブランチに移管して継続的にメンテナンスしています。そのため、バージョン 2.0 を使用している場合は、`main` ブランチの公式ドキュメントとバックエンド API を参照してください。
 
-LangBot は現在、DeerFlow を `AI 機能` ランナーとして会話パイプラインに接続し、深度研究とエージェントオーケストレーション機能を提供します。
+LangBot は現在、DeerFlow を `AI 機能` ランナーとしてチャットに接続し、深度研究とエージェントオーケストレーション機能を提供します。
 
 ## DeerFlow のデプロイ
 
@@ -25,7 +25,7 @@ LangBot は現在、DeerFlow を `AI 機能` ランナーとして会話パイ�
 
 ## LangBot の設定
 
-LangBot WebUI ページを開き、新しいパイプラインを追加するか、既存のパイプラインで `AI 機能` 設定ページに切り替えます。
+LangBot WebUI ページを開き、新しいチャットを追加するか、既存のチャットで `AI 機能` 設定ページに切り替えます。
 
 ![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
@@ -47,7 +47,7 @@ LangBot WebUI ページを開き、新しいパイプラインを追加するか
 > - DeerFlow 側で対応する機能が有効になっている場合にのみ、`計画モード` または `サブエージェント` 関連オプションを有効にすることをお勧めします。そうでない場合、期待される効果が得られない可能性があります。
 > - LangBot は DeerFlow 2.0 が推奨する `config.configurable` ランタイムパラメータを送信すると同時に、上位の最新バージョンとの連携を容易にするために後方互換性の旧フィールドを保持します。
 
-完了後、パイプラインで DeerFlow を使用して深度研究とインテリジェント Q&A を完了できます。
+完了後、チャットで DeerFlow を使用して深度研究とインテリジェント Q&A を完了できます。
 
 ## よくある質問
 
@@ -56,4 +56,4 @@ LangBot WebUI ページを開き、新しいパイプラインを追加するか
 - **`DeerFlow API` を選択できない**：現在の LangBot バージョンがこのランナーをサポートしているか確認してください。サポートされていない場合は、DeerFlow ランナーを含むバージョンにアップグレードしてください。
 - **DeerFlow 設定項目の意味**：ランタイムパラメータと機能に関する DeerFlow 公式ドキュメントを参照するか、DeerFlow コミュニティに推奨設定を相談してください。
 
-パイプラインの一般的な設定の詳細については、[会話パイプライン設定の変更](ja-usage-pipelines-readme) を参照してください。
+チャットの一般的な設定の詳細については、[チャット設定の変更](ja-usage-pipelines-readme) を参照してください。

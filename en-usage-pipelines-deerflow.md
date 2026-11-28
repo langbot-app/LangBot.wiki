@@ -5,7 +5,7 @@ The framework is built on LangGraph with a configurable workflow engine, support
 
 Current integration targets DeerFlow **2.0 `main` branch**. The DeerFlow official team has migrated the original Deep Research framework to the `main-1.x` branch for ongoing maintenance. Therefore, if you are using version 2.0, please refer to the official documentation and backend API of the `main` branch.
 
-LangBot currently supports DeerFlow as an `AI Capabilities` runner, bringing deep research and agent orchestration capabilities to your conversation pipelines.
+LangBot currently supports DeerFlow as an `AI Capabilities` runner, bringing deep research and agent orchestration capabilities to your Chats.
 
 ## Deploying DeerFlow
 
@@ -25,7 +25,7 @@ After deployment, please confirm that DeerFlow has started normally and note its
 
 ## Configuring LangBot
 
-Open the LangBot WebUI page, add a new pipeline or switch to the `AI Capabilities` configuration page in an existing pipeline.
+Open the LangBot WebUI page, add a new Chat or switch to the `AI Capabilities` configuration page in an existing Chat.
 
 ![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
@@ -47,7 +47,7 @@ Open the LangBot WebUI page, add a new pipeline or switch to the `AI Capabilitie
 > - It is only recommended to enable `Planning Mode` or `Sub-Agent` related options if the corresponding capabilities have been enabled on the DeerFlow side, otherwise the expected effects may not be achieved.
 > - LangBot will send both the `config.configurable` runtime parameters recommended by DeerFlow 2.0 and retain backward-compatible legacy fields for easier integration with upstream recent versions.
 
-After completion, you can use DeerFlow in the pipeline to complete deep research and intelligent Q&A.
+After completion, you can use DeerFlow in the Chat to complete deep research and intelligent Q&A.
 
 ## Frequently Asked Questions
 
@@ -56,4 +56,4 @@ After completion, you can use DeerFlow in the pipeline to complete deep research
 - **Cannot select `DeerFlow API`**: Please verify that your current LangBot version supports this runner; if not supported, please upgrade to a version that includes the DeerFlow runner.
 - **Meaning of DeerFlow configuration items**: Please refer to the DeerFlow official documentation regarding runtime parameters and capabilities, or consult the DeerFlow community for recommended configurations.
 
-For more pipeline general configuration instructions, please refer to [Modifying Conversation Pipeline Configuration](en-usage-pipelines-readme).
+For more general Chat configuration instructions, please refer to [Modifying Chat Configuration](en-usage-pipelines-readme).

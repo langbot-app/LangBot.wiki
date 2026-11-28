@@ -1,6 +1,6 @@
 # 接入 Coze API
 
-本文仅说明如何在 Coze 平台获取 Token 与 Bot ID，并将其填写到 LangBot 流水线配置中。
+本文仅说明如何在 Coze 平台获取 Token 与 Bot ID，并将其填写到 LangBot 聊天配置中。
 
 ## 1. 获取 Token 与 Bot ID
 
@@ -23,20 +23,20 @@
 
 ## 2. 在 LangBot 中填写配置
 
-1. 打开 LangBot WebUI，进入一个流水线的配置页面（或新建流水线后进入配置页面）。
+1. 打开 LangBot WebUI，进入一个聊天的配置页面（或新建聊天后进入配置页面）。
 2. 在“AI 能力”中选择运行器为 `Coze API`。
 3. 在运行器的配置项中，填写：
    - token：粘贴你在 Coze 平台复制的 API Token
    - bot_id：粘贴对应机器人的 Bot ID
    - 请根据您使用的 Coze 站点选择 `API 基础 URL`：coze.cn 请填写 `https://api.coze.cn`；coze.com 请填写 `https://api.coze.com`
 
-    ![流水线配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze08.png)
+    ![聊天配置](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/coze/coze08.png)
 4. 点击“保存”完成配置。
 
-完成后，你即可在该流水线中调用 Coze 机器人完成对话处理。
+完成后，你即可在该聊天中调用 Coze 机器人完成对话处理。
 
 ## 常见问题
 - 保存失败或调用报错：请确认 token 与 bot_id 是否正确且未包含多余空格。
 - 无法选择 `Coze API`：请确认当前版本是否已支持该运行器；若尚未支持，请升级到包含 Coze 运行器的版本。
 
-更多流水线通用配置说明，请参考[修改对话流水线配置](zh-usage-pipelines-readme)。
+更多聊天通用配置说明，请参考[修改聊天配置](zh-usage-pipelines-readme)。

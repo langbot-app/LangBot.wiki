@@ -1,6 +1,6 @@
 # Connect Langflow to WeCom Intelligent Bot
 
-This recipe puts your Langflow app behind a WeCom Intelligent Bot bot. LangBot receives messages from WeCom Intelligent Bot, runs them through a pipeline, and sends the answer back, so you do not write any platform code.
+This recipe puts your Langflow app behind a WeCom Intelligent Bot bot. LangBot receives messages from WeCom Intelligent Bot, runs them through a Chat, and sends the answer back, so you do not write any platform code.
 
 Langflow builds agents and flows with a drag-and-drop editor. LangBot runs a flow through the Langflow API for every message.
 
@@ -20,9 +20,9 @@ Long connection mode needs no public callback URL. The alternative callback-URL 
 2. Create an API key under **Settings**.
 3. Copy the **Flow ID** from **Share → API access**.
 
-## 2. Create a pipeline
+## 2. Create a Chat
 
-Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default one) and set **AI** as follows. If the runner is not listed, install the official runner plugin from **Plugins** or the [LangBot Space marketplace](https://space.langbot.app/market).
+Open **Chats** in the LangBot WebUI, create a Chat (or edit the default one) and set **AI** as follows. If the runner is not listed, install the official runner plugin from **Plugins** or the [LangBot Space marketplace](https://space.langbot.app/market).
 
 | Field | Value |
 | --- | --- |
@@ -38,7 +38,7 @@ Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default 
 
 ## 4. Bind and test
 
-Open the bot, select the pipeline you created, save and make sure the bot is enabled.
+Open the bot, select the Chat you created, save and make sure the bot is enabled.
 
 Find the bot in the WeCom client, chat with it directly, then add it to a group chat and mention it.
 
@@ -46,7 +46,7 @@ Find the bot in the WeCom client, chat with it directly, then add it to a group 
 
 - Connection refused: `http://localhost:7860` only works when Langflow runs on the same host and network namespace as LangBot.
 - The long-connection Secret differs from the callback Token/EncodingAESKey. Switching the API mode to callback URL invalidates existing long connections.
-- Check **Monitoring** in the WebUI: every message, pipeline run and error is recorded there.
+- Check **Monitoring** in the WebUI: every message, Chat run and error is recorded there.
 
 ## FAQ
 
@@ -60,7 +60,7 @@ Yes. Enable streaming on the bot; the AI back end must also stream. See the [pla
 
 ### Can the same Langflow setup serve other platforms too?
 
-Yes. A pipeline can be bound to many bots, so one configuration can answer on several platforms at once.
+Yes. A Chat can be bound to many bots, so one configuration can answer on several platforms at once.
 
 ## Related guides
 

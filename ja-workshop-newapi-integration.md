@@ -37,7 +37,7 @@ docker run --name new-api -d --restart always \
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model.png)
 
-2. **パイプラインで新しく設定したモデルを選択**
+2. **チャットで新しく設定したモデルを選択**
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model2.png)
 

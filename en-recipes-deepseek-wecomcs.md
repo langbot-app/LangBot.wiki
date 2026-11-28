@@ -1,6 +1,6 @@
 # Build a WeCom Customer Service AI Bot with DeepSeek
 
-This recipe puts a DeepSeek model behind a WeCom Customer Service bot. LangBot receives messages from WeCom Customer Service, runs them through a pipeline, and sends the answer back, so you do not write any platform code.
+This recipe puts a DeepSeek model behind a WeCom Customer Service bot. LangBot receives messages from WeCom Customer Service, runs them through a Chat, and sends the answer back, so you do not write any platform code.
 
 Use DeepSeek models directly with LangBot's built-in Agent: no separate agent platform needed, with optional knowledge bases, MCP tools and Skills.
 
@@ -21,9 +21,9 @@ Customer Service delivers events to a callback URL, so LangBot needs a public HT
 3. Enable **Tool Use** if the model supports function calling; MCP tools, Skills and the sandbox need it.
 4. Typical model IDs are `deepseek-chat` and `deepseek-reasoner`; check DeepSeek's documentation for the current list.
 
-## 2. Create a pipeline
+## 2. Create a Chat
 
-Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default one) and set **AI** as follows.
+Open **Chats** in the LangBot WebUI, create a Chat (or edit the default one) and set **AI** as follows.
 
 | Field | Value |
 | --- | --- |
@@ -39,7 +39,7 @@ Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default 
 
 ## 4. Bind and test
 
-Open the bot, select the pipeline you created, save and make sure the bot is enabled.
+Open the bot, select the Chat you created, save and make sure the bot is enabled.
 
 Open the customer service link or scan the QR code in WeChat and send a message.
 
@@ -47,7 +47,7 @@ Open the customer service link or scan the QR code in WeChat and send a message.
 
 - 401 errors: the API key is wrong or has no balance in the DeepSeek console.
 - Welcome messages can only be sent when WeChat supplies a `welcome_code`, and only once before it expires.
-- Check **Monitoring** in the WebUI: every message, pipeline run and error is recorded there.
+- Check **Monitoring** in the WebUI: every message, Chat run and error is recorded there.
 
 ## FAQ
 
@@ -61,7 +61,7 @@ Check the [platform feature matrix](en-insight-platform-features) for what this 
 
 ### Can the same DeepSeek setup serve other platforms too?
 
-Yes. A pipeline can be bound to many bots, so one configuration can answer on several platforms at once.
+Yes. A Chat can be bound to many bots, so one configuration can answer on several platforms at once.
 
 ## Related guides
 

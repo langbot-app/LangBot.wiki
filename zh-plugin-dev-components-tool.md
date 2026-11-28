@@ -161,7 +161,7 @@ langbot-plugin  # 默认已存在
 httpx
 ```
 
-现在在插件目录执行命令`lbp run`，启动调试。在 LangBot 中配置支持工具调用的模型，并在对应流水线上选择使用该模型，即可使用该工具。
+现在在插件目录执行命令`lbp run`，启动调试。在 LangBot 中配置支持工具调用的模型，并在对应聊天上选择使用该模型，即可使用该工具。
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/tool_use_in_chat.png" />
 

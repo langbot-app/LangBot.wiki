@@ -13,7 +13,7 @@ After publishing your application, go to the `Access API` page of your applicati
 
 ![Dify Application API Key](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/dify/dify_sv_api_01.png)
 
-Save the API server and API key for configuring LangBot's pipeline `AI Capability`.
+Save the API server and API key for configuring the `AI Capability` of a LangBot Chat.
 
 > [!NOTE]
 > **The above is an example for Dify cloud service version. If you are using the self-hosted community version, please use your own Dify service address as the `base-url` in LangBot, and add `/v1` as the path.**
@@ -22,7 +22,7 @@ Save the API server and API key for configuring LangBot's pipeline `AI Capabilit
 
 ## Configuring LangBot
 
-Open the LangBot WebUI page, add a new pipeline or switch to the AI capability configuration page in an existing pipeline.
+Open the LangBot WebUI page, add a new Chat or switch to the AI capability configuration page in an existing Chat.
 
 ![Setting Development Item](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/dify/dify_sv_api_02.png)
 
@@ -34,5 +34,5 @@ Open the LangBot WebUI page, add a new pipeline or switch to the AI capability c
 >
 > ## Output Processing
 >
-> When using a workflow application or Agent application, if you enable `track-function-calls` in LangBot's pipeline `Output Processing`, a message of `calling function xxx` will be output to the user when Dify executes each tool call.  
+> When using a workflow application or Agent application, if you enable `track-function-calls` in the LangBot Chat's `Output Processing`, a message of `calling function xxx` will be output to the user when Dify executes each tool call.  
 > However, if you are using `ChatFlow` under the `chat` application (Chat Assistant -> Workflow Orchestration), it will only output the text returned by the Answer (direct reply) node regardless of the settings.

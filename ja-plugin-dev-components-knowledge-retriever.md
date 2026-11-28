@@ -273,4 +273,4 @@ search_mode = self.config.get('search_mode', 'embedding')
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
 
-保存後、LangBotパイプラインでこのナレッジベースを選択できます。
+保存後、LangBotのチャットでこのナレッジベースを選択できます。

@@ -37,7 +37,7 @@ After deployment, open `http://server-IP:3000` to configure New API.
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model.png)
 
-2. **Select the newly configured model in the pipeline**
+2. **Select the newly configured model in the Chat**
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model2.png)
 

@@ -1,6 +1,6 @@
 # Build a a website chat widget AI Bot with Ollama
 
-This recipe puts a Ollama model behind a a website chat widget bot. LangBot receives messages from a website chat widget, runs them through a pipeline, and sends the answer back, so you do not write any platform code.
+This recipe puts a Ollama model behind a a website chat widget bot. LangBot receives messages from a website chat widget, runs them through a Chat, and sends the answer back, so you do not write any platform code.
 
 Run open models locally with Ollama and serve them through LangBot's built-in Agent, so conversations never leave your machines.
 
@@ -20,9 +20,9 @@ Visitors' browsers talk to LangBot directly, so LangBot must be reachable at a p
 2. In LangBot, open **Models** and add an LLM model with the provider set to Ollama and the request URL pointing at your Ollama server (by default port `11434`).
 3. If LangBot runs in Docker, `localhost` is the container itself: use the host's address (for example `host.docker.internal`) instead.
 
-## 2. Create a pipeline
+## 2. Create a Chat
 
-Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default one) and set **AI** as follows.
+Open **Chats** in the LangBot WebUI, create a Chat (or edit the default one) and set **AI** as follows.
 
 | Field | Value |
 | --- | --- |
@@ -33,12 +33,12 @@ Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default 
 
 ## 3. Create the a website chat widget bot
 
-1. Create a bot with the **Web Page Bot** adapter and bind a pipeline.
+1. Create a bot with the **Web Page Bot** adapter and bind a Chat.
 2. Copy the embed code into your site and replace `localhost:5300` with LangBot's public address.
 
 ## 4. Bind and test
 
-Open the bot, select the pipeline you created, save and make sure the bot is enabled.
+Open the bot, select the Chat you created, save and make sure the bot is enabled.
 
 Open the page with the widget and start a conversation.
 
@@ -46,7 +46,7 @@ Open the page with the widget and start a conversation.
 
 - Small local models may not support tool calling well; leave **Tool Use** off for models that do not support it.
 - The widget does not load: the embed code still points at `localhost`, or the LangBot address is not served over HTTPS.
-- Check **Monitoring** in the WebUI: every message, pipeline run and error is recorded there.
+- Check **Monitoring** in the WebUI: every message, Chat run and error is recorded there.
 
 ## FAQ
 
@@ -60,7 +60,7 @@ Check the [platform feature matrix](en-insight-platform-features) for what this 
 
 ### Can the same Ollama setup serve other platforms too?
 
-Yes. A pipeline can be bound to many bots, so one configuration can answer on several platforms at once.
+Yes. A Chat can be bound to many bots, so one configuration can answer on several platforms at once.
 
 ## Related guides
 

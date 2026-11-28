@@ -16,4 +16,4 @@
 
 <img src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/shengsuanyun-integration/add-llm-model.png" alt="添加模型" />
 
-现在即可在流水线中选择使用该模型。
+现在即可在聊天中选择使用该模型。

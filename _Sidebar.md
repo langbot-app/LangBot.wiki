@@ -27,6 +27,7 @@
   - [告警](zh-deploy-alerts)
   - [更新 LangBot](zh-deploy-update)
   - [命令](zh-deploy-command)
+  - [系统命令](zh-deploy-system-commands)
 - **配置机器人**
   - [机器人 (Bots)](zh-usage-platforms-readme)
   - **企业微信**
@@ -58,7 +59,7 @@
   - [HTTP 通用接入](zh-usage-platforms-http-bot)
 - **配置 AI 能力**
   - [模型 (Models)](zh-usage-models-readme)
-  - [对话流水线 (Pipelines)](zh-usage-pipelines-readme)
+  - [聊天 (Chat)](zh-usage-pipelines-readme)
   - **Agent 平台**
     - [在 LangBot 上使用 Dify](zh-usage-pipelines-dify)
     - [在 LangBot 上使用 n8n](zh-usage-pipelines-n8n)
@@ -277,7 +278,7 @@
   - [工作区 API](zh-plugin-dev-apis-workspace)
   - [LLM 请求配置](zh-plugin-dev-apis-llm-requests)
   - [平台 API](zh-plugin-dev-apis-platform)
-  - [流水线事件和 API](zh-plugin-dev-apis-pipeline-events)
+  - [消息生命周期事件和 API](zh-plugin-dev-apis-pipeline-events)
   - [消息平台实体](zh-plugin-dev-apis-messages)
   - [插件技术细节](zh-plugin-dev-apis-tech-details)
 - **核心开发**
@@ -374,6 +375,7 @@
   - [Alerts](en-deploy-alerts)
   - [Update LangBot](en-deploy-update)
   - [Command](en-deploy-command)
+  - [System commands](en-deploy-system-commands)
 - **Configure Bots**
   - [Bots](en-usage-platforms-readme)
   - [Discord](en-usage-platforms-discord)
@@ -403,7 +405,7 @@
     - [Personal WeChat (OpenClaw)](en-usage-platforms-wechat-weixin)
 - **AI Configuration**
   - [Models](en-usage-models-readme)
-  - [Pipelines](en-usage-pipelines-readme)
+  - [Chat](en-usage-pipelines-readme)
   - **Agent Platforms**
     - [Using Dify with LangBot](en-usage-pipelines-dify)
     - [Using n8n with LangBot](en-usage-pipelines-n8n)
@@ -619,7 +621,7 @@
   - [Workspace API](en-plugin-dev-apis-workspace)
   - [LLM request configuration](en-plugin-dev-apis-llm-requests)
   - [Platform APIs](en-plugin-dev-apis-platform)
-  - [Pipeline Events and APIs](en-plugin-dev-apis-pipeline-events)
+  - [Message Lifecycle Events and APIs](en-plugin-dev-apis-pipeline-events)
   - [Message Platform Entities](en-plugin-dev-apis-messages)
   - [Plugin Technical Details](en-plugin-dev-apis-tech-details)
 - **Core Development**
@@ -703,6 +705,7 @@
   - [アラート](ja-deploy-alerts)
   - [LangBotの更新](ja-deploy-update)
   - [コマンド](ja-deploy-command)
+  - [システムコマンド](ja-deploy-system-commands)
 - **ボットを設定**
   - [ボット（Bots）](ja-usage-platforms-readme)
   - [Discord](ja-usage-platforms-discord)
@@ -732,7 +735,7 @@
     - [個人 WeChat（OpenClaw）](ja-usage-platforms-wechat-weixin)
 - **AI 設定**
   - [モデル (Models)](ja-usage-models-readme)
-  - [対話パイプライン (Pipelines)](ja-usage-pipelines-readme)
+  - [チャット (Chat)](ja-usage-pipelines-readme)
   - **Agent プラットフォーム**
     - [LangBotでのDifyの使用](ja-usage-pipelines-dify)
     - [LangBotでのn8nの使用](ja-usage-pipelines-n8n)
@@ -948,7 +951,7 @@
   - [ワークスペース API](ja-plugin-dev-apis-workspace)
   - [LLM リクエスト設定](ja-plugin-dev-apis-llm-requests)
   - [プラットフォーム API](ja-plugin-dev-apis-platform)
-  - [パイプラインイベントとAPI](ja-plugin-dev-apis-pipeline-events)
+  - [メッセージライフサイクルイベントとAPI](ja-plugin-dev-apis-pipeline-events)
   - [メッセージプラットフォームエンティティ](ja-plugin-dev-apis-messages)
   - [プラグイン技術詳細](ja-plugin-dev-apis-tech-details)
 - **コア開発**

@@ -19,7 +19,7 @@ LangBot can call tools from MCP servers. Once an MCP server is added, the built-
 > Earlier versions split the remote mode into separate `http` (Streamable HTTP) and `sse` options; these are now unified into a single `remote` mode, with the transport auto-detected by the backend. Existing `http` / `sse` rows in the database are normalized to `remote` on upgrade, and their connection args (URL, headers, timeout) are preserved unchanged.
 
 > [!NOTE]
-> MCP tools require the pipeline to use the **built-in Agent**, with a model that has **tool use enabled** — see [Models](en-usage-models-readme). External runners (Dify, n8n, Langflow, Coze, etc.) use their own tool mechanisms.
+> MCP tools require the Chat to use the **built-in Agent**, with a model that has **tool use enabled** — see [Models](en-usage-models-readme). External runners (Dify, n8n, Langflow, Coze, etc.) use their own tool mechanisms.
 
 ## Installing an MCP Server
 
@@ -43,14 +43,14 @@ After saving, toggle the switch on the card to connect. Click the card to see de
 
 <img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp05.png" alt="MCP server detail" />
 
-## Enabling in a Pipeline
+## Enabling in a Chat
 
-Once an MCP server is added, the pipeline extension config decides which servers the Agent can see:
+Once an MCP server is added, the Chat's extension config decides which servers the Agent can see:
 
 - Enable "all MCP servers", or
 - Bind only specific MCP servers
 
-Tools from unbound servers won't appear in that pipeline's tool list.
+Tools from unbound servers won't appear in that Chat's tool list.
 
 ## Advanced: stdio MCP
 
@@ -112,4 +112,4 @@ A remote MCP server can be submitted to the marketplace with **Share to Space** 
 | stdio MCP stuck connecting | Box Runtime status; `startup_timeout_sec` may be too short |
 | Dependency install fails | Sandbox network permission; dependency files are correct |
 | Local files inaccessible | `host_path` exists; it's inside `allowed_mount_roots` |
-| Agent doesn't see MCP tools | Pipeline uses built-in Agent; model has tool use enabled; MCP is bound on the pipeline |
+| Agent doesn't see MCP tools | Chat uses built-in Agent; model has tool use enabled; MCP is bound on the Chat |

@@ -22,4 +22,4 @@ TokenPony（小马算力）提供统一的API，可以通过单一端点访问�
 
 ![model](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/tokenpony-integration/add-model.png)
 
-现在即可在流水线中选择使用该模型。
+现在即可在聊天中选择使用该模型。

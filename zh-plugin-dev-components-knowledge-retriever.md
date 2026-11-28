@@ -274,4 +274,4 @@ search_mode = self.config.get('search_mode', 'embedding')
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/knowledge_retriever_config.png" />
 
-保存后即可在 LangBot 流水线中选用该知识库。
+保存后即可在 LangBot 聊天中选用该知识库。

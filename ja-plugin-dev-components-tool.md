@@ -160,7 +160,7 @@ langbot-plugin  # デフォルトで既に存在
 httpx
 ```
 
-次に、プラグインディレクトリでコマンド`lbp run`を実行してデバッグを開始します。LangBotでツール呼び出しをサポートするモデルを設定し、対応するパイプラインでそのモデルの使用を選択してこのツールを使用します。
+次に、プラグインディレクトリでコマンド`lbp run`を実行してデバッグを開始します。LangBotでツール呼び出しをサポートするモデルを設定し、対応するチャットでそのモデルの使用を選択してこのツールを使用します。
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/tool_use_in_chat.png" />
 

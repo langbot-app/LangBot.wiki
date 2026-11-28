@@ -19,7 +19,7 @@ LangBot は MCP サーバー由来のツールを利用できます。MCP サー
 > 以前のバージョンではリモートモードを `http`（Streamable HTTP）と `sse` の 2 つに分けていましたが、現在は単一の `remote` に統合され、トランスポートはバックエンドが自動検出します。データベース内の既存 `http` / `sse` レコードはアップグレード時に `remote` へ正規化され、接続パラメータ（URL、ヘッダー、タイムアウト）はそのまま保持されます。
 
 > [!NOTE]
-> MCP ツールを使うには、パイプラインで**組み込み Agent** を選択し、**ツール使用が有効化されたモデル**を使用する必要があります。[モデル](ja-usage-models-readme)を参照。Dify、n8n、Langflow、Coze などの外部 Runner は各プラットフォームのツール機構を使います。
+> MCP ツールを使うには、チャットで**組み込み Agent** を選択し、**ツール使用が有効化されたモデル**を使用する必要があります。[モデル](ja-usage-models-readme)を参照。Dify、n8n、Langflow、Coze などの外部 Runner は各プラットフォームのツール機構を使います。
 
 ## MCP サーバーをインストール
 
@@ -43,14 +43,14 @@ LangBot は MCP サーバー由来のツールを利用できます。MCP サー
 
 <img width="400px" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/mcp/mcp05.png" alt="MCP サーバー詳細" />
 
-## パイプラインで有効化
+## チャットで有効化
 
-MCP サーバーを追加したあと、パイプライン拡張設定で Agent から見える MCP を決めます：
+MCP サーバーを追加したあと、チャットの拡張設定で Agent から見える MCP を決めます：
 
 - 「すべての MCP サーバーを有効化」をオン、または
 - 指定した MCP サーバーのみをバインド
 
-バインドしていない MCP のツールはそのパイプラインのツール一覧に入りません。
+バインドしていない MCP のツールはそのチャットのツール一覧に入りません。
 
 ## 高度な設定：stdio MCP
 
@@ -111,4 +111,4 @@ stdio MCP は Box Runtime によってホストされます。接続前に LangB
 | stdio MCP が接続中のまま | Box Runtime の状態、`startup_timeout_sec` が短すぎないか |
 | 依存インストールに失敗 | sandbox がネットワークを許可しているか、依存ファイルが正しいか |
 | ローカルファイルにアクセスできない | `host_path` が存在し、`allowed_mount_roots` 内にあるか |
-| Agent が MCP ツールを認識しない | パイプラインで組み込み Agent を使っているか、モデルでツール使用を有効にしているか、MCP がパイプラインにバインドされているか |
+| Agent が MCP ツールを認識しない | チャットで組み込み Agent を使っているか、モデルでツール使用を有効にしているか、MCP がチャットにバインドされているか |

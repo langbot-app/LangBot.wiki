@@ -6,7 +6,7 @@ LangBotは現在、n8nワークフローの`Webhook`ノードを通じてワー�
 
 ## ランナーとしてのn8nの使用
 
-既存のパイプラインの設定ページを開くか、新しいパイプライン(推奨)を作成して設定ページを開いてください。`AI`で`n8n Workflow API`をランナーとして選択します。
+既存のチャットの設定ページを開くか、新しいチャット(推奨)を作成して設定ページを開いてください。`AI`で`n8n Workflow API`をランナーとして選択します。
 
 ![ランナーとしてのn8n](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_runner.png)
 
@@ -32,7 +32,7 @@ LangBotは現在、n8nワークフローの`Webhook`ノードを通じてワー�
 > ![n8nストリーミング設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_response_model.png)
 
 > [!NOTE]
-> 認証は、LangBotのパイプライン設定の認証方法に対応しており、必要に応じて変更できます。
+> 認証は、LangBotのチャット設定の認証方法に対応しており、必要に応じて変更できます。
 >
 > ![n8nワークフロー設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_auth.png)
 
@@ -45,6 +45,6 @@ n8nのワークフローレスポンスコンテンツについては、`Respond
 
 ![n8nワークフローレスポンス設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/n8n/config_respond.png)
 
-`Response Body`のレスポンスコンテンツキー名は、LangBotのパイプライン設定の`出力キー名`と一致する必要があります。
+`Response Body`のレスポンスコンテンツキー名は、LangBotのチャット設定の`出力キー名`と一致する必要があります。
 
 n8nワークフロー設定の完了後、上部の`Active`をクリックしてワークフローを有効にしてください。

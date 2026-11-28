@@ -5,7 +5,7 @@
 
 当前适配面向 DeerFlow **2.0 `main` 分支**。DeerFlow 官方已将原始 Deep Research 框架迁移到 `main-1.x` 分支持续维护，因此如果你使用的是 2.0 版本，请以 `main` 分支的官方文档和后端 API 为准。
 
-LangBot 目前支持将 DeerFlow 作为 `AI 能力` 运行器接入对话流水线，为你的 Bot 带来深度研究和智能体编排能力。
+LangBot 目前支持将 DeerFlow 作为 `AI 能力` 运行器接入聊天，为你的 Bot 带来深度研究和智能体编排能力。
 
 ## 部署 DeerFlow
 
@@ -24,7 +24,7 @@ LangBot 目前支持将 DeerFlow 作为 `AI 能力` 运行器接入对话流水�
 
 ## 配置 LangBot
 
-打开 LangBot WebUI 页面，添加一个新的流水线或在已有流水线中切换到 `AI 能力` 配置页面。
+打开 LangBot WebUI 页面，添加一个新的聊天或在已有聊天中切换到 `AI 能力` 配置页面。
 
 ![deerflow](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/pipelines/deerflow/creat_langbot_pipeline.png)
 
@@ -46,7 +46,7 @@ LangBot 目前支持将 DeerFlow 作为 `AI 能力` 运行器接入对话流水�
 > - 只有在 DeerFlow 侧已启用相应能力时，才建议开启 `计划模式` 或 `子智能体` 相关选项，否则可能不会产生预期效果。
 > - LangBot 会同时发送 DeerFlow 2.0 推荐的 `config.configurable` 运行时参数，并保留向后兼容的旧字段，便于对接上游近期版本。
 
-完成后，你即可在该流水线中使用 DeerFlow 完成深度研究和智能问答。
+完成后，你即可在该聊天中使用 DeerFlow 完成深度研究和智能问答。
 
 ## 常见问题
 

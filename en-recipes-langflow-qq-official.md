@@ -1,6 +1,6 @@
 # Connect Langflow to QQ Official Bot
 
-This recipe puts your Langflow app behind a QQ Official Bot bot. LangBot receives messages from QQ Official Bot, runs them through a pipeline, and sends the answer back, so you do not write any platform code.
+This recipe puts your Langflow app behind a QQ Official Bot bot. LangBot receives messages from QQ Official Bot, runs them through a Chat, and sends the answer back, so you do not write any platform code.
 
 Langflow builds agents and flows with a drag-and-drop editor. LangBot runs a flow through the Langflow API for every message.
 
@@ -20,9 +20,9 @@ The QQ Official Bot API (webhook) requires a public IP and working HTTPS. LangBo
 2. Create an API key under **Settings**.
 3. Copy the **Flow ID** from **Share → API access**.
 
-## 2. Create a pipeline
+## 2. Create a Chat
 
-Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default one) and set **AI** as follows. If the runner is not listed, install the official runner plugin from **Plugins** or the [LangBot Space marketplace](https://space.langbot.app/market).
+Open **Chats** in the LangBot WebUI, create a Chat (or edit the default one) and set **AI** as follows. If the runner is not listed, install the official runner plugin from **Plugins** or the [LangBot Space marketplace](https://space.langbot.app/market).
 
 | Field | Value |
 | --- | --- |
@@ -38,7 +38,7 @@ Open **Pipelines** in the LangBot WebUI, create a pipeline (or edit the default 
 
 ## 4. Bind and test
 
-Open the bot, select the pipeline you created, save and make sure the bot is enabled.
+Open the bot, select the Chat you created, save and make sure the bot is enabled.
 
 As a sandbox member, message the bot in a private chat or @mention it in a sandbox group.
 
@@ -46,7 +46,7 @@ As a sandbox member, message the bot in a private chat or @mention it in a sandb
 
 - Connection refused: `http://localhost:7860` only works when Langflow runs on the same host and network namespace as LangBot.
 - Saving the request address fails: the domain is not reachable over HTTPS or the path does not end with `/bots/<bot id>`.
-- Check **Monitoring** in the WebUI: every message, pipeline run and error is recorded there.
+- Check **Monitoring** in the WebUI: every message, Chat run and error is recorded there.
 
 ## FAQ
 
@@ -60,7 +60,7 @@ Check the [platform feature matrix](en-insight-platform-features) for what this 
 
 ### Can the same Langflow setup serve other platforms too?
 
-Yes. A pipeline can be bound to many bots, so one configuration can answer on several platforms at once.
+Yes. A Chat can be bound to many bots, so one configuration can answer on several platforms at once.
 
 ## Related guides
 

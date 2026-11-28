@@ -160,7 +160,7 @@ langbot-plugin  # Already exists by default
 httpx
 ```
 
-Now execute the command `lbp run` in the plugin directory to start debugging. Configure a model that supports tool calling in LangBot and select to use that model on the corresponding pipeline to use this tool.
+Now execute the command `lbp run` in the plugin directory to start debugging. Configure a model that supports tool calling in LangBot and select to use that model in the corresponding Chat to use this tool.
 
 <img width="600" src="https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/plugin/dev/components/tool_use_in_chat.png" />
 

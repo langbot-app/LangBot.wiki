@@ -33,11 +33,11 @@ LangBot Cloud またはセルフホストの LangBot インスタンスを開き
 - 「ボット名」欄にボットの名前を入力します。
 - プラットフォームアダプターのドロップダウンを開き、`Mattermost` を選択します。
 - Mattermost インスタンスのアドレスと、先ほど作成したボットアカウントのトークンを入力します。
-- （任意）パイプラインまたは AI プロバイダーがストリーミング出力に対応していない場合は、このオプションを無効にします。
+- （任意）チャットまたは AI プロバイダーがストリーミング出力に対応していない場合は、このオプションを無効にします。
 - 右上の「送信（Submit）」をクリックすると、ボットの編集画面が開きます。
 
 ![LangBot に Mattermost ボットを追加し、インスタンスのアドレスとトークンを入力する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_add_new.png)
 
-既存のパイプラインを紐付け、必要に応じてルーティングを設定し、右上の「保存（Save）」をクリックします。
+既存のチャットを紐付け、必要に応じてルーティングを設定し、右上の「保存（Save）」をクリックします。
 
-![パイプラインを紐付けて Mattermost ボットの設定を保存する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)
+![チャットを紐付けて Mattermost ボットの設定を保存する](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/mattermost/Mattermost_langbot_deploy.png)

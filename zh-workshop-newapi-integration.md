@@ -37,7 +37,7 @@ docker run --name new-api -d --restart always \
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model.png)
 
-2. **流水线选择使用刚才配置的模型**
+2. **在聊天中选择刚才配置的模型**
 
 ![](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/workshop/newapi-integration/model2.png)
 
