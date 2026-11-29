@@ -10,6 +10,7 @@ Plugins consist of one or more components that provide different functionalities
 - Knowledge Engines (KnowledgeEngine): Provide knowledge base indexing and retrieval capabilities for LangBot, managing document ingestion, retrieval, and deletion.
 - Parsers (Parser): Parse binary files such as PDF, Word, etc. into structured text before document ingestion, for use by Knowledge Engines.
 - Pages (Page): Register custom visual pages in the LangBot WebUI sidebar, providing admin panels, data displays, and interactive interfaces.
+- Webhooks (Webhook): Give the plugin a public HTTP URL that receives pushes from external systems, for example to message users proactively.
 
 ## Adding Components
 
@@ -76,3 +77,4 @@ For detailed usage of each component, please refer to:
 - [KnowledgeEngine](en-plugin-dev-components-knowledge-engine)
 - [Parser](en-plugin-dev-components-parser)
 - [Page](en-plugin-dev-components-page)
+- [Webhook](en-plugin-dev-components-webhook)

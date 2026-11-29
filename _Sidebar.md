@@ -266,6 +266,7 @@
     - [组件：知识引擎](zh-plugin-dev-components-knowledge-engine)
     - [组件：解析器](zh-plugin-dev-components-parser)
     - [组件：页面](zh-plugin-dev-components-page)
+    - [组件：Webhook](zh-plugin-dev-components-webhook)
   - [代码规范指南](zh-plugin-dev-style)
   - [认证插件与共享运行](zh-plugin-certified-plugins)
   - **发布插件**
@@ -609,6 +610,7 @@
     - [Component: Knowledge Engine](en-plugin-dev-components-knowledge-engine)
     - [Component: Parser](en-plugin-dev-components-parser)
     - [Component: Page](en-plugin-dev-components-page)
+    - [Component: Webhook](en-plugin-dev-components-webhook)
   - [Code Style Guide](en-plugin-dev-style)
   - [Certified plugins and shared runtime](en-plugin-certified-plugins)
   - **Publish Plugin**
@@ -939,6 +941,7 @@
     - [コンポーネント: 知識エンジン](ja-plugin-dev-components-knowledge-engine)
     - [コンポーネント: パーサー](ja-plugin-dev-components-parser)
     - [コンポーネント：ページ](ja-plugin-dev-components-page)
+    - [コンポーネント：Webhook](ja-plugin-dev-components-webhook)
   - [コードスタイルガイド](ja-plugin-dev-style)
   - [認証プラグインと共有実行](ja-plugin-certified-plugins)
   - **プラグインを配布**

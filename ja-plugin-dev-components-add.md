@@ -10,6 +10,7 @@
 - RAGエンジン(KnowledgeEngine): LangBotにナレッジベースのインデックス作成と検索機能を提供し、ドキュメントの取り込み、検索、削除を管理します。
 - パーサー(Parser): ドキュメント取り込みの前にPDF、Wordなどのバイナリファイルを構造化テキストに解析し、RAGエンジンで使用できるようにします。
 - ページ(Page): LangBot WebUIのサイドバーにカスタムビジュアルページを登録し、管理パネルやデータ表示などのインタラクティブなインターフェースを提供します。
+- Webhook: プラグインに公開 HTTP URL を提供し、外部システムからのプッシュを受け取ります。ユーザーへの能動的なメッセージ送信などに利用できます。
 
 ## コンポーネントの追加
 
@@ -76,3 +77,4 @@ Component EventListener generated successfully.
 - [KnowledgeEngine](ja-plugin-dev-components-knowledge-engine)
 - [Parser](ja-plugin-dev-components-parser)
 - [Page](ja-plugin-dev-components-page)
+- [Webhook](ja-plugin-dev-components-webhook)
