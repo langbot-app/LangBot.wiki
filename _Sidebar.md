@@ -17,6 +17,7 @@
 - **安装部署**
   - [一行命令安装（推荐）](zh-deploy-langbot-one-line)
   - [使用 lbctl 管理 LangBot](zh-deploy-lbctl)
+  - [MCP 服务](zh-deploy-mcp-server)
   - [使用包管理器部署](zh-deploy-langbot-package)
   - [Docker部署](zh-deploy-langbot-docker)
   - [Kubernetes 部署](zh-deploy-langbot-kubernetes)
@@ -30,6 +31,7 @@
   - [系统命令](zh-deploy-system-commands)
 - **配置机器人**
   - [机器人 (Bots)](zh-usage-platforms-readme)
+  - [主动消息](zh-usage-platforms-proactive-messages)
   - **企业微信**
     - [企业微信](zh-usage-platforms-wecom-wecom)
     - [企业微信客服](zh-usage-platforms-wecom-wecomcs)
@@ -60,6 +62,7 @@
 - **配置 AI 能力**
   - [模型 (Models)](zh-usage-models-readme)
   - [聊天 (Chat)](zh-usage-pipelines-readme)
+  - [工作流](zh-usage-workflows)
   - **Agent 平台**
     - [在 LangBot 上使用 Dify](zh-usage-pipelines-dify)
     - [在 LangBot 上使用 n8n](zh-usage-pipelines-n8n)
@@ -366,6 +369,7 @@
 - **Installation**
   - [One-Line Install (Recommended)](en-deploy-langbot-one-line)
   - [Manage LangBot with lbctl](en-deploy-lbctl)
+  - [MCP server](en-deploy-mcp-server)
   - [Deploy with Package Manager](en-deploy-langbot-package)
   - [Docker Deployment](en-deploy-langbot-docker)
   - [Kubernetes Deployment](en-deploy-langbot-kubernetes)
@@ -379,6 +383,7 @@
   - [System commands](en-deploy-system-commands)
 - **Configure Bots**
   - [Bots](en-usage-platforms-readme)
+  - [Proactive messages](en-usage-platforms-proactive-messages)
   - [Discord](en-usage-platforms-discord)
   - [Telegram](en-usage-platforms-telegram)
   - [Slack](en-usage-platforms-slack)
@@ -407,6 +412,7 @@
 - **AI Configuration**
   - [Models](en-usage-models-readme)
   - [Chat](en-usage-pipelines-readme)
+  - [Workflows](en-usage-workflows)
   - **Agent Platforms**
     - [Using Dify with LangBot](en-usage-pipelines-dify)
     - [Using n8n with LangBot](en-usage-pipelines-n8n)
@@ -697,6 +703,7 @@
 - **インストール**
   - [ワンラインインストール（推奨）](ja-deploy-langbot-one-line)
   - [lbctl で LangBot を管理する](ja-deploy-lbctl)
+  - [MCP サーバー](ja-deploy-mcp-server)
   - [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
   - [Dockerデプロイ](ja-deploy-langbot-docker)
   - [Kubernetes デプロイ](ja-deploy-langbot-kubernetes)
@@ -710,6 +717,7 @@
   - [システムコマンド](ja-deploy-system-commands)
 - **ボットを設定**
   - [ボット（Bots）](ja-usage-platforms-readme)
+  - [能動メッセージ](ja-usage-platforms-proactive-messages)
   - [Discord](ja-usage-platforms-discord)
   - [Telegram](ja-usage-platforms-telegram)
   - [Slack](ja-usage-platforms-slack)
@@ -738,6 +746,7 @@
 - **AI 設定**
   - [モデル (Models)](ja-usage-models-readme)
   - [チャット (Chat)](ja-usage-pipelines-readme)
+  - [ワークフロー](ja-usage-workflows)
   - **Agent プラットフォーム**
     - [LangBotでのDifyの使用](ja-usage-pipelines-dify)
     - [LangBotでのn8nの使用](ja-usage-pipelines-n8n)

@@ -9,6 +9,8 @@ Alerts are **off by default**, LangBot Cloud included: nothing is evaluated or s
 | Rule | Default trigger | Recovery |
 | --- | --- | --- |
 | Chat failures | At least 5 failures of one Chat within 10 minutes | No new failure for 15 minutes |
+| Agent run failures | At least 5 failed runs of one Agent within 10 minutes (debug runs excluded) | No new failure for 15 minutes |
+| Workflow run failures | At least 3 failed runs of one [workflow](en-usage-workflows) within 10 minutes (test runs excluded) | No new failure for 15 minutes |
 | Model call failures | At least 10 failures of one model within 10 minutes | No new failure for 15 minutes |
 | Bot stopped with an error | A platform adapter exits with an error (fires on the first one) | The bot starts again |
 
