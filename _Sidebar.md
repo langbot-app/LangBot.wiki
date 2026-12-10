@@ -9,7 +9,7 @@
 <summary>指南</summary>
 
 - **快速开始**
-  - [欢迎访问 LangBot 文档](zh-insight-guide)
+  - [LangBot 文档](zh-insight-guide)
   - [故障排查](zh-insight-troubleshooting)
   - [特性规格](zh-insight-features)
   - [社区资源](zh-insight-community)
@@ -64,6 +64,7 @@
   - [模型 (Models)](zh-usage-models-readme)
   - [聊天 (Chat)](zh-usage-pipelines-readme)
   - [工作流](zh-usage-workflows)
+  - [工作区助手](zh-usage-workspace-assistant)
   - **Agent 平台**
     - [在 LangBot 上使用 Dify](zh-usage-pipelines-dify)
     - [在 LangBot 上使用 n8n](zh-usage-pipelines-n8n)
@@ -362,7 +363,7 @@
 <summary>Guides</summary>
 
 - **Quick Start**
-  - [Welcome to LangBot Documentation](en-insight-guide)
+  - [LangBot Documentation](en-insight-guide)
   - [Troubleshooting](en-insight-troubleshooting)
   - [Features](en-insight-features)
   - [Community Resources](en-insight-community)
@@ -415,6 +416,7 @@
   - [Models](en-usage-models-readme)
   - [Chat](en-usage-pipelines-readme)
   - [Workflows](en-usage-workflows)
+  - [Workspace Assistant](en-usage-workspace-assistant)
   - **Agent Platforms**
     - [Using Dify with LangBot](en-usage-pipelines-dify)
     - [Using n8n with LangBot](en-usage-pipelines-n8n)
@@ -697,7 +699,7 @@
 <summary>ガイド</summary>
 
 - **クイックスタート**
-  - [LangBotドキュメントへようこそ](ja-insight-guide)
+  - [LangBot ドキュメント](ja-insight-guide)
   - [トラブルシューティング](ja-insight-troubleshooting)
   - [機能](ja-insight-features)
   - [コミュニティリソース](ja-insight-community)
@@ -750,6 +752,7 @@
   - [モデル (Models)](ja-usage-models-readme)
   - [チャット (Chat)](ja-usage-pipelines-readme)
   - [ワークフロー](ja-usage-workflows)
+  - [ワークスペースアシスタント](ja-usage-workspace-assistant)
   - **Agent プラットフォーム**
     - [LangBotでのDifyの使用](ja-usage-pipelines-dify)
     - [LangBotでのn8nの使用](ja-usage-pipelines-n8n)

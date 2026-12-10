@@ -4,12 +4,12 @@ This GitHub Wiki is automatically synchronized from [LangBot/docs](https://githu
 
 ## 简体中文
 
-[欢迎访问 LangBot 文档](zh-insight-guide)
+[LangBot 文档](zh-insight-guide)
 
 ## English
 
-[Welcome to LangBot Documentation](en-insight-guide)
+[LangBot Documentation](en-insight-guide)
 
 ## 日本語
 
-[LangBotドキュメントへようこそ](ja-insight-guide)
+[LangBot ドキュメント](ja-insight-guide)
