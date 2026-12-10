@@ -32,6 +32,7 @@
 - **配置机器人**
   - [机器人 (Bots)](zh-usage-platforms-readme)
   - [主动消息](zh-usage-platforms-proactive-messages)
+  - [推送链接](zh-usage-platforms-push-links)
   - **企业微信**
     - [企业微信](zh-usage-platforms-wecom-wecom)
     - [企业微信客服](zh-usage-platforms-wecom-wecomcs)
@@ -384,6 +385,7 @@
 - **Configure Bots**
   - [Bots](en-usage-platforms-readme)
   - [Proactive messages](en-usage-platforms-proactive-messages)
+  - [Push links](en-usage-platforms-push-links)
   - [Discord](en-usage-platforms-discord)
   - [Telegram](en-usage-platforms-telegram)
   - [Slack](en-usage-platforms-slack)
@@ -718,6 +720,7 @@
 - **ボットを設定**
   - [ボット（Bots）](ja-usage-platforms-readme)
   - [能動メッセージ](ja-usage-platforms-proactive-messages)
+  - [プッシュリンク](ja-usage-platforms-push-links)
   - [Discord](ja-usage-platforms-discord)
   - [Telegram](ja-usage-platforms-telegram)
   - [Slack](ja-usage-platforms-slack)
