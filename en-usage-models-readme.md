@@ -14,6 +14,8 @@ You can also add models from other sources.
 
 ### LLM Model
 
+For the native **Anthropic** provider, you can discover available Claude model IDs with **Scan models**. Set the base URL to `https://api.anthropic.com` and use an API key scoped to a workspace.
+
 Models will be used by Chats to process messages. The first model you configure will be set as the model for the default Chat.
 
 ![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/arch.png)

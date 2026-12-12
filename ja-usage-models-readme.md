@@ -14,6 +14,8 @@ LangBot Modelsは、LangBotが公式に提供するモデルサービスです�
 
 ### 対話モデル (LLM Model)
 
+ネイティブの **Anthropic** プロバイダでは、モデルのスキャンで利用可能な Claude のモデル ID を取得できます。ベース URL に `https://api.anthropic.com` を指定し、ワークスペースに紐づいた API キーを使用してください。
+
 モデルはチャットによってメッセージ処理に使用されます。最初に設定したモデルがデフォルトチャットのモデルとして設定されます。
 
 ![arch](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/models/arch.png)
