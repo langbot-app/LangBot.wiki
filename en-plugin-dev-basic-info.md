@@ -192,7 +192,7 @@ String array.
 
 ### type: integer
 
-Integer type.
+Integer type. `int` is an alias of `integer` and is stored as a number.
 
 ```yaml
 - name: progress
@@ -202,7 +202,7 @@ Integer type.
 
 ### type: float
 
-Float type.
+Float type. `number` is an alias of `float` and is stored as a number.
 
 ```yaml
 - name: temperature
@@ -212,7 +212,7 @@ Float type.
 
 ### type: boolean
 
-Boolean type.
+Boolean type. `bool` is an alias of `boolean`. The string `"false"` is stored as false.
 
 ```yaml
 - name: is_enabled

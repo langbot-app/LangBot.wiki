@@ -192,7 +192,7 @@ spec:
 
 ### type: integer
 
-整数。
+整数。`int` 是 `integer` 的别名，保存为数字。
 
 ```yaml
 - name: progress
@@ -202,7 +202,7 @@ spec:
 
 ### type: float
 
-浮点数。
+浮点数。`number` 是 `float` 的别名，保存为数字。
 
 ```yaml
 - name: temperature
@@ -212,7 +212,7 @@ spec:
 
 ### type: boolean
 
-布尔值。
+布尔值。`bool` 是 `boolean` 的别名。字符串 `"false"` 会保存为 false。
 
 ```yaml
 - name: is_enabled

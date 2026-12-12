@@ -192,7 +192,7 @@ spec:
 
 ### type: integer
 
-整数型。
+整数型。`int` は `integer` の別名で、数値として保存されます。
 
 ```yaml
 - name: progress
@@ -202,7 +202,7 @@ spec:
 
 ### type: float
 
-浮動小数点型。
+浮動小数点型。`number` は `float` の別名で、数値として保存されます。
 
 ```yaml
 - name: temperature
@@ -212,7 +212,7 @@ spec:
 
 ### type: boolean
 
-ブール型。
+ブール型。`bool` は `boolean` の別名です。文字列 `"false"` は false として保存されます。
 
 ```yaml
 - name: is_enabled
