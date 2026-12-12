@@ -58,6 +58,7 @@
   - [Slack](zh-usage-platforms-slack)
   - [Mattermost](zh-usage-platforms-mattermost)
   - [LINE](zh-usage-platforms-line)
+  - [WhatsApp](zh-usage-platforms-whatsapp)
   - [页面机器人](zh-usage-platforms-webpage)
   - [HTTP 通用接入](zh-usage-platforms-http-bot)
 - **配置 AI 能力**
@@ -392,6 +393,7 @@
   - [Slack](en-usage-platforms-slack)
   - [Mattermost](en-usage-platforms-mattermost)
   - [LINE](en-usage-platforms-line)
+  - [WhatsApp](en-usage-platforms-whatsapp)
   - [Web Page Bot](en-usage-platforms-webpage)
   - [HTTP Bot](en-usage-platforms-http-bot)
   - [KOOK](en-usage-platforms-kook)
@@ -728,6 +730,7 @@
   - [Slack](ja-usage-platforms-slack)
   - [Mattermost](ja-usage-platforms-mattermost)
   - [LINE](ja-usage-platforms-line)
+  - [WhatsApp](ja-usage-platforms-whatsapp)
   - [ウェブページボット](ja-usage-platforms-webpage)
   - [HTTP ボット](ja-usage-platforms-http-bot)
   - [KOOK](ja-usage-platforms-kook)

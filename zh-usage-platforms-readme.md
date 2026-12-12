@@ -56,6 +56,7 @@
 | Slack | ✅ |  | [教程](zh-usage-platforms-slack) |
 | Mattermost | ✅ | 适用于开源版、免费版、专业版、企业版 | [教程](zh-usage-platforms-mattermost) |
 | LINE | ✅ |  | [教程](zh-usage-platforms-line) |
+| WhatsApp | ✅ | 接入 WhatsApp Business Cloud API（Meta 官方 API），社区维护 | [教程](zh-usage-platforms-whatsapp) |
 | KOOK | ✅ |  | [教程](zh-usage-platforms-kook) |
 | 页面机器人 | ✅ | 将聊天组件嵌入网站 | [教程](zh-usage-platforms-webpage) |
 
