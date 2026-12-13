@@ -426,6 +426,7 @@
     - [Integrating Coze API](en-usage-pipelines-coze)
     - [Using WeKnora with LangBot](en-usage-pipelines-weknora)
     - [Using DeerFlow with LangBot](en-usage-pipelines-deerflow)
+    - [Using Katonic with LangBot](en-usage-pipelines-katonic)
   - [Knowledge Base](en-usage-knowledge-readme)
   - [MCP Server](en-usage-mcp-readme)
   - **Sandbox**
