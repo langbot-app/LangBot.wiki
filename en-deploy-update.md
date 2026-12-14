@@ -1,5 +1,7 @@
 # Update LangBot
 
+At startup, LangBot compares only the first three numeric components of the release and installed versions (major, minor and patch). It announces newer releases within the same major version and skips major upgrades.
+
 ## Using the one-line install (lbctl)
 
 ```bash
