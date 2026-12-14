@@ -59,6 +59,7 @@
   - [Mattermost](zh-usage-platforms-mattermost)
   - [LINE](zh-usage-platforms-line)
   - [WhatsApp](zh-usage-platforms-whatsapp)
+  - [Zalo Bot](zh-usage-platforms-zalo)
   - [页面机器人](zh-usage-platforms-webpage)
   - [HTTP 通用接入](zh-usage-platforms-http-bot)
 - **配置 AI 能力**
@@ -394,6 +395,7 @@
   - [Mattermost](en-usage-platforms-mattermost)
   - [LINE](en-usage-platforms-line)
   - [WhatsApp](en-usage-platforms-whatsapp)
+  - [Zalo Bot](en-usage-platforms-zalo)
   - [Web Page Bot](en-usage-platforms-webpage)
   - [HTTP Bot](en-usage-platforms-http-bot)
   - [KOOK](en-usage-platforms-kook)
@@ -732,6 +734,7 @@
   - [Mattermost](ja-usage-platforms-mattermost)
   - [LINE](ja-usage-platforms-line)
   - [WhatsApp](ja-usage-platforms-whatsapp)
+  - [Zalo Bot](ja-usage-platforms-zalo)
   - [ウェブページボット](ja-usage-platforms-webpage)
   - [HTTP ボット](ja-usage-platforms-http-bot)
   - [KOOK](ja-usage-platforms-kook)
