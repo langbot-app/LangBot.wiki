@@ -11,16 +11,18 @@
 
 ### 起動前の確認
 
-サンドボックス、stdio MCP ホスティング、Skill の追加/編集を使う場合は、`all` profile で起動してください:
+サンドボックス、stdio MCP ホスティング、Skill の追加/編集を使う場合は、`default` profile で起動してください:
 
 ```bash
-docker compose --profile all up -d
+docker compose --profile default up -d
 ```
+
+HTML レンダリングサービスも起動するには、`--profile all` を使用してください。
 
 サービス状態を確認します:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 ```
 
 通常は次のサービスが表示されます:
@@ -58,7 +60,7 @@ Get-Process -Id <PID>
 古い LangBot、プラグインランタイム、テストプロセスであることを確認できた場合は停止し、再起動します:
 
 ```bash
-docker compose --profile all up -d
+docker compose --profile default up -d
 ```
 
 停止できないプロセスの場合は、`docker-compose.yaml` の該当ポートマッピングを変更してください。
@@ -73,7 +75,7 @@ docker compose --profile all up -d
 
 #### 主な原因
 
-- `--profile all` または `--profile box` で起動していない。
+- `--profile default` または `--profile box` で起動していない。
 - `langbot_box` が起動していない。
 - Docker Desktop または現在のユーザーが Docker にアクセスできない。
 - Linux で現在のユーザーに Docker socket への権限がない。
@@ -83,7 +85,7 @@ docker compose --profile all up -d
 `langbot_box` が起動しているか確認します:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 docker logs langbot_box --tail 100
 ```
 
@@ -104,7 +106,7 @@ docker info
 その後、コンテナを再作成します:
 
 ```bash
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 ### Box root のマウントに失敗する
@@ -136,7 +138,7 @@ LANGBOT_BOX_ROOT=/host_mnt/c/Users/<user>/code/projects/langbot/LangBot/docker/d
 ディレクトリが存在することを確認し、コンテナを再作成します:
 
 ```bash
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 Core の `docker/data/config.yaml` に `box.local.host_root` や `box.local.allowed_mount_roots` を記述する必要はありません（旧キーは非推奨警告を出して無視されます）。
@@ -168,17 +170,17 @@ box:
 Linux/macOS:
 
 ```bash
-docker compose --profile all stop langbot langbot_box
+docker compose --profile default stop langbot langbot_box
 docker rm -f $(docker ps -aq --filter "name=langbot-box-mcp-shared")
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 Windows PowerShell:
 
 ```powershell
-docker compose --profile all stop langbot langbot_box
+docker compose --profile default stop langbot langbot_box
 docker ps -a --filter "name=langbot-box-mcp-shared" --format "{{.Names}}" | ForEach-Object { docker rm -f $_ }
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 MCP のコールドスタート完了後、MCP 管理ページで対象サーバーが `connected` になり、ツール数が `0` ではないことを確認します。
@@ -225,7 +227,7 @@ docker logs langbot_box --tail 200
 
 ```bash
 docker pull rockchin/langbot:latest
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 既定以外のタグを意図的に使う場合は、`docker-compose.yaml` の `langbot`、`langbot_plugin_runtime`、`langbot_box` の 3 箇所をすべて同じタグに変更してください。
@@ -235,7 +237,7 @@ docker compose --profile all up -d --force-recreate
 修正後は、次の確認を行うことを推奨します:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 docker inspect langbot langbot_plugin_runtime langbot_box --format '{{.Name}} {{.Config.Image}} {{.State.Status}}'
 ```
 

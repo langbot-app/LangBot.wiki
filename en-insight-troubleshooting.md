@@ -11,16 +11,18 @@ The commands below assume you are running them from `LangBot/docker`.
 
 ### Preflight Checks
 
-If you need the sandbox, stdio MCP hosting, or Skill add/edit features, start LangBot with the `all` profile:
+If you need the sandbox, stdio MCP hosting, or Skill add/edit features, start LangBot with the `default` profile:
 
 ```bash
-docker compose --profile all up -d
+docker compose --profile default up -d
 ```
+
+Use `--profile all` instead to include the HTML renderer.
 
 Check service status:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 ```
 
 You should see:
@@ -58,7 +60,7 @@ Get-Process -Id <PID>
 If it is an old LangBot, plugin runtime, or test process, stop it and start LangBot again:
 
 ```bash
-docker compose --profile all up -d
+docker compose --profile default up -d
 ```
 
 If the process cannot be stopped, change the matching port mapping in `docker-compose.yaml`.
@@ -73,7 +75,7 @@ If the process cannot be stopped, change the matching port mapping in `docker-co
 
 #### Common Causes
 
-- LangBot was not started with `--profile all` or `--profile box`.
+- LangBot was not started with `--profile default` or `--profile box`.
 - `langbot_box` is not running.
 - Docker Desktop or the current user cannot access Docker.
 - On Linux, the current user does not have permission to access the Docker socket.
@@ -83,7 +85,7 @@ If the process cannot be stopped, change the matching port mapping in `docker-co
 Make sure `langbot_box` is running:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 docker logs langbot_box --tail 100
 ```
 
@@ -104,7 +106,7 @@ docker info
 Then recreate the containers:
 
 ```bash
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 ### Box Root Mount Fails
@@ -136,7 +138,7 @@ LANGBOT_BOX_ROOT=/host_mnt/c/Users/<user>/code/projects/langbot/LangBot/docker/d
 Make sure the directory exists, then recreate the containers:
 
 ```bash
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 Core does not need any `box.local.host_root` or `box.local.allowed_mount_roots` entries in `docker/data/config.yaml` (legacy keys are ignored with a deprecation warning).
@@ -168,17 +170,17 @@ Then stop LangBot and Box, remove the old shared sandbox, and recreate the conta
 Linux/macOS:
 
 ```bash
-docker compose --profile all stop langbot langbot_box
+docker compose --profile default stop langbot langbot_box
 docker rm -f $(docker ps -aq --filter "name=langbot-box-mcp-shared")
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 Windows PowerShell:
 
 ```powershell
-docker compose --profile all stop langbot langbot_box
+docker compose --profile default stop langbot langbot_box
 docker ps -a --filter "name=langbot-box-mcp-shared" --format "{{.Names}}" | ForEach-Object { docker rm -f $_ }
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 After the MCP servers finish cold starting, check the MCP management page. Target servers should show `connected` and a non-zero tool count.
@@ -225,7 +227,7 @@ Keep the three LangBot service image tags consistent, then pull and recreate:
 
 ```bash
 docker pull rockchin/langbot:latest
-docker compose --profile all up -d --force-recreate
+docker compose --profile default up -d --force-recreate
 ```
 
 If you intentionally deploy a non-default tag, update all three image entries in `docker-compose.yaml`: `langbot`, `langbot_plugin_runtime`, and `langbot_box`.
@@ -235,7 +237,7 @@ If you intentionally deploy a non-default tag, update all three image entries in
 After applying a fix, run a full check:
 
 ```bash
-docker compose --profile all ps
+docker compose --profile default ps
 docker inspect langbot langbot_plugin_runtime langbot_box --format '{{.Name}} {{.Config.Image}} {{.State.Status}}'
 ```
 
