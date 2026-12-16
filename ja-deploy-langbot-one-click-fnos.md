@@ -1,0 +1,42 @@
+# fnOS デプロイ
+
+[fnOS](https://www.fnnas.com/)のアプリセンターから LangBot をインストールします。すべて GUI で操作でき、コマンドラインは不要です。
+
+> [!NOTE]
+> インストール時に必要なランタイム依存関係が自動的に導入されます。初回設定には 5〜10 分ほどかかり、その間 Web ページを開けない場合があります。再インストールやアプリの再起動はせず、完了までお待ちください。
+
+## アプリセンターを開く
+
+fnOS のデスクトップからアプリセンターを開きます。
+
+## 検索してインストール
+
+検索ボックスに `LangBot` と入力し、検索結果からインストールを開始します。
+
+![LangBot を検索](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/fnos_install_01.png)
+
+ライセンス同意にチェックを入れ、次へ進みます。
+
+![ライセンスへの同意](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/fnos_install_02.png)
+
+## アクセスポートを設定
+
+Web アクセスポートの既定値は `5300` です。そのままにするか変更して、次へ進みます。
+
+![アクセスポートの設定](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/fnos_install_03.png)
+
+## 初回設定時間を確認
+
+初回設定に必要な時間の確認項目にチェックを入れ、次へ進んでインストールを開始します。
+
+![初回設定の案内](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/fnos_install_04.png)
+
+## LangBot を開く
+
+インストールが完了してボタンが開く操作に変わったら、クリックして WebUI を開きます。
+
+![インストール完了](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/fnos_install_05.png)
+
+初回アクセス時に管理者アカウントを作成します。初期化が終われば、Web 画面から設定できます。
+
+次に、[メッセージプラットフォームの設定](ja-usage-platforms-readme)ページを引き続きお読みください。
