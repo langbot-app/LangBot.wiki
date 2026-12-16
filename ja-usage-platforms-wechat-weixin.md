@@ -21,6 +21,9 @@ LangBot は WeChat のワンクリックスキャンログインをサポート�
 
 ![スキャンして接続](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
 
+> [!NOTE]
+> スマートフォンの WeChat に数字が表示された場合、LangBot のスキャン画面は数字の入力欄に切り替わります。スマートフォンに表示された数字を入力して **続行** をクリックしてください。数字が違う場合は再入力を求められ、何度も間違えた場合はしばらくしてから再度スキャンしてください。
+
 5. 認証成功後、トークンとアカウント ID がフォームに**自動入力**されます
 
 ![設定自動入力](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)

@@ -21,6 +21,9 @@ LangBot supports one-click scan login for WeChat, automatically filling in crede
 
 ![Scan and Connect](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_scan_connect.png)
 
+> [!NOTE]
+> If WeChat shows a number on your phone, the LangBot scan dialog switches to a number field. Enter the number shown on your phone and click **Continue**. A wrong number asks you to enter it again; after too many wrong numbers, scan again later.
+
 5. After authorization, the token and account ID will be **auto-filled** in the form
 
 ![Config Auto Fill](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/bots/wexin/wexin_config_auto_fill.png)
