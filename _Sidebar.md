@@ -332,6 +332,7 @@
   - [Telegram：体验 LangBot 沙箱 Agent](zh-articles-langbot-telegram-sandbox-agent)
   - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
   - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
+  - [LangBot Agent Team 接入 OceanBase PowerContext 的跨沙箱交接实测](zh-articles-powercontext-handoff)
 - **公告**
   - [LangBot 博客正式上线](zh-articles-welcome)
 
