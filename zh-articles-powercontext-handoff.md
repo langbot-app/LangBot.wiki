@@ -1,7 +1,5 @@
 # LangBot Agent Team 接入 OceanBase PowerContext 的跨沙箱交接实测
 
-本文同步自 LangBot Blog。 [阅读 Blog 原文](https://langbot.app/zh/blog/powercontext-handoff).
-
 发布于 2026-12-21 · 作者：huanghuoguoguo
 
 我们给 Reader 派了一张验收卡，要求它沿用上一张卡的验收单号。但这次换了 Agent，也换了一只全新的离线 Docker 沙箱，新卡里没有写单号：
