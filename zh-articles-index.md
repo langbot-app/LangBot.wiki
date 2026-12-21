@@ -34,4 +34,5 @@
 
 ## 公告
 
+- [LangBot 登上 GitHub Trending 第一](zh-articles-github-trending-2026-12) — 2026-12-21
 - [LangBot 博客正式上线](zh-articles-welcome) — 2026-02-17

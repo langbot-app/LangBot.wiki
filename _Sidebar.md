@@ -339,6 +339,7 @@
   - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
   - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
 - **公告**
+  - [LangBot 登上 GitHub Trending 第一](zh-articles-github-trending-2026-12)
   - [LangBot 博客正式上线](zh-articles-welcome)
 
 </details>
@@ -687,6 +688,7 @@
   - [How I Built a Multi-Platform AI Chatbot with n8n and LangBot](en-articles-n8n-multi-platform-ai-chatbot)
   - [LangBot 4.6.0 External Knowledge Base Tutorial: Integrating Dify with LangBot for RAG-powered Conversations](en-articles-dify-langbot-rag-knowledge-base)
 - **Announcements**
+  - [LangBot Reaches #1 on GitHub Trending](en-articles-github-trending-2026-12)
   - [Introducing the LangBot Blog](en-articles-welcome)
 
 </details>
@@ -1030,6 +1032,7 @@
   - [n8n と LangBot でマルチプラットフォーム AI Chatbot を構築](ja-articles-n8n-multi-platform-ai-chatbot)
   - [LangBot 4.6.0 外部ナレッジベース入門：Dify と連携した RAG 会話](ja-articles-dify-langbot-rag-knowledge-base)
 - **お知らせ**
+  - [LangBot が GitHub Trending 1 位を獲得](ja-articles-github-trending-2026-12)
   - [LangBot Blog のご紹介](ja-articles-welcome)
 
 </details>
