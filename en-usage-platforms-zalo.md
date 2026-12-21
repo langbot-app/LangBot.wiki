@@ -1,5 +1,8 @@
 # Zalo Bot
 
+> [!NOTE]
+> The Zalo adapter is community maintained and is marked "Community maintained" on the adapter selection page. Report problems or send pull requests on [GitHub](https://github.com/langbot-app/LangBot/issues).
+
 ## Create a bot
 
 1. Open the LangBot WebUI and click **+** next to **Bots** in the sidebar.

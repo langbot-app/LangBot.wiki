@@ -1,5 +1,8 @@
 # Zalo Bot
 
+> [!NOTE]
+> Zalo 适配器由社区维护，在适配器选择页上标注「社区维护」。遇到问题或想参与改进，欢迎到 [GitHub](https://github.com/langbot-app/LangBot/issues) 反馈或提交 PR。
+
 ## 创建机器人
 
 1. 打开 LangBot WebUI，点击左侧 **机器人** 旁的 **＋**。

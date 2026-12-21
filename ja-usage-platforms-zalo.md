@@ -1,5 +1,8 @@
 # Zalo Bot
 
+> [!NOTE]
+> Zalo アダプターはコミュニティがメンテナンスしており、アダプター選択画面に「コミュニティメンテナンス」と表示されます。問題の報告やプルリクエストは [GitHub](https://github.com/langbot-app/LangBot/issues) へお寄せください。
+
 ## ボットの作成
 
 1. LangBot WebUI を開き、サイドバーの **ボット** の横にある **＋** をクリックします。
