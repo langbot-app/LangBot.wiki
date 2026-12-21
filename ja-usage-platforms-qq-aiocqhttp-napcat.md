@@ -6,6 +6,9 @@ OneBot 11 プロトコルを通じて接続します。アダプターとして 
 
 [NapCat 公式ドキュメントに従ってインストール](https://napcat.napneko.icu/guide/start-install)してください
 
+> [!TIP]
+> Linux サーバーで Docker を使って NapCat と LangBot をまとめてインストールしたい場合は、コミュニティが管理するワンクリックスクリプトを[コミュニティのデプロイスクリプト](ja-deploy-community-scripts)で紹介しています。
+
 ## NapCat 設定チュートリアル
 
 webui 操作のみを例として使用します。他の設定方法については、NapCat ドキュメントを確認してください。

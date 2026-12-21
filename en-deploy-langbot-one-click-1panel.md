@@ -1,6 +1,6 @@
 # 1Panel Deployment
 
-Deploy LangBot with one click using [1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot).
+Deploy LangBot with one click using [1Panel](https://1panel.pro).
 
 ## Install 1Panel
 
@@ -8,7 +8,7 @@ Deploy LangBot with one click using [1Panel](https://www.bt.cn/new/download.html
 
 This article assumes that the server has a public IPv4 address by default. If you are using a home machine without a public IP, you can access the relevant pages through the internal network described below.
 
-Visit [1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot) and use the Linux panel installation script provided officially by 1Panel. Select the corresponding script according to your operating system.
+Visit [1Panel](https://1panel.pro) and use the Linux panel installation script provided officially by 1Panel. Select the corresponding script according to your operating system.
 
 ![Install 1Panel](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_install_01.png)
 

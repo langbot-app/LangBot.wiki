@@ -6,6 +6,9 @@ Connect through the OneBot 11 protocol, you need to select ``OneBot v11`` as the
 
 Follow the [NapCat official documentation for installation](https://napcat.napneko.icu/guide/start-install)
 
+> [!TIP]
+> To install NapCat and LangBot together with Docker on a Linux server, try the community-maintained one-click script on [Community Deployment Scripts](en-deploy-community-scripts).
+
 ## NapCat Configuration Tutorial
 
 Only using webui operation as an example, for other configuration methods, please check the NapCat documentation.

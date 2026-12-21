@@ -16,24 +16,22 @@
   - [数据收集政策](zh-insight-data-collection-policy)
 - **安装部署**
   - [一行命令安装（推荐）](zh-deploy-langbot-one-line)
-  - [使用 lbctl 管理 LangBot](zh-deploy-lbctl)
-  - [MCP 服务](zh-deploy-mcp-server)
-  - [使用包管理器部署](zh-deploy-langbot-package)
   - [Docker部署](zh-deploy-langbot-docker)
+  - **面板 / NAS 一键部署**
+    - [1Panel部署](zh-deploy-langbot-one-click-1panel)
+    - [宝塔面板部署](zh-deploy-langbot-one-click-bt)
+    - [飞牛 fnOS 部署](zh-deploy-langbot-one-click-fnos)
   - [Kubernetes 部署](zh-deploy-langbot-kubernetes)
-  - [1Panel部署](zh-deploy-langbot-one-click-1panel)
-  - [宝塔面板部署](zh-deploy-langbot-one-click-bt)
-  - [飞牛 fnOS 部署](zh-deploy-langbot-one-click-fnos)
+  - [使用包管理器部署](zh-deploy-langbot-package)
   - [手动部署](zh-deploy-langbot-manual)
-  - [系统环境设置](zh-deploy-settings)
-  - [告警](zh-deploy-alerts)
+  - [社区部署脚本](zh-deploy-community-scripts)
+  - [使用 lbctl 管理 LangBot](zh-deploy-lbctl)
   - [更新 LangBot](zh-deploy-update)
-  - [命令](zh-deploy-command)
-  - [系统命令](zh-deploy-system-commands)
 - **配置机器人**
   - [机器人 (Bots)](zh-usage-platforms-readme)
   - [主动消息](zh-usage-platforms-proactive-messages)
   - [推送链接](zh-usage-platforms-push-links)
+  - [系统命令](zh-deploy-system-commands)
   - **企业微信**
     - [企业微信](zh-usage-platforms-wecom-wecom)
     - [企业微信客服](zh-usage-platforms-wecom-wecomcs)
@@ -236,6 +234,8 @@
     - [用 Ollama 搭建Mattermost AI 机器人](zh-recipes-ollama-mattermost)
     - [用 Ollama 搭建网页聊天挂件 AI 机器人](zh-recipes-ollama-web-page)
 - **进阶运维**
+  - [系统环境设置](zh-deploy-settings)
+  - [告警](zh-deploy-alerts)
   - [配置 HTTP 反向代理或通过网关访问 LangBot](zh-workshop-production-proxy-and-ssl)
   - [网络配置详解](zh-workshop-network-details)
   - [MCP 生态详解](zh-workshop-mcp-details)
@@ -343,6 +343,7 @@
 - **Service API**
   - [Service API 概述](zh-tags-readme)
   - [Webhooks](zh-tags-webhook)
+  - [MCP 服务](zh-deploy-mcp-server)
 
 </details>
 
@@ -373,24 +374,22 @@
   - [Data Collection Policy](en-insight-data-collection-policy)
 - **Installation**
   - [One-Line Install (Recommended)](en-deploy-langbot-one-line)
-  - [Manage LangBot with lbctl](en-deploy-lbctl)
-  - [MCP server](en-deploy-mcp-server)
-  - [Deploy with Package Manager](en-deploy-langbot-package)
   - [Docker Deployment](en-deploy-langbot-docker)
+  - **Panels & NAS**
+    - [1Panel Deployment](en-deploy-langbot-one-click-1panel)
+    - [aaPanel Deployment](en-deploy-langbot-one-click-bt)
+    - [fnOS Deployment](en-deploy-langbot-one-click-fnos)
   - [Kubernetes Deployment](en-deploy-langbot-kubernetes)
-  - [1Panel Deployment](en-deploy-langbot-one-click-1panel)
-  - [aaPanel Deployment](en-deploy-langbot-one-click-bt)
-  - [fnOS Deployment](en-deploy-langbot-one-click-fnos)
+  - [Deploy with Package Manager](en-deploy-langbot-package)
   - [Manual Deployment](en-deploy-langbot-manual)
-  - [System Environment Settings](en-deploy-settings)
-  - [Alerts](en-deploy-alerts)
+  - [Community Deployment Scripts](en-deploy-community-scripts)
+  - [Manage LangBot with lbctl](en-deploy-lbctl)
   - [Update LangBot](en-deploy-update)
-  - [Command](en-deploy-command)
-  - [System commands](en-deploy-system-commands)
 - **Configure Bots**
   - [Bots](en-usage-platforms-readme)
   - [Proactive messages](en-usage-platforms-proactive-messages)
   - [Push links](en-usage-platforms-push-links)
+  - [System commands](en-deploy-system-commands)
   - [Discord](en-usage-platforms-discord)
   - [Telegram](en-usage-platforms-telegram)
   - [Slack](en-usage-platforms-slack)
@@ -591,6 +590,8 @@
     - [Build a Mattermost AI Bot with Ollama](en-recipes-ollama-mattermost)
     - [Build a a website chat widget AI Bot with Ollama](en-recipes-ollama-web-page)
 - **Advanced Operations**
+  - [System Environment Settings](en-deploy-settings)
+  - [Alerts](en-deploy-alerts)
   - [Configure HTTP Reverse Proxy or Access LangBot Through Gateway](en-workshop-production-proxy-and-ssl)
   - [Network Configuration Details](en-workshop-network-details)
   - [MCP Ecosystem Details](en-workshop-mcp-details)
@@ -687,6 +688,7 @@
 - **Service API**
   - [Service API Overview](en-tags-readme)
   - [Webhooks](en-tags-webhook)
+  - [MCP server](en-deploy-mcp-server)
 
 </details>
 
@@ -713,24 +715,22 @@
   - [データ収集ポリシー](ja-insight-data-collection-policy)
 - **インストール**
   - [ワンラインインストール（推奨）](ja-deploy-langbot-one-line)
-  - [lbctl で LangBot を管理する](ja-deploy-lbctl)
-  - [MCP サーバー](ja-deploy-mcp-server)
-  - [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
   - [Dockerデプロイ](ja-deploy-langbot-docker)
+  - **パネル / NAS**
+    - [1Panelデプロイ](ja-deploy-langbot-one-click-1panel)
+    - [aaPanelデプロイ](ja-deploy-langbot-one-click-bt)
+    - [fnOS デプロイ](ja-deploy-langbot-one-click-fnos)
   - [Kubernetes デプロイ](ja-deploy-langbot-kubernetes)
-  - [1Panelデプロイ](ja-deploy-langbot-one-click-1panel)
-  - [aaPanelデプロイ](ja-deploy-langbot-one-click-bt)
-  - [fnOS デプロイ](ja-deploy-langbot-one-click-fnos)
+  - [パッケージマネージャーでのデプロイ](ja-deploy-langbot-package)
   - [手動デプロイ](ja-deploy-langbot-manual)
-  - [システム環境設定](ja-deploy-settings)
-  - [アラート](ja-deploy-alerts)
+  - [コミュニティのデプロイスクリプト](ja-deploy-community-scripts)
+  - [lbctl で LangBot を管理する](ja-deploy-lbctl)
   - [LangBotの更新](ja-deploy-update)
-  - [コマンド](ja-deploy-command)
-  - [システムコマンド](ja-deploy-system-commands)
 - **ボットを設定**
   - [ボット（Bots）](ja-usage-platforms-readme)
   - [能動メッセージ](ja-usage-platforms-proactive-messages)
   - [プッシュリンク](ja-usage-platforms-push-links)
+  - [システムコマンド](ja-deploy-system-commands)
   - [Discord](ja-usage-platforms-discord)
   - [Telegram](ja-usage-platforms-telegram)
   - [Slack](ja-usage-platforms-slack)
@@ -930,6 +930,8 @@
     - [Ollama で Mattermost の AI ボットを作る](ja-recipes-ollama-mattermost)
     - [Ollama で Web サイトのチャットウィジェット の AI ボットを作る](ja-recipes-ollama-web-page)
 - **運用ガイド**
+  - [システム環境設定](ja-deploy-settings)
+  - [アラート](ja-deploy-alerts)
   - [HTTPリバースプロキシの設定またはゲートウェイ経由でのLangBotへのアクセス](ja-workshop-production-proxy-and-ssl)
   - [ネットワーク設定の詳細](ja-workshop-network-details)
   - [MCPエコシステムの詳細](ja-workshop-mcp-details)
@@ -1026,6 +1028,7 @@
 - **Service API**
   - [Service API 概要](ja-tags-readme)
   - [Webhook](ja-tags-webhook)
+  - [MCP サーバー](ja-deploy-mcp-server)
 
 </details>
 

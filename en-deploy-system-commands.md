@@ -22,6 +22,8 @@ Set each command, including plugin commands, to `everyone` or `admins`. Add send
 | `/plugins` | List enabled plugins | ✓ | admins |
 | `/version` | Show the LangBot version | ✓ | admins |
 
+To add your own commands, build a command plugin. See [Command Plugin Development](en-plugin-dev-components-command).
+
 ## Chat reminders
 
 Tell the bot "remind me to drink water in 5 minutes" or "wake me at 7 every morning". The Agent or Chat handling the message sets a reminder and speaks in the same chat when it is due.

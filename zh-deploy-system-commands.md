@@ -22,6 +22,8 @@
 | `/plugins` | 列出启用的插件 | ✓ | admins |
 | `/version` | 查看 LangBot 版本 | ✓ | admins |
 
+需要更多命令时，可以开发命令插件，见[命令插件开发](zh-plugin-dev-components-command)。
+
 ## 会话提醒
 
 在聊天里对机器人说“5 分钟后提醒我喝水”“每天早上 7 点叫我”，处理这条消息的 Agent 或 Chat 会设置提醒，到点后在同一个聊天里主动发言。

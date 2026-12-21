@@ -1,6 +1,6 @@
 # 1Panelデプロイ
 
-[1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot)を使用してLangBotをワンクリックでデプロイします。
+[1Panel](https://1panel.pro)を使用してLangBotをワンクリックでデプロイします。
 
 ## 1Panelのインストール
 
@@ -8,7 +8,7 @@
 
 この記事では、サーバーにデフォルトでパブリックIPv4アドレスがあることを前提としています。パブリックIPのないホームマシンを使用している場合は、以下で説明する内部ネットワーク経由で関連ページにアクセスできます。
 
-[1Panel](https://www.bt.cn/new/download.html?r=dk_LangBot)にアクセスし、1Panelが公式に提供するLinuxパネルインストールスクリプトを使用します。お使いのオペレーティングシステムに応じて対応するスクリプトを選択してください。
+[1Panel](https://1panel.pro)にアクセスし、1Panelが公式に提供するLinuxパネルインストールスクリプトを使用します。お使いのオペレーティングシステムに応じて対応するスクリプトを選択してください。
 
 ![1Panelのインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/deploy/langbot/one-click/1p_install_01.png)
 
