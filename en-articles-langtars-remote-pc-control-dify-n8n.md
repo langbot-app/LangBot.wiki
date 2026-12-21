@@ -35,7 +35,7 @@ LangTARS is just ONE plugin in the massive LangBot ecosystem. **LangBot** is a l
 
 Get started with LangBot:
 - **Easiest**: [LangBot Cloud](https://cloud.langbot.app)
-- Self-host: `curl -fsSL https://langbot.app/install.sh | bash`
+- Self-host: `curl -fsSL https://langbot.app/install.sh | bash` (Windows: `irm https://langbot.app/install.ps1 | iex`)
 - Documentation: [langbot.app/docs](https://langbot.app/docs)
 - GitHub: [github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) (15k+ stars)
 
@@ -79,6 +79,7 @@ Instead of deploying a complex standalone agent, you can easily **deploy AI bot*
 ```bash
 # Deploy LangBot with one command
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 
 # Install LangTARS from the plugin market, configure your LLM, and start using!
 ```
@@ -133,6 +134,7 @@ The AI assistant thinks like a human and automatically breaks down complex tasks
 *Alternative for power users (Self-hosted):*
 ```bash
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```
 
 ### Step 2: Configure Chat Platform
@@ -193,4 +195,5 @@ Search for **LangTARS** in the **plugin marketplace** and install it.
 *Alternative for power users (Self-hosted):*
 ```bash
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```

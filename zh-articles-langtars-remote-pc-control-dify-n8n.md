@@ -46,6 +46,7 @@
 ```bash
 # 一行命令部署 LangBot
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 
 # 插件市场安装 LangTARS，配置模型，开始使用！
 ```
@@ -97,6 +98,7 @@ AI 会像人一样思考，自动拆解复杂任务！
 
 ```bash
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```
 
 ### Step 2: 配置聊天平台
@@ -154,6 +156,7 @@ curl -fsSL https://langbot.app/install.sh | bash
 
 ```bash
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```
 
 **#LangTARS #LangBot #AI助手 #效率工具 #开源**

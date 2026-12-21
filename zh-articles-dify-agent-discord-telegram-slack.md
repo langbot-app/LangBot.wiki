@@ -16,10 +16,11 @@
 
 ## 部署 LangBot
 
-用一行命令安装：
+一行命令安装并启动 LangBot（macOS/Linux；Windows PowerShell 用 `irm https://langbot.app/install.ps1 | iex`）：
 
 ```bash
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```
 
 访问 `http://127.0.0.1:5300`，注册管理员账号：

@@ -312,6 +312,7 @@
 - **浏览**
   - [LangBot 文章](zh-articles-index)
 - **产品动态**
+  - [LangBot 4.12 工作流来了，说一句话 AI 全自动搭好](zh-articles-langbot-v412-workflows)
   - [LangBot 4.11：从消息回复走向事件驱动智能体](zh-articles-langbot-v411-event-driven-agents)
   - [LangBot Cloud 新版上线：多用户 Workspace 也来到开源版](zh-articles-langbot-cloud-multi-user-workspaces)
 - **技术解析**
@@ -319,6 +320,11 @@
   - [LangBot v4.9.0：知识库全面插件化——RAG 引擎、解析器与无边界知识架构](zh-articles-langbot-v490-rag-plugin-architecture)
   - [深入 LangBot 插件系统：进程隔离、事件驱动与组件化架构](zh-articles-langbot-plugin-system-deep-dive)
 - **教程与集成**
+  - [LangBot Agent Team 接入 OceanBase PowerContext 的跨沙箱交接实测](zh-articles-powercontext-handoff)
+  - [一句话给社群机器人加上报名和早安提醒](zh-articles-community-bot-workflow-signups)
+  - [在 Dify 搭好的 Agent，放进群里就能直接用](zh-articles-dify-new-agent)
+  - [把大肥鱼放进 QQ 群，真正要动的只有四个地方](zh-articles-dafeiyu-cloud)
+  - [登录就有 DeepSeek：给群聊 AI 定下的三个取舍](zh-articles-dafeiyu-qq)
   - [在飞书里查询 GitHub 更新：Dify Workflow + GPT-6 Astra + LangBot 实战](zh-articles-dify-langbot-github-release-briefing)
   - [让客服问题走对分支：Dify + LangBot 钉钉、企业微信机器人实战](zh-articles-dify-langbot-support-triage)
   - [把群公告交给 Dify：用 GPT-6 Astra 和 LangBot 搭建 QQ、飞书写作助手](zh-articles-dify-langbot-writing-assistant)
@@ -332,7 +338,6 @@
   - [Telegram：体验 LangBot 沙箱 Agent](zh-articles-langbot-telegram-sandbox-agent)
   - [LangBot 公众号：体验基础 AI 问答](zh-articles-langbot-wechat-official-account)
   - [企业微信客服：体验 LangBot 知识库](zh-articles-langbot-wecom-customer-service-knowledge-base)
-  - [LangBot Agent Team 接入 OceanBase PowerContext 的跨沙箱交接实测](zh-articles-powercontext-handoff)
 - **公告**
   - [LangBot 博客正式上线](zh-articles-welcome)
 
@@ -661,6 +666,7 @@
 - **Browse**
   - [LangBot Articles](en-articles-index)
 - **Product Updates**
+  - [LangBot 4.12 workflows build themselves from one sentence](en-articles-langbot-v412-workflows)
   - [LangBot 4.11: Event-Driven Agents, Plugin Runners, and a Workspace Assistant](en-articles-langbot-v411-event-driven-agents)
   - [The new LangBot Cloud is here — and multi-user Workspaces are now in open source](en-articles-langbot-cloud-multi-user-workspaces)
 - **Engineering**
@@ -668,6 +674,8 @@
   - [LangBot v4.9.0: Full RAG Plugin Architecture — Knowledge Without Borders](en-articles-langbot-v490-rag-plugin-architecture)
   - [Deep Dive into the LangBot Plugin System: Process Isolation, Event-Driven Hooks, and Component Architecture](en-articles-langbot-plugin-system-deep-dive)
 - **Tutorials & Integrations**
+  - [Add sign-ups and a morning note to your community bot in one sentence](en-articles-community-bot-workflow-signups)
+  - [Build your agent in Dify, put it in your team chat with LangBot](en-articles-dify-new-agent)
   - [Turn GitHub Releases into Telegram Briefings with Dify and LangBot](en-articles-dify-langbot-github-release-briefing)
   - [Route Support Questions in Discord and LINE with Dify and LangBot](en-articles-dify-langbot-support-triage)
   - [A Dify Writing Assistant for Discord and Telegram with GPT-6 Astra and LangBot](en-articles-dify-langbot-writing-assistant)
@@ -1001,6 +1009,7 @@
 - **一覧**
   - [LangBot 記事](ja-articles-index)
 - **製品アップデート**
+  - [LangBot 4.12 のワークフロー、一文で AI が全部組み立てる](ja-articles-langbot-v412-workflows)
   - [LangBot 4.11：イベント駆動エージェントとプラグイン化された Runner](ja-articles-langbot-v411-event-driven-agents)
   - [新しい LangBot Cloud が公開—オープンソース版もマルチユーザー Workspace に対応](ja-articles-langbot-cloud-multi-user-workspaces)
 - **エンジニアリング**
@@ -1008,6 +1017,8 @@
   - [LangBot v4.9.0：完全プラグイン化された RAG アーキテクチャ](ja-articles-langbot-v490-rag-plugin-architecture)
   - [LangBot プラグインシステム詳解：プロセス分離・イベント駆動・コンポーネント設計](ja-articles-langbot-plugin-system-deep-dive)
 - **チュートリアルと連携**
+  - [一文でコミュニティボットに参加受付と朝のお知らせを](ja-articles-community-bot-workflow-signups)
+  - [Build your agent in Dify, put it in your team chat with LangBot](ja-articles-dify-new-agent)
   - [Turn GitHub Releases into Telegram Briefings with Dify and LangBot](ja-articles-dify-langbot-github-release-briefing)
   - [Route Support Questions in Discord and LINE with Dify and LangBot](ja-articles-dify-langbot-support-triage)
   - [A Dify Writing Assistant for Discord and Telegram with GPT-6 Astra and LangBot](ja-articles-dify-langbot-writing-assistant)

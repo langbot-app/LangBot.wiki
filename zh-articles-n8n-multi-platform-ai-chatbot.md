@@ -20,9 +20,8 @@
 LangBot 是一个生产级的机器人框架，支持连接多种消息平台和 AI 服务，包括 Dify、FastGPT、Coze、OpenAI、Claude 和 Gemini。一键部署：
 
 ```bash
-cd your-workspace
-mkdir -p langbot-instance && cd langbot-instance
 curl -fsSL https://langbot.app/install.sh | bash
+# Windows PowerShell: irm https://langbot.app/install.ps1 | iex
 ```
 
 首次启动时 LangBot 会自动初始化。在浏览器打开 `http://127.0.0.1:5300`。
