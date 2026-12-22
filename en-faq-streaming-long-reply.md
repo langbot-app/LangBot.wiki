@@ -1,0 +1,23 @@
+# Does LangBot support streaming? Will long replies be truncated?
+
+Yes, LangBot supports streaming output on platforms that allow incremental message updates, and includes built-in handling for long replies.
+
+## Streaming Support
+
+- **Streaming-capable platforms**: Lark, DingTalk (with card replies enabled), WeCom Smart Bot, Telegram, Discord, and personal WeChat (OpenClaw) support streaming responses.
+- **Non-streaming platforms**: Platforms without message-edit or stream APIs (such as WhatsApp or WeChat Official Account) deliver the full response once generation finishes.
+
+## Handling Long Replies
+
+- **Automatic splitting**: On platforms with per-message length caps (such as Discord), long responses are split into multiple messages.
+- **Message Conversion (Text-to-Image)**: In **Bot Details → Message Policy**, enable **Message Conversion** with a character threshold to automatically render long replies as Markdown image cards instead of truncating or flooding the chat.
+
+## Related Docs
+
+- [Platform Feature Matrix](en-insight-platform-features)
+- [Bots: Message Policy & Conversion](en-usage-platforms-readme)
+
+## Related FAQs
+
+- [Which chat platforms does LangBot support?](en-faq-supported-platforms)
+- [How do I control who can use the bot (allowlist and denylist)?](en-faq-access-control)

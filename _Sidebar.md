@@ -81,6 +81,66 @@
     - [运行时与扩展关系](zh-usage-sandbox-runtime-relationships)
     - [沙箱配置](zh-usage-sandbox-config)
   - [技能 (Skills)](zh-usage-skills-readme)
+- **进阶运维**
+  - [系统环境设置](zh-deploy-settings)
+  - [告警](zh-deploy-alerts)
+  - [配置 HTTP 反向代理或通过网关访问 LangBot](zh-workshop-production-proxy-and-ssl)
+  - [网络配置详解](zh-workshop-network-details)
+  - [MCP 生态详解](zh-workshop-mcp-details)
+  - [各消息平台特性支持性](zh-insight-platform-features)
+  - **第三方模型接入**
+    - [LangBot 接入 New API](zh-workshop-newapi-integration)
+    - [接入来自胜算云的模型](zh-workshop-shengsuanyun-integration)
+    - [接入来自小马算力的模型](zh-workshop-tokenpony-integration)
+    - [接入 PPIO 派欧云 API 的模型](zh-workshop-ppio-integration)
+    - [接入 302.AI 的模型](zh-workshop-302ai-integration)
+- **插件使用**
+  - [LangBot 插件](zh-plugin-plugin-intro)
+  - [系统兼容处理](zh-plugin-compatibility)
+- **企业支持**
+  - [企业支持订阅](zh-enterprise-overview)
+  - [服务范围与响应说明](zh-enterprise-service-scope)
+  - [提交支持工单](zh-enterprise-submit-ticket)
+  - [采购与开通](zh-enterprise-procurement)
+- **常见问题**
+  - [常见问题（FAQ）](zh-faq-index)
+  - **产品与选型**
+    - [LangBot 是什么？它能做什么？](zh-faq-what-is-langbot)
+    - [LangBot 免费吗？开源协议与收费说明](zh-faq-is-langbot-free)
+    - [LangBot 可以商用吗？](zh-faq-commercial-use)
+    - [LangBot Cloud 和自部署有什么区别？该选哪个？](zh-faq-cloud-vs-self-hosted)
+    - [LangBot 支持哪些聊天平台？](zh-faq-supported-platforms)
+    - [支持哪些大模型？能用 DeepSeek、通义千问、Ollama 吗？](zh-faq-supported-models)
+    - [没有模型 API Key 能用 LangBot 吗？](zh-faq-no-api-key)
+    - [LangBot 的数据存在哪里？聊天记录安全吗？](zh-faq-data-privacy)
+  - **部署与运维**
+    - [部署 LangBot 需要什么服务器配置？](zh-faq-system-requirements)
+    - [Windows / macOS 能用 LangBot 吗？有桌面版吗？](zh-faq-desktop-windows-mac)
+    - [没有服务器或公网 IP 能用 LangBot 吗？](zh-faq-no-server-public-ip)
+    - [LangBot 能部署在 NAS、宝塔、1Panel、飞牛上吗？](zh-faq-nas-panel-deploy)
+    - [怎么升级 LangBot？升级会丢数据吗？](zh-faq-upgrade)
+    - [怎么备份 LangBot 数据并迁移到新服务器？](zh-faq-backup-migrate)
+    - [忘记 LangBot 管理后台密码怎么办？](zh-faq-reset-password)
+  - **机器人与对话**
+    - [一个 LangBot 能同时接多个机器人、多个平台吗？](zh-faq-multiple-bots)
+    - [群里一定要 @ 机器人才回复吗？怎么设置触发方式？](zh-faq-group-trigger)
+    - [怎么给 LangBot 机器人设置人设和提示词？](zh-faq-persona-prompt)
+    - [LangBot 机器人能记住上下文吗？怎么重置对话？](zh-faq-context-memory)
+    - [LangBot 能识别图片、语音和文件吗？](zh-faq-image-voice-file)
+    - [LangBot 能主动发消息、定时推送吗？](zh-faq-proactive-scheduled)
+    - [怎么限制谁能用机器人？（黑白名单与权限控制）](zh-faq-access-control)
+    - [LangBot 机器人能联网搜索吗？](zh-faq-web-search)
+    - [LangBot 支持流式输出吗？回复太长会被截断吗？](zh-faq-streaming-long-reply)
+    - [LangBot 能接入个人微信吗？和公众号、企业微信有什么区别？](zh-faq-personal-wechat)
+    - [QQ 个人号和 QQ 官方机器人有什么区别？该选哪个？](zh-faq-qq-personal-vs-official)
+  - **AI 能力扩展**
+    - [怎么让机器人基于公司文档回答？（知识库 / RAG）](zh-faq-knowledge-base)
+    - [怎么接入 Dify、n8n、Coze 等智能体平台？](zh-faq-agent-platforms)
+    - [LangBot 插件是什么？怎么安装插件？](zh-faq-plugins)
+    - [LangBot 支持 MCP 吗？](zh-faq-mcp)
+    - [能在微信、飞书、Telegram 里用 Claude Code / Codex 吗？](zh-faq-coding-agents)
+    - [LangBot 工作流是什么？能做什么？](zh-faq-workflows)
+    - [LangBot 工作区助手是什么？](zh-faq-workspace-assistant)
 - **接入实例**
   - [接入实例](zh-recipes-index)
   - **Dify**
@@ -233,27 +293,6 @@
     - [用 Ollama 搭建KOOK AI 机器人](zh-recipes-ollama-kook)
     - [用 Ollama 搭建Mattermost AI 机器人](zh-recipes-ollama-mattermost)
     - [用 Ollama 搭建网页聊天挂件 AI 机器人](zh-recipes-ollama-web-page)
-- **进阶运维**
-  - [系统环境设置](zh-deploy-settings)
-  - [告警](zh-deploy-alerts)
-  - [配置 HTTP 反向代理或通过网关访问 LangBot](zh-workshop-production-proxy-and-ssl)
-  - [网络配置详解](zh-workshop-network-details)
-  - [MCP 生态详解](zh-workshop-mcp-details)
-  - [各消息平台特性支持性](zh-insight-platform-features)
-  - **第三方模型接入**
-    - [LangBot 接入 New API](zh-workshop-newapi-integration)
-    - [接入来自胜算云的模型](zh-workshop-shengsuanyun-integration)
-    - [接入来自小马算力的模型](zh-workshop-tokenpony-integration)
-    - [接入 PPIO 派欧云 API 的模型](zh-workshop-ppio-integration)
-    - [接入 302.AI 的模型](zh-workshop-302ai-integration)
-- **插件使用**
-  - [LangBot 插件](zh-plugin-plugin-intro)
-  - [系统兼容处理](zh-plugin-compatibility)
-- **企业支持**
-  - [企业支持订阅](zh-enterprise-overview)
-  - [服务范围与响应说明](zh-enterprise-service-scope)
-  - [提交支持工单](zh-enterprise-submit-ticket)
-  - [采购与开通](zh-enterprise-procurement)
 
 </details>
 
@@ -444,6 +483,64 @@
     - [Runtimes and Extensions](en-usage-sandbox-runtime-relationships)
     - [Sandbox Configuration](en-usage-sandbox-config)
   - [Skills](en-usage-skills-readme)
+- **Advanced Operations**
+  - [System Environment Settings](en-deploy-settings)
+  - [Alerts](en-deploy-alerts)
+  - [Configure HTTP Reverse Proxy or Access LangBot Through Gateway](en-workshop-production-proxy-and-ssl)
+  - [Network Configuration Details](en-workshop-network-details)
+  - [MCP Ecosystem Details](en-workshop-mcp-details)
+  - [Platform Feature Support](en-insight-platform-features)
+  - **Third-Party Model Providers**
+    - [Integrating LangBot with New API](en-workshop-newapi-integration)
+    - [Integrating Models with PPIO Cloud API](en-workshop-ppio-integration)
+    - [Integrating Models with 302 AI](en-workshop-302ai-integration)
+- **Using Plugins**
+  - [LangBot Plugins](en-plugin-plugin-intro)
+  - [System Compatibility](en-plugin-compatibility)
+- **Enterprise support**
+  - [Enterprise Support](en-enterprise-overview)
+  - [Service scope and response](en-enterprise-service-scope)
+  - [Submit a ticket](en-enterprise-submit-ticket)
+  - [Procurement and activation](en-enterprise-procurement)
+- **FAQ**
+  - [Frequently Asked Questions (FAQ)](en-faq-index)
+  - **Product & Selection**
+    - [What is LangBot and what can it do?](en-faq-what-is-langbot)
+    - [Is LangBot free? Open-source license and pricing](en-faq-is-langbot-free)
+    - [Can I use LangBot for commercial purposes?](en-faq-commercial-use)
+    - [What is the difference between LangBot Cloud and self-hosting?](en-faq-cloud-vs-self-hosted)
+    - [Which chat platforms does LangBot support?](en-faq-supported-platforms)
+    - [Which LLMs does LangBot support? Can I use DeepSeek, Qwen, or Ollama?](en-faq-supported-models)
+    - [Can I use LangBot without my own LLM API key?](en-faq-no-api-key)
+    - [Where is LangBot data stored? Are chat logs private?](en-faq-data-privacy)
+  - **Deployment & Operations**
+    - [What server specs are required to deploy LangBot?](en-faq-system-requirements)
+    - [Does LangBot run on Windows or macOS? Is there a desktop app?](en-faq-desktop-windows-mac)
+    - [Can I use LangBot without a server or public IP?](en-faq-no-server-public-ip)
+    - [Can LangBot be deployed on NAS, 1Panel, Baota, or fnOS?](en-faq-nas-panel-deploy)
+    - [How do I upgrade LangBot? Will upgrading lose data?](en-faq-upgrade)
+    - [How do I back up and migrate LangBot to a new server?](en-faq-backup-migrate)
+    - [What should I do if I forget the LangBot admin password?](en-faq-reset-password)
+  - **Bots & Conversations**
+    - [Can one LangBot instance connect multiple bots and platforms?](en-faq-multiple-bots)
+    - [Do I have to @mention the bot in groups? How do triggers work?](en-faq-group-trigger)
+    - [How do I set a persona and system prompt for my bot?](en-faq-persona-prompt)
+    - [Does the bot remember conversation context? How do I reset it?](en-faq-context-memory)
+    - [Can LangBot understand images, voice messages, and files?](en-faq-image-voice-file)
+    - [Can LangBot send proactive or scheduled messages?](en-faq-proactive-scheduled)
+    - [How do I control who can use the bot (allowlist and denylist)?](en-faq-access-control)
+    - [Can LangBot search the web?](en-faq-web-search)
+    - [Does LangBot support streaming? Will long replies be truncated?](en-faq-streaming-long-reply)
+    - [Can LangBot connect to personal WeChat? How does it differ from Official Account and WeCom?](en-faq-personal-wechat)
+    - [What is the difference between personal QQ (OneBot) and QQ Official Bot?](en-faq-qq-personal-vs-official)
+  - **AI Extensions**
+    - [How do I make the bot answer from company documents (Knowledge Base / RAG)?](en-faq-knowledge-base)
+    - [How do I connect Dify, n8n, Coze, or other agent platforms?](en-faq-agent-platforms)
+    - [What are LangBot plugins and how do I install them?](en-faq-plugins)
+    - [Does LangBot support MCP (Model Context Protocol)?](en-faq-mcp)
+    - [Can I use Claude Code or Codex inside chat apps?](en-faq-coding-agents)
+    - [What are LangBot Workflows and what can they do?](en-faq-workflows)
+    - [What is the LangBot Workspace Assistant?](en-faq-workspace-assistant)
 - **Integration Recipes**
   - [Integration Recipes](en-recipes-index)
   - **Dify**
@@ -596,25 +693,6 @@
     - [Build a KOOK AI Bot with Ollama](en-recipes-ollama-kook)
     - [Build a Mattermost AI Bot with Ollama](en-recipes-ollama-mattermost)
     - [Build a a website chat widget AI Bot with Ollama](en-recipes-ollama-web-page)
-- **Advanced Operations**
-  - [System Environment Settings](en-deploy-settings)
-  - [Alerts](en-deploy-alerts)
-  - [Configure HTTP Reverse Proxy or Access LangBot Through Gateway](en-workshop-production-proxy-and-ssl)
-  - [Network Configuration Details](en-workshop-network-details)
-  - [MCP Ecosystem Details](en-workshop-mcp-details)
-  - [Platform Feature Support](en-insight-platform-features)
-  - **Third-Party Model Providers**
-    - [Integrating LangBot with New API](en-workshop-newapi-integration)
-    - [Integrating Models with PPIO Cloud API](en-workshop-ppio-integration)
-    - [Integrating Models with 302 AI](en-workshop-302ai-integration)
-- **Using Plugins**
-  - [LangBot Plugins](en-plugin-plugin-intro)
-  - [System Compatibility](en-plugin-compatibility)
-- **Enterprise support**
-  - [Enterprise Support](en-enterprise-overview)
-  - [Service scope and response](en-enterprise-service-scope)
-  - [Submit a ticket](en-enterprise-submit-ticket)
-  - [Procurement and activation](en-enterprise-procurement)
 
 </details>
 
@@ -788,6 +866,64 @@
     - [ランタイムと拡張機能の関係](ja-usage-sandbox-runtime-relationships)
     - [サンドボックス設定](ja-usage-sandbox-config)
   - [スキル (Skills)](ja-usage-skills-readme)
+- **運用ガイド**
+  - [システム環境設定](ja-deploy-settings)
+  - [アラート](ja-deploy-alerts)
+  - [HTTPリバースプロキシの設定またはゲートウェイ経由でのLangBotへのアクセス](ja-workshop-production-proxy-and-ssl)
+  - [ネットワーク設定の詳細](ja-workshop-network-details)
+  - [MCPエコシステムの詳細](ja-workshop-mcp-details)
+  - [各メッセージプラットフォームの機能サポート](ja-insight-platform-features)
+  - **サードパーティモデル接続**
+    - [LangBotとNew APIの統合](ja-workshop-newapi-integration)
+    - [PPIO Cloud APIとのモデル統合](ja-workshop-ppio-integration)
+    - [302 AIとのモデル統合](ja-workshop-302ai-integration)
+- **プラグインの利用**
+  - [LangBotプラグイン](ja-plugin-plugin-intro)
+  - [システム互換性](ja-plugin-compatibility)
+- **企業サポート**
+  - [エンタープライズサポート](ja-enterprise-overview)
+  - [サービス範囲と応答](ja-enterprise-service-scope)
+  - [チケットの送信](ja-enterprise-submit-ticket)
+  - [調達と利用開始](ja-enterprise-procurement)
+- **よくある質問**
+  - [よくある質問（FAQ）](ja-faq-index)
+  - **製品と選定**
+    - [LangBot とは何ですか？何ができますか？](ja-faq-what-is-langbot)
+    - [LangBot は無料ですか？オープンソースライセンスと料金について](ja-faq-is-langbot-free)
+    - [LangBot は商用利用できますか？](ja-faq-commercial-use)
+    - [LangBot Cloud とセルフホストの違いは何ですか？どちらを選ぶべきですか？](ja-faq-cloud-vs-self-hosted)
+    - [LangBot はどのチャットプラットフォームに対応していますか？](ja-faq-supported-platforms)
+    - [どの大規模言語モデル（LLM）に対応していますか？DeepSeek や Qwen、Ollama は使えますか？](ja-faq-supported-models)
+    - [モデルの API キーがなくても LangBot を使えますか？](ja-faq-no-api-key)
+    - [データはどこに保存されますか？チャット履歴の安全性は？](ja-faq-data-privacy)
+  - **デプロイと運用**
+    - [LangBot のデプロイにはどのようなサーバースペックが必要ですか？](ja-faq-system-requirements)
+    - [Windows / macOS で使えますか？デスクトップアプリはありますか？](ja-faq-desktop-windows-mac)
+    - [サーバーやパブリック IP がなくても使えますか？](ja-faq-no-server-public-ip)
+    - [NAS、1Panel、Baota、fnOS にデプロイできますか？](ja-faq-nas-panel-deploy)
+    - [LangBot のアップグレード方法は？データは消えませんか？](ja-faq-upgrade)
+    - [データのバックアップと別サーバーへの移行方法は？](ja-faq-backup-migrate)
+    - [管理画面のパスワードを忘れた場合はどうすればよいですか？](ja-faq-reset-password)
+  - **ボットと会話**
+    - [1 つの LangBot で複数のボットやプラットフォームを同時に接続できますか？](ja-faq-multiple-bots)
+    - [グループチャットで必ずメンション（@）が必要ですか？トリガーの設定方法は？](ja-faq-group-trigger)
+    - [ボットにキャラクター設定（ペルソナ）やプロンプトを設定するには？](ja-faq-persona-prompt)
+    - [ボットは会話の文脈を記憶しますか？会話のリセット方法は？](ja-faq-context-memory)
+    - [画像・音声・ファイルを認識できますか？](ja-faq-image-voice-file)
+    - [ボットから能動的にメッセージを送ったり定期配信したりできますか？](ja-faq-proactive-scheduled)
+    - [ボットの利用者を制限するには？（ホワイトリスト・ブラックリスト）](ja-faq-access-control)
+    - [ボットは Web 検索（インターネット検索）ができますか？](ja-faq-web-search)
+    - [ストリーミング出力に対応していますか？長い返信は途中で切れますか？](ja-faq-streaming-long-reply)
+    - [個人向け WeChat に接続できますか？公式アカウントや WeCom との違いは？](ja-faq-personal-wechat)
+    - [QQ 個人アカウント（OneBot）と QQ 公式ボットの違いは何ですか？](ja-faq-qq-personal-vs-official)
+  - **AI 機能の拡張**
+    - [社内ドキュメントをもとに回答させるには？（ナレッジベース / RAG）](ja-faq-knowledge-base)
+    - [Dify、n8n、Coze などのエージェントプラットフォームを接続するには？](ja-faq-agent-platforms)
+    - [プラグインとは何ですか？インストール方法は？](ja-faq-plugins)
+    - [LangBot は MCP に対応していますか？](ja-faq-mcp)
+    - [チャットアプリから Claude Code や Codex を使えますか？](ja-faq-coding-agents)
+    - [ワークフローとは何ですか？何ができますか？](ja-faq-workflows)
+    - [ワークスペースアシスタントとは何ですか？](ja-faq-workspace-assistant)
 - **連携レシピ**
   - [連携レシピ](ja-recipes-index)
   - **Dify**
@@ -940,25 +1076,6 @@
     - [Ollama で KOOK の AI ボットを作る](ja-recipes-ollama-kook)
     - [Ollama で Mattermost の AI ボットを作る](ja-recipes-ollama-mattermost)
     - [Ollama で Web サイトのチャットウィジェット の AI ボットを作る](ja-recipes-ollama-web-page)
-- **運用ガイド**
-  - [システム環境設定](ja-deploy-settings)
-  - [アラート](ja-deploy-alerts)
-  - [HTTPリバースプロキシの設定またはゲートウェイ経由でのLangBotへのアクセス](ja-workshop-production-proxy-and-ssl)
-  - [ネットワーク設定の詳細](ja-workshop-network-details)
-  - [MCPエコシステムの詳細](ja-workshop-mcp-details)
-  - [各メッセージプラットフォームの機能サポート](ja-insight-platform-features)
-  - **サードパーティモデル接続**
-    - [LangBotとNew APIの統合](ja-workshop-newapi-integration)
-    - [PPIO Cloud APIとのモデル統合](ja-workshop-ppio-integration)
-    - [302 AIとのモデル統合](ja-workshop-302ai-integration)
-- **プラグインの利用**
-  - [LangBotプラグイン](ja-plugin-plugin-intro)
-  - [システム互換性](ja-plugin-compatibility)
-- **企業サポート**
-  - [エンタープライズサポート](ja-enterprise-overview)
-  - [サービス範囲と応答](ja-enterprise-service-scope)
-  - [チケットの送信](ja-enterprise-submit-ticket)
-  - [調達と利用開始](ja-enterprise-procurement)
 
 </details>
 

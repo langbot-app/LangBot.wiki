@@ -1,0 +1,20 @@
+# Can LangBot search the web?
+
+Yes. LangBot supports live web search through built-in workspace search providers, Marketplace plugins, and MCP servers.
+
+## Ways to Enable Web Search
+
+- **Workspace Web Search**: In Workspace Settings, choose **Space** (uses LangBot credits) or **DeepSeek** (uses your own DeepSeek API key without needing a LangBot account).
+- **Marketplace Search Plugins**: Install search tool plugins such as **Tavily Search** or **Google Search** from the Plugin Marketplace and enable tool calling on your LLM.
+- **Search MCP Servers**: Add any web-search MCP server under **Plugins → MCP Management** for your built-in Agent to call.
+
+## Related Docs
+
+- [Model Configuration & Tool Calling](en-usage-models-readme)
+- [LangBot Plugins](en-plugin-plugin-intro)
+- [MCP Servers](en-usage-mcp-readme)
+
+## Related FAQs
+
+- [Does LangBot support MCP (Model Context Protocol)?](en-faq-mcp)
+- [What are LangBot plugins and how do I install them?](en-faq-plugins)

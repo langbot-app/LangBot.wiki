@@ -1,0 +1,26 @@
+# Dify、n8n、Coze などのエージェントプラットフォームを接続するには？
+
+外部プラットフォームで構築したエージェントや自動化フローをそのまま LangBot に接続し、LangBot のマルチプラットフォームアダプターを通じて各チャットアプリへ配信できます。
+
+## 対応するエージェントプラットフォーム
+
+LangBot は次の外部オーケストレーション・エージェントプラットフォームへの接続に対応しています：
+
+- **Dify**、**n8n**、**Coze**、**Langflow**、**Deerflow**、**WeKnora**、および **Alibaba Cloud Bailian**、**TBox** など。
+
+## 接続手順
+
+1. **チャット**設定の「AI 機能」で、ランナーを接続先プラットフォーム（例：`Dify` や `n8n`。一部のランナーはプラグインマーケットプレイスから導入可能）に切り替えます。
+2. 対象プラットフォームの API URL、API キー、または Webhook パラメーターを入力して保存します。
+3. ボットのイベントルートでこのチャットを紐づけると、WeChat、Lark、DingTalk、Telegram、Discord などから直接呼び出せます。
+
+## 関連ドキュメント
+
+- [チャットとランナー設定](ja-usage-pipelines-readme)
+- [Dify 連携ガイド](ja-usage-pipelines-dify)
+- [n8n 連携ガイド](ja-usage-pipelines-n8n)
+
+## 関連する質問
+
+- [LangBot はどのチャットプラットフォームに対応していますか？](ja-faq-supported-platforms)
+- [ボットにキャラクター設定（ペルソナ）やプロンプトを設定するには？](ja-faq-persona-prompt)
