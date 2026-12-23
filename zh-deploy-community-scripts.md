@@ -5,17 +5,17 @@
 > [!WARNING]
 > 社区脚本通常需要 root 权限，并会安装软件、修改系统配置。运行前请先查看脚本内容，确认来源可信。
 
-## NapCat + LangBot Docker 一键部署（Linux）
+## NapCat / Lagrange.OneBot / go-cqhttp + LangBot Docker 一键部署（Linux）
 
-仓库：[leiming2333/NapCat-LangBot-Docker-Linux](https://gitee.com/leiming2333/NapCat-LangBot-Docker-Linux)
+仓库：[leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux](https://gitee.com/leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux)
 
-在 Linux 服务器上通过 Docker 同时部署 NapCat（QQ 协议端）和 LangBot，适合想把 QQ 机器人一次装好的用户。
+在 Linux 服务器上通过 Docker 同时部署 QQ 协议端和 LangBot，协议端可在 NapCat（默认）、Lagrange.OneBot、go-cqhttp 之间选择，适合想把 QQ 机器人一次装好的用户。
 
 - 支持 amd64 / arm64，未安装 Docker 时会自动安装 Docker 和 docker compose 插件
-- NapCat 和 LangBot 放在同一个 Docker 网络中，NapCat 可以直接通过容器名连接 LangBot
+- 协议端和 LangBot 放在同一个 Docker 网络中，协议端可以直接通过容器名连接 LangBot
 - 重复执行脚本会保留已有数据和密钥
 
-安装步骤、端口说明和管理命令请以仓库 README 为准。部署完成后，按 [NapCat](zh-usage-platforms-qq-aiocqhttp-napcat) 页面在 LangBot 中添加 `OneBot v11` 机器人。
+安装步骤、端口说明、协议端选择和管理命令请以仓库 README 为准。部署完成后，按 [NapCat](zh-usage-platforms-qq-aiocqhttp-napcat) 页面在 LangBot 中添加 `OneBot v11` 机器人。
 
 > [!NOTE]
 > 如果你也写了 LangBot 部署脚本，欢迎在 [GitHub](https://github.com/langbot-app/LangBot) 提交 PR，把它加到这个页面。

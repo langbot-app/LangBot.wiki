@@ -5,17 +5,17 @@
 > [!WARNING]
 > コミュニティのスクリプトは通常 root 権限を必要とし、ソフトウェアのインストールやシステム設定の変更を行います。実行前にスクリプトの内容を確認し、提供元が信頼できることを確かめてください。
 
-## NapCat + LangBot Docker ワンクリックデプロイ（Linux）
+## NapCat / Lagrange.OneBot / go-cqhttp + LangBot Docker ワンクリックデプロイ（Linux）
 
-リポジトリ：[leiming2333/NapCat-LangBot-Docker-Linux](https://gitee.com/leiming2333/NapCat-LangBot-Docker-Linux)（ドキュメントは中国語）
+リポジトリ：[leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux](https://gitee.com/leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux)（ドキュメントは中国語）
 
-Linux サーバー上で、Docker を使って NapCat（QQ プロトコルクライアント）と LangBot をまとめてデプロイします。QQ ボットを一度にセットアップしたい方向けです。
+Linux サーバー上で、Docker を使って QQ プロトコルクライアント（NapCat が既定、Lagrange.OneBot / go-cqhttp も選択可能）と LangBot をまとめてデプロイします。QQ ボットを一度にセットアップしたい方向けです。
 
 - amd64 / arm64 に対応。Docker が未導入の場合は Docker と docker compose プラグインを自動でインストールします
-- NapCat と LangBot は同じ Docker ネットワークに入るため、NapCat からコンテナ名で LangBot に接続できます
+- プロトコルクライアントと LangBot は同じ Docker ネットワークに入るため、プロトコルクライアントからコンテナ名で LangBot に接続できます
 - スクリプトを再実行しても既存のデータとキーは保持されます
 
-インストール手順、ポート、管理コマンドはリポジトリの README を参照してください。デプロイ後は [NapCat](ja-usage-platforms-qq-aiocqhttp-napcat) ページの手順に従って、LangBot に `OneBot v11` ボットを追加します。
+インストール手順、ポート、プロトコルクライアントの選択、管理コマンドはリポジトリの README を参照してください。デプロイ後は [NapCat](ja-usage-platforms-qq-aiocqhttp-napcat) ページの手順に従って、LangBot に `OneBot v11` ボットを追加します。
 
 > [!NOTE]
 > LangBot のデプロイスクリプトを管理している方は、[GitHub](https://github.com/langbot-app/LangBot) で PR を送ってこのページに追加してください。

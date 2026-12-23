@@ -5,17 +5,17 @@ This page lists deployment scripts written and maintained by community members. 
 > [!WARNING]
 > Community scripts usually need root access and install software or change system settings. Review the script and make sure you trust its source before running it.
 
-## NapCat + LangBot one-click Docker deployment (Linux)
+## NapCat / Lagrange.OneBot / go-cqhttp + LangBot one-click Docker deployment (Linux)
 
-Repository: [leiming2333/NapCat-LangBot-Docker-Linux](https://gitee.com/leiming2333/NapCat-LangBot-Docker-Linux) (documentation in Chinese)
+Repository: [leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux](https://gitee.com/leiming2333/NapCat_Lagrange_go.cqhttp-LangBot.Docker.Linux) (documentation in Chinese)
 
-Deploys NapCat (the QQ protocol client) and LangBot together with Docker on a Linux server, for users who want a QQ bot set up in one go.
+Deploys a QQ protocol client (NapCat by default, Lagrange.OneBot or go-cqhttp selectable) and LangBot together with Docker on a Linux server, for users who want a QQ bot set up in one go.
 
 - Supports amd64 / arm64. Installs Docker and the docker compose plugin if they are missing
-- NapCat and LangBot share one Docker network, so NapCat can reach LangBot by container name
+- The protocol client and LangBot share one Docker network, so the protocol client can reach LangBot by container name
 - Running the script again keeps existing data and keys
 
-Follow the repository README for installation steps, ports and management commands. After deployment, add an `OneBot v11` bot in LangBot as described on the [NapCat](en-usage-platforms-qq-aiocqhttp-napcat) page.
+Follow the repository README for installation steps, ports, protocol client selection and management commands. After deployment, add an `OneBot v11` bot in LangBot as described on the [NapCat](en-usage-platforms-qq-aiocqhttp-napcat) page.
 
 > [!NOTE]
 > If you maintain a LangBot deployment script, open a PR on [GitHub](https://github.com/langbot-app/LangBot) to add it to this page.
