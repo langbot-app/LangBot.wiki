@@ -20,7 +20,7 @@
 - 选一个模型：[配置模型](zh-usage-models-readme)
 - 用我们自己的资料回答：[使用知识库](zh-usage-knowledge-readme)
 - 让它定时或按事件做事：[使用工作流](zh-usage-workflows)
-- 已经有 Dify / n8n / Coze 应用：[查看集成指南](zh-recipes)
+- 已经有 Dify / n8n / Coze 应用：[查看集成指南](zh-recipes-index)
 - 加插件、MCP、Skills：[插件介绍](zh-plugin-plugin-intro) · [MCP](zh-usage-mcp-readme) · [Skills](zh-usage-skills-readme)
 - 开发插件或参与开发：[插件开发教程](zh-plugin-dev-tutor) · [核心开发环境](zh-develop-dev-config)
 

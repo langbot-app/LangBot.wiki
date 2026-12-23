@@ -20,7 +20,7 @@ AI が、チャットの中で働く。LangBot は LINE、Slack、Discord、WeCh
 - モデルを選ぶ：[モデルを設定する](ja-usage-models-readme)
 - 自分たちの資料をもとに回答させる：[ナレッジベースを使う](ja-usage-knowledge-readme)
 - 定期実行やイベント連携を自動化する：[ワークフローを使う](ja-usage-workflows)
-- 既存の Dify / n8n / Coze アプリをつなぐ：[連携レシピを見る](ja-recipes)
+- 既存の Dify / n8n / Coze アプリをつなぐ：[連携レシピを見る](ja-recipes-index)
 - プラグイン・MCP・Skills を追加する：[プラグイン紹介](ja-plugin-plugin-intro) · [MCP](ja-usage-mcp-readme) · [Skills](ja-usage-skills-readme)
 - プラグイン開発や本体開発に参加する：[プラグイン開発ガイド](ja-plugin-dev-tutor) · [コア開発環境](ja-develop-dev-config)
 

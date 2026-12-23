@@ -20,7 +20,7 @@ Getting started takes three steps: pick a chat app, choose an AI, and send a tes
 - Choose a model: [Configure models](en-usage-models-readme)
 - Answer using our own docs: [Set up a knowledge base](en-usage-knowledge-readme)
 - Run tasks on a schedule or event: [Build workflows](en-usage-workflows)
-- Connect existing Dify, n8n or Coze apps: [View integration recipes](en-recipes)
+- Connect existing Dify, n8n or Coze apps: [View integration recipes](en-recipes-index)
 - Add plugins, MCP servers or Skills: [Plugins](en-plugin-plugin-intro) · [MCP](en-usage-mcp-readme) · [Skills](en-usage-skills-readme)
 - Build plugins or contribute code: [Plugin development](en-plugin-dev-tutor) · [Core dev setup](en-develop-dev-config)
 
