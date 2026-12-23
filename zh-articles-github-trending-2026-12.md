@@ -50,7 +50,7 @@
 
 ## 想亲自试试
 
-如果不想自己准备服务器和折腾部署，可以直接使用 LangBot Cloud（https://cloud.langbot.app）。不用自己搭建环境，也不用提前准备模型 API Key，登录后就能直接创建并上线机器人。
+如果不想自己准备服务器和折腾部署，可以直接使用 LangBot Cloud（[cloud.langbot.app](https://cloud.langbot.app?utm_source=langbot_site&utm_medium=blog&utm_campaign=signup)）。不用自己搭建环境，也不用提前准备模型 API Key，登录后就能直接创建并上线机器人。
 
 如果你希望把服务部署在自己的服务器或本地环境，可以前往 GitHub 仓库（https://github.com/langbot-app/LangBot）获取源码和安装说明。
 
