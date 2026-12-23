@@ -165,6 +165,8 @@ POST /bots/{bot_uuid}/sync
 > [!WARNING]
 > Sync mode is **lossy** (you lose `sequence` and streaming boundaries) and blocks up to `callback_timeout × 4` seconds. Prefer the callback model for anything real-time or multi-part. Only one in-flight `/sync` per `session_id`.
 
+Each `/sync` input runs as a separate turn. Replies to other messages in the same session still go to the callback. Proactive sends without a source message can only be matched by session ID and type.
+
 ## Error codes
 
 ```json
