@@ -92,6 +92,8 @@ Common fields:
 
 ## Share to LangBot Space
 
+See [Share an MCP server](en-usage-publish#share-an-mcp-server) for the full steps with screenshots.
+
 A remote MCP server can be submitted to the marketplace with **Share to Space** on its detail page. Only remote servers can be shared for now.
 
 - Connect it successfully first; its tool list is published with it.

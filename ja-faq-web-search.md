@@ -11,7 +11,7 @@
 ## 関連ドキュメント
 
 - [モデル設定とツール呼び出し](ja-usage-models-readme)
-- [LangBot プラグイン](ja-plugin-plugin-intro)
+- [LangBot プラグインと拡張機能](ja-plugin-plugin-intro)
 - [MCP サーバー](ja-usage-mcp-readme)
 
 ## 関連する質問

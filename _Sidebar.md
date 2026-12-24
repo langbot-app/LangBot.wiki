@@ -81,6 +81,10 @@
     - [运行时与扩展关系](zh-usage-sandbox-runtime-relationships)
     - [沙箱配置](zh-usage-sandbox-config)
   - [技能 (Skills)](zh-usage-skills-readme)
+- **插件与扩展**
+  - [LangBot 插件与扩展](zh-plugin-plugin-intro)
+  - [发布与分享到 LangBot Space](zh-usage-publish)
+  - [系统兼容处理](zh-plugin-compatibility)
 - **进阶运维**
   - [系统环境设置](zh-deploy-settings)
   - [告警](zh-deploy-alerts)
@@ -94,9 +98,6 @@
     - [接入来自小马算力的模型](zh-workshop-tokenpony-integration)
     - [接入 PPIO 派欧云 API 的模型](zh-workshop-ppio-integration)
     - [接入 302.AI 的模型](zh-workshop-302ai-integration)
-- **插件使用**
-  - [LangBot 插件](zh-plugin-plugin-intro)
-  - [系统兼容处理](zh-plugin-compatibility)
 - **企业支持**
   - [企业支持订阅](zh-enterprise-overview)
   - [服务范围与响应说明](zh-enterprise-service-scope)
@@ -483,6 +484,10 @@
     - [Runtimes and Extensions](en-usage-sandbox-runtime-relationships)
     - [Sandbox Configuration](en-usage-sandbox-config)
   - [Skills](en-usage-skills-readme)
+- **Plugins & Extensions**
+  - [LangBot Plugins & Extensions](en-plugin-plugin-intro)
+  - [Publish and share to LangBot Space](en-usage-publish)
+  - [System Compatibility](en-plugin-compatibility)
 - **Advanced Operations**
   - [System Environment Settings](en-deploy-settings)
   - [Alerts](en-deploy-alerts)
@@ -494,9 +499,6 @@
     - [Integrating LangBot with New API](en-workshop-newapi-integration)
     - [Integrating Models with PPIO Cloud API](en-workshop-ppio-integration)
     - [Integrating Models with 302 AI](en-workshop-302ai-integration)
-- **Using Plugins**
-  - [LangBot Plugins](en-plugin-plugin-intro)
-  - [System Compatibility](en-plugin-compatibility)
 - **Enterprise support**
   - [Enterprise Support](en-enterprise-overview)
   - [Service scope and response](en-enterprise-service-scope)
@@ -866,6 +868,10 @@
     - [ランタイムと拡張機能の関係](ja-usage-sandbox-runtime-relationships)
     - [サンドボックス設定](ja-usage-sandbox-config)
   - [スキル (Skills)](ja-usage-skills-readme)
+- **プラグインと拡張機能**
+  - [LangBot プラグインと拡張機能](ja-plugin-plugin-intro)
+  - [LangBot Space への公開と共有](ja-usage-publish)
+  - [システム互換性](ja-plugin-compatibility)
 - **運用ガイド**
   - [システム環境設定](ja-deploy-settings)
   - [アラート](ja-deploy-alerts)
@@ -877,9 +883,6 @@
     - [LangBotとNew APIの統合](ja-workshop-newapi-integration)
     - [PPIO Cloud APIとのモデル統合](ja-workshop-ppio-integration)
     - [302 AIとのモデル統合](ja-workshop-302ai-integration)
-- **プラグインの利用**
-  - [LangBotプラグイン](ja-plugin-plugin-intro)
-  - [システム互換性](ja-plugin-compatibility)
 - **企業サポート**
   - [エンタープライズサポート](ja-enterprise-overview)
   - [サービス範囲と応答](ja-enterprise-service-scope)

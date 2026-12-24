@@ -178,6 +178,10 @@
 
 ![実行タブには本番の実行とテスト実行、各手順の結果が並ぶ](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/workflows/wf-09-runs.png)
 
+## ワークフローを共有
+
+編集画面右上の「⋯」→「テンプレートマーケットに共有」で、保存済みのワークフローを LangBot Space に公開できます。シークレットとワークスペースの紐づけはアップロードされません。手順と画面は[ワークフローを共有](ja-usage-publish#ワークフローを共有)を参照してください。
+
 ## 他のツールからワークフローを管理する
 
 エディターでできることはプログラムからも行えます。HTTP Service API（`/api/v1/workflows`）、LangBot [MCP サーバー](ja-deploy-mcp-server)のツール（`list_workflows`、`create_workflow`、`test_workflow`、`list_workflow_runs`、`list_workflow_versions`、`list_workflow_data_tables` など）、`lbctl workflow …` コマンド、プラグインがワークスペース API で呼び出す `workflow.*` 操作です。権限はエディターと同じです。

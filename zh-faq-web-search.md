@@ -11,7 +11,7 @@
 ## 相关文档
 
 - [模型与工具使用能力](zh-usage-models-readme)
-- [LangBot 插件介绍](zh-plugin-plugin-intro)
+- [LangBot 插件与扩展](zh-plugin-plugin-intro)
 - [MCP 服务器配置](zh-usage-mcp-readme)
 
 ## 相关问题
