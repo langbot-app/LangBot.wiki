@@ -15,7 +15,7 @@ AI が、チャットの中で働く。LangBot は、OpenAI、Anthropic Claude�
 - **スキル & コードサンドボックス** — オンデマンドで起動する命令パックと、安全に隔離されたコード実行サンドボックスを組み合わせ、エージェントが実際に「作業をこなす」。
 - **MCP プロトコル** — Model Context Protocol のツールエコシステムにクライアントとして接続し、Stdio と HTTP の両トランスポートに対応。
 - **Web 管理パネル** — ブラウザ上で視覚的にボットを設定・管理・監視。手動での設定ファイル編集は不要。
-- **本番グレードのプラグインシステム** — クロスプロセス・イベント駆動アーキテクチャ上に数百のコミュニティプラグイン。安全でホットプラグ可能。
+- **本番グレードのプラグインシステム** — クロスプロセス・イベント駆動アーキテクチャ上でコミュニティプラグインが動作。安全でホットプラグ可能。
 - **複数チャットとメッセージポリシー** — 1 インスタンスで複数のチャットと Agent を実行し、異なるボットが異なるシナリオを担当。ボットのメッセージポリシーでアクセス制御、レート制限、センシティブワードフィルタを提供し、包括的な監視も備える。
 
 ## インスタントメッセージングプラットフォームのサポート
@@ -128,7 +128,7 @@ LangBot は二次開発とエンタープライズ統合のための完全な拡
 
 - **HTTP Service API**：API キー認証付きの HTTP インターフェースを通じて LangBot の各種エンティティにアクセスでき、既存システムとの統合が容易。
 - **Outgoing Webhook**：LangBot の内部イベントを外部システムにリアルタイムでプッシュし、イベント駆動の自動化を構築。
-- **本番グレードのプラグインシステム**：クロスプロセス通信と非同期技術に基づき、さまざまなコンポーネント拡張をサポート。安全・安定・ホットプラグ可能で、数百のコミュニティプラグインを[拡張マーケットプレイス](https://space.langbot.app)からワンクリックでインストール可能。
+- **本番グレードのプラグインシステム**：クロスプロセス通信と非同期技術に基づき、さまざまなコンポーネント拡張をサポート。安全・安定・ホットプラグ可能で、コミュニティプラグインを[拡張マーケットプレイス](https://space.langbot.app)からワンクリックでインストール可能。
 - **Web 管理パネル**：ボット、モデル、チャット、ナレッジベース、プラグインのすべての設定と監視を視覚的に実行。
 
 ## デプロイ方法
@@ -149,7 +149,7 @@ LangBot は 1 行のコマンドから Kubernetes クラスターまで、さま
 
 ![LangBot チャット AI 設定：内蔵エージェントランナーとメインモデルを選択](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/edit-pipeline.png)
 
-![LangBot 拡張機能マーケットプレイス：数百のコミュニティプラグインと MCP ツールをワンクリックでインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/plugin-market.png)
+![LangBot 拡張機能マーケットプレイス：コミュニティプラグインと MCP ツールをワンクリックでインストール](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/plugin-market.png)
 
 ![LangBot 内蔵エージェントがコードサンドボックスを呼び出し、Python をリアルタイム実行して正確に計算](https://raw.githubusercontent.com/langbot-app/LangBot/master/docs/images/zh/insight/features/agent-sandbox.png)
 
