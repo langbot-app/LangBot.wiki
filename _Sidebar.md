@@ -21,6 +21,7 @@
     - [1Panel部署](zh-deploy-langbot-one-click-1panel)
     - [宝塔面板部署](zh-deploy-langbot-one-click-bt)
     - [飞牛 fnOS 部署](zh-deploy-langbot-one-click-fnos)
+  - [Sealos 一键云端部署](zh-deploy-langbot-one-click-sealos)
   - [Kubernetes 部署](zh-deploy-langbot-kubernetes)
   - [使用包管理器部署](zh-deploy-langbot-package)
   - [手动部署](zh-deploy-langbot-manual)
