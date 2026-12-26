@@ -123,6 +123,8 @@ After selecting a knowledge base, you can configure a **Rerank Model** below to 
 
 > [!TIP]
 > Rerank models are optional. When configured, candidate documents from knowledge base retrieval are re-scored by the rerank model, keeping only the top-K most relevant results before passing them to the LLM, significantly reducing noise from irrelevant content.
+>
+> When LangRAG uses an LLM to rerank passages, numbers inside `<think>` blocks do not affect the ranking. If the model returns only reasoning, LangRAG keeps the original retrieval order.
 
 > [!NOTE]
 > LangBot's built-in knowledge base can be used only when the runner is set to `Local Agent`. For other runners, refer to their documentation.
